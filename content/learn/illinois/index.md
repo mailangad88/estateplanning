@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Monroe County families in Waterloo and Columbia can read [how probate works in Monroe County, Illinois](/learn/illinois/how-probate-works-in-monroe-county-illinois), which covers the courthouse, the Circuit Clerk, filing a will and a parent with land in Missouri.
+
+Fulton County families can find the Lewistown courthouse and clerk, Zoom rules, self-help sites and the estate inventory in [How probate works in Fulton County, Illinois](/learn/illinois/how-probate-works-in-fulton-county-illinois).
+
+Handling an estate in Jacksonville? [How probate works in Morgan County, Illinois](/learn/illinois/how-probate-works-in-morgan-county-illinois) covers the courthouse and clerk, filing the will, remote hearings, self-help, case lookup and what to know when the executor is also an heir.
+
 Families around Salem and Centralia can read [how probate works in Marion County, Illinois](/learn/illinois/how-probate-works-in-marion-county-illinois) for the courthouse and clerk, remote hearings, case lookup and retitling a parent's truck.
 
 Livingston County families in Pontiac and nearby can read [how probate works in Livingston County, Illinois](/learn/illinois/how-probate-works-in-livingston-county-illinois), including the courthouse, e-filing, remote hearings and farmland passing to several children.
