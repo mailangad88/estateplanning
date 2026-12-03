@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Settling an estate in southern Illinois? See [how probate works in Franklin County, Illinois](/learn/illinois/how-probate-works-in-franklin-county-illinois), including the Benton courthouse, the Circuit Clerk and heirs who live out of state.
+
+Families in Pinckneyville and Du Quoin can read [how probate works in Perry County, Illinois](/learn/illinois/how-probate-works-in-perry-county-illinois), including the courthouse, the Circuit Clerk and what to do when mineral rights are owned separately.
+
+Families in Nashville, Okawville and Irvington can read [how probate works in Washington County, Illinois](/learn/illinois/how-probate-works-in-washington-county-illinois) for the courthouse, the clerk, case lookup and what to do about rented farmland.
+
 Estate in Carlyle or Breese? See [how probate works in Clinton County, Illinois](/learn/illinois/how-probate-works-in-clinton-county-illinois), with the courthouse, clerk, will filing, Zoom hearings and a parent's safe deposit box.
 
 Families in Taylorville and Pana can read [how probate works in Christian County, Illinois](/learn/illinois/how-probate-works-in-christian-county-illinois) for the courthouse, the clerk and what to do when a relative doubts the will.
