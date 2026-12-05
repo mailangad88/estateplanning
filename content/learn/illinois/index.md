@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Probate in Carlinville and the rest of Macoupin County runs through the Circuit Clerk on East Main Street, and [how probate works in Macoupin County, Illinois](/learn/illinois/how-probate-works-in-macoupin-county-illinois) also covers what to do when siblings disagree about selling a parent's house.
+
+Handling an estate in Shelbyville or elsewhere in the county? See [how probate works in Shelby County, Illinois](/learn/illinois/how-probate-works-in-shelby-county-illinois), including the courthouse, the clerk and a gift to a child who died first.
+
+Handling an estate in Lincoln or elsewhere in the county? See [how probate works in Logan County](/learn/illinois/how-probate-works-in-logan-county-illinois), including the courthouse, e-filing and a house left empty after a nursing home stay.
+
 Handling an estate in Watseka or elsewhere in Iroquois County? [How probate works in Iroquois County, Illinois](/learn/illinois/how-probate-works-in-iroquois-county-illinois) covers the clerk, the original will, remote hearings, case lookup and farmland with a tenant.
 
 Saline County families can read [how probate works in Saline County, Illinois](/learn/illinois/how-probate-works-in-saline-county-illinois) for the Harrisburg courthouse, the Circuit Clerk and when a small estate affidavit may replace a court case.
