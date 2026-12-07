@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Handling an estate in Paris or elsewhere in Edgar County? Read [how probate works in Edgar County, Illinois](/learn/illinois/how-probate-works-in-edgar-county-illinois) for the courthouse, the original will and the steps when an heir cannot be found.
+
+If the person lived around Clinton, [how probate works in De Witt County, Illinois](/learn/illinois/how-probate-works-in-de-witt-county-illinois) covers the courthouse, the will, remote hearings and a caregiver child's possible claim.
+
+Handling an estate in the northwest corner of the state, including a decades-old will that names people who have died, is covered in [how probate works in Carroll County, Illinois](/learn/illinois/how-probate-works-in-carroll-county-illinois).
+
 Owning a cabin or rental near Galena, or settling an estate there? See [how probate works in Jo Daviess County, Illinois](/learn/illinois/how-probate-works-in-jo-daviess-county-illinois), including the temporary court location and which county handles a vacation home.
 
 Families in Princeton, Spring Valley and Ladd can read [how probate works in Bureau County, Illinois](/learn/illinois/how-probate-works-in-bureau-county-illinois), including the courthouse, the original will and what a widow can do to stay in the house.
