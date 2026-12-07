@@ -53,3 +53,46 @@ describe("call-back requests become leads", () => {
     expect(contactLeadRecord(input, "id-4", now, consent, "").contact.state).toBe("IL");
   });
 });
+
+describe("guide, course and report sign-ups become leads", () => {
+  beforeEach(() => vi.stubEnv("SERVED_STATES", "IL"));
+  afterEach(() => vi.unstubAllEnvs());
+
+  it("stores a lead magnet sign-up as a guide lead tagged with its resource", () => {
+    const input = subscribeSchema.parse({ kind: "magnet", interest: "magnet:able-account-planner", email: "m@example.com", details: { format: "planner" } });
+    const lead = contactLeadRecord(input, "id-5", now, consent, "https://familyfutureplanning.com/free/able-account-planner");
+    expect(lead.capture).toMatchObject({ tool: "guide", resource: "able-account-planner" });
+    expect(lead.segments).toEqual(expect.arrayContaining(["capture:magnet", "tool:guide", "resource:able-account-planner"]));
+    expect(lead.contactMethod).toBe("email");
+    expect(lead.contact.state).toBe("IL");
+  });
+
+  it("tags tool reports with their resource and keeps the phone", () => {
+    const input = subscribeSchema.parse({ kind: "report", interest: "tool:executor-workload", email: "r@example.com", phone: "3125550100" });
+    const lead = contactLeadRecord(input, "id-6", now, consent, "");
+    expect(lead.segments).toContain("resource:tool:executor-workload");
+    expect(lead.contactMethod).toBe("phone");
+  });
+
+  it("does not tag a newsletter sign-up as a guide download", () => {
+    const input = subscribeSchema.parse({ kind: "newsletter", interest: "tool:plan-review-reminder", email: "n@example.com" });
+    const lead = contactLeadRecord(input, "id-7", now, consent, "");
+    expect(lead.segments.some((s) => s.startsWith("resource:"))).toBe(false);
+    expect(lead.capture.tool).toBe("guide");
+  });
+
+  it("marks the out-of-state notify list as out of area", () => {
+    const input = subscribeSchema.parse({ kind: "newsletter", interest: "out-of-state", email: "o@example.com" });
+    expect(contactLeadRecord(input, "id-8", now, consent, "").score.tier).toBe("not_a_fit");
+  });
+
+  it("alert for a guide lead says an email and carries no personal details", () => {
+    const input = subscribeSchema.parse({ kind: "magnet", interest: "magnet:able-account-planner", email: "jane@example.com", firstName: "Jane" });
+    const { subject, text } = leadAlertMessage(contactLeadRecord(input, "id-9", now, consent, ""), "https://familyfutureplanning.com");
+    expect(subject).toContain("wants an email");
+    for (const s of [subject, text]) {
+      expect(s).not.toContain("Jane");
+      expect(s).not.toContain("jane@example.com");
+    }
+  });
+});
