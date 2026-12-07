@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import ShareBar from "@/components/ShareBar";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!g) return {};
   const title = g.term.length <= 22 ? `${g.term}: meaning in estate planning, with an example` : `${g.term}: meaning and example`;
   return {
-    title,
+    title: pageTitle(title),
     description: g.short.length > 160 ? `${g.short.slice(0, 157)}...` : g.short,
     alternates: { canonical: g.url, types: { "text/markdown": `/raw${g.url}.md` } },
   };

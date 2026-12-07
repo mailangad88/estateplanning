@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ShareBar from "@/components/ShareBar";
-import { seoTitle } from "@/lib/seo";
+import { metaDescription, pageTitle, seoTitle } from "@/lib/seo";
 import OfficialSources from "@/components/OfficialSources";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -40,8 +40,8 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const a = getArticle(cluster, slug);
   if (!a) return {};
   return {
-    title: seoTitle(a.title),
-    description: a.description,
+    title: pageTitle(seoTitle(a.title)),
+    description: metaDescription(a.description),
     alternates: { canonical: a.url, types: { "text/markdown": `/raw${a.url}.md` } },
     robots: isIndexable(a) ? undefined : { index: false, follow: true },
     openGraph: { type: "article", title: seoTitle(a.title), description: a.description, url: a.url, modifiedTime: a.updated },

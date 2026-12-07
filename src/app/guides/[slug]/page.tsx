@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { GUIDE_CATEGORIES, bySlug, getGuides, getPosts } from "@/lib/content";
 import { backlinksTo, resolveAll } from "@/lib/links";
@@ -14,7 +15,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const g = bySlug(getGuides(), (await params).slug);
   if (!g) return {};
-  return { title: g.title, description: g.description, alternates: { canonical: `/guides/${g.slug}` }, openGraph: { title: g.title, description: g.description, type: "article" } };
+  return { title: pageTitle(g.title), description: g.description, alternates: { canonical: `/guides/${g.slug}` }, openGraph: { title: g.title, description: g.description, type: "article" } };
 }
 
 export default async function GuidePage({ params }: Props) {

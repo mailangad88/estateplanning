@@ -1,10 +1,11 @@
+import { pageTitle } from "@/lib/seo";
 import type { Metadata } from "next";
 import { getLifeEvents } from "@/lib/content";
 import { CardGrid, Cta, PageHeader } from "@/components/ui";
 import { Band } from "@/components/landing";
 
 export const metadata: Metadata = {
-  title: "Estate planning for life's big moments",
+  title: pageTitle("Estate planning for life's big moments"),
   description: "What to put in place after a new baby, marriage, divorce, a new home, retirement and other life changes.",
   alternates: { canonical: "/life-events" },
 };

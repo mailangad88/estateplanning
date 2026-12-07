@@ -1,3 +1,4 @@
+import { pageTitle } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -9,7 +10,7 @@ import { getClusterArticles, getClusters, getPillar, isClusterServed } from "@/l
 import { breadcrumbSchema, graph, itemListSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Estate planning guides: wills, trusts, probate and more",
+  title: pageTitle("Estate planning guides: wills, trusts, probate and more"),
   description:
     "Plain-English estate planning guides from our attorneys: wills, living trusts, probate, powers of attorney, guardianship, taxes and planning for every life stage.",
   alternates: { canonical: "/learn" },

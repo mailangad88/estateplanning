@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -45,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!c) return {};
   const title = `Estate planning in ${c.name}, ${c.state.abbr}: wills, trusts and probate`;
   return {
-    title,
+    title: pageTitle(title),
     description: `Wills, living trusts, powers of attorney and probate help for families in ${c.name} and ${c.county}. Plain answers, flat-fee quotes and a free plan finder.`,
     alternates: { canonical: c.url },
   };

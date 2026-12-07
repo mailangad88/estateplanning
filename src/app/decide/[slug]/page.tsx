@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { DECISIONS, decisionPath, getDecision } from "@/config/decisions";
 import { DecisionPage } from "@/components/decision/DecisionPage";
@@ -13,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const d = getDecision((await params).slug);
   if (!d) return {};
   return {
-    title: d.title,
+    title: pageTitle(d.title),
     description: d.description,
     alternates: { canonical: decisionPath(d.slug) },
     openGraph: { title: d.title, description: d.description },

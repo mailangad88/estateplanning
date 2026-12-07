@@ -1,3 +1,4 @@
+import { pageTitle } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -11,7 +12,7 @@ import { absoluteUrl } from "@/config/site";
 import { breadcrumbSchema, definedTermSetSchema, graph } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Estate planning glossary: terms and acronyms explained",
+  title: pageTitle("Estate planning glossary: terms and acronyms explained"),
   description:
     "Plain-English definitions of estate planning terms and acronyms, from administrator to UTMA, with examples and links to the guides that explain them.",
   alternates: { canonical: "/glossary" },

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
@@ -37,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const a = bySlug(getAudiences(), slug);
   if (!a) return {};
-  return { title: a.title, description: a.description, alternates: { canonical: `/estate-planning-for/${a.slug}` } };
+  return { title: pageTitle(a.title), description: a.description, alternates: { canonical: `/estate-planning-for/${a.slug}` } };
 }
 
 function crumbs(a: Audience) {

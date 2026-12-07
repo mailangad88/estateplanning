@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { EXPLAINERS } from "@/explainers/data";
 import ExplainerPlayer from "@/explainers/Player";
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const e = EXPLAINERS.find((x) => x.slug === slug);
   if (!e) return {};
-  return { title: e.title, description: e.description, alternates: { canonical: `/explainers/${e.slug}` } };
+  return { title: pageTitle(e.title), description: e.description, alternates: { canonical: `/explainers/${e.slug}` } };
 }
 
 export default async function ExplainerPage({ params }: Props) {

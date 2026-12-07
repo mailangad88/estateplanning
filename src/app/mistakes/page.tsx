@@ -1,10 +1,11 @@
+import { pageTitle } from "@/lib/seo";
 import type { Metadata } from "next";
 import { getMistakes } from "@/lib/content";
 import { Cta, PageHeader } from "@/components/ui";
 import { KitFaqs, TopicDiagram } from "@/components/page-kit";
 
 export const metadata: Metadata = {
-  title: "Common estate planning mistakes and how families avoid them",
+  title: pageTitle("Common estate planning mistakes and how families avoid them"),
   description: "The estate planning mistakes that cause the most trouble for families, and what people do instead.",
   alternates: { canonical: "/mistakes" },
 };
