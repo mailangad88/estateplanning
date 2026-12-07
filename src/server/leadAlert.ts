@@ -39,12 +39,12 @@ export function leadAlertMessage(record: LeadRecord, appUrl: string): { subject:
   const how = record.contactMethod === "phone" ? "call" : record.contactMethod === "text" ? "text" : "email";
   const page = (record.source.landingPage ?? "").replace(/^https?:\/\/[^/]+/, "").split("?")[0] || "unknown page";
   const base = appUrl.replace(/\/$/, "");
-  const subject = `${tier} website lead: wants a ${how}${record.score.urgent ? " (urgent)" : ""}`;
+  const subject = `${tier} website lead: wants ${how === "email" ? "an" : "a"} ${how}${record.score.urgent ? " (urgent)" : ""}`;
   const text = [
     `A new lead came in through the website at ${record.receivedAt}.`,
     "",
     `How hot: ${tier}${record.score.grade ? ` (grade ${record.score.grade})` : ""}${record.score.urgent ? ", marked urgent" : ""}`,
-    `Asked for: a ${how}`,
+    `Asked for: ${how === "email" ? "an" : "a"} ${how}`,
     `Came in through: ${record.capture.tool}${record.capture.resource ? ` (${record.capture.resource})` : ""}`,
     `First page: ${page}`,
     `Source: ${record.source.utmSource ?? record.source.referrer ?? "direct"}`,
