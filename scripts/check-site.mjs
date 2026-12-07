@@ -7,6 +7,9 @@
  *      attorney (or anything else on this site and page) that are not defined on the page, and one @id
  *      defined with two different types (the "firm appears as two businesses" bug)
  *   3. duplicate heading ids on a page (they break table-of-contents and deep links)
+ *   4. on-page basics on every indexable page: exactly one <h1>, a <title>, a meta description,
+ *      a canonical link on this site, and alt text on every <img> (alt="" is fine for decoration).
+ *      Titles over 70 characters and descriptions over 170 are listed as warnings, not failures.
  *
  * Usage: npm run build && npm run check:site
  */
@@ -72,10 +75,38 @@ function resolves(href) {
   return dynamicPatterns.some((re) => re.test(p));
 }
 
-const errors = { links: [], jsonld: [], ids: [] };
+const errors = { links: [], jsonld: [], ids: [], onpage: [] };
+const warnings = { long_titles: [], long_descriptions: [] };
 const ldScriptRe = /<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g;
 const linkRe = /<a\b[^>]*\shref="(\/[^"]*)"/g;
 const headingIdRe = /<h[1-6][^>]*\sid="([^"]+)"/g;
+
+const decode = (s) => s.replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+const metaContent = (html, name) => {
+  const m = html.match(new RegExp(`<meta name="${name}" content="([^"]*)"`));
+  return m ? decode(m[1]) : undefined;
+};
+
+/** On-page SEO basics. Pages marked noindex (sign-in screens, thank-you pages) are skipped. */
+function checkOnPage(route, html) {
+  const head = html.slice(0, html.indexOf("</head>") + 1 || undefined);
+  if (/<meta name="robots" content="[^"]*noindex/.test(head)) return;
+  // Only the document's own <title>, not an SVG <title> inside the body.
+  const title = head.match(/<title>([^<]*)<\/title>/)?.[1];
+  if (!title?.trim()) errors.onpage.push(`${route}: no <title>`);
+  else if (decode(title).length > 70) warnings.long_titles.push(`${route}: ${decode(title).length} chars`);
+  const description = metaContent(head, "description");
+  if (!description?.trim()) errors.onpage.push(`${route}: no meta description`);
+  else if (description.length > 170) warnings.long_descriptions.push(`${route}: ${description.length} chars`);
+  const canonical = head.match(/<link rel="canonical" href="([^"]*)"/)?.[1];
+  if (!canonical) errors.onpage.push(`${route}: no canonical link`);
+  else if (!canonical.startsWith(SITE)) errors.onpage.push(`${route}: canonical points off the site (${canonical})`);
+  const h1s = (html.match(/<h1[\s>]/g) ?? []).length;
+  if (h1s !== 1) errors.onpage.push(`${route}: ${h1s} <h1> headings (want exactly 1)`);
+  for (const img of html.match(/<img\b[^>]*>/g) ?? []) {
+    if (!/\salt="/.test(img)) errors.onpage.push(`${route}: <img> without alt (${(img.match(/src="([^"]*)"/)?.[1] ?? "").slice(0, 60)})`);
+  }
+}
 
 function nodesOf(value, out = []) {
   if (Array.isArray(value)) value.forEach((v) => nodesOf(v, out));
@@ -96,6 +127,8 @@ for (const file of htmlFiles) {
     const href = m[1].replace(/&amp;/g, "&");
     if (!resolves(href)) errors.links.push(`${route} -> ${href}`);
   }
+
+  checkOnPage(route, html);
 
   const headingIds = new Map();
   for (const m of html.matchAll(headingIdRe)) headingIds.set(m[1], (headingIds.get(m[1]) ?? 0) + 1);
@@ -152,6 +185,12 @@ for (const [kind, list] of Object.entries(errors)) {
   for (const line of unique.slice(0, 50)) console.error(`  ${line}`);
   if (unique.length > 50) console.error(`  ...and ${unique.length - 50} more`);
 }
+for (const [kind, list] of Object.entries(warnings)) {
+  if (!list.length) continue;
+  console.warn(`\nwarning, ${kind}: ${list.length} page(s)`);
+  for (const line of list.slice(0, 10)) console.warn(`  ${line}`);
+  if (list.length > 10) console.warn(`  ...and ${list.length - 10} more`);
+}
 console.log(`check-site: ${htmlFiles.length} pages checked.`);
 if (failed) process.exit(1);
-console.log("check-site: no broken internal links, JSON-LD problems or duplicate heading ids.");
+console.log("check-site: no broken internal links, JSON-LD problems, duplicate heading ids or missing on-page basics.");
