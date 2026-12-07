@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { bySlug, getPosts } from "@/lib/content";
 import { resolveAll } from "@/lib/links";
@@ -13,7 +14,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = bySlug(getPosts(), (await params).slug);
   if (!p) return {};
-  return { title: p.title, description: p.description, alternates: { canonical: `/blog/${p.slug}` }, openGraph: { title: p.title, description: p.description, type: "article" } };
+  return { title: pageTitle(p.title), description: p.description, alternates: { canonical: `/blog/${p.slug}` }, openGraph: { title: p.title, description: p.description, type: "article" } };
 }
 
 export default async function PostPage({ params }: Props) {

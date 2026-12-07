@@ -1,3 +1,4 @@
+import { pageTitle } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -10,7 +11,7 @@ import { getStateGuides } from "@/lib/library";
 import { breadcrumbSchema, graph, itemListSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Estate planning laws by state: wills, probate and taxes",
+  title: pageTitle("Estate planning laws by state: wills, probate and taxes"),
   description:
     "State-by-state guides to will signing rules, probate, small estate limits, transfer-on-death deeds and state estate or inheritance taxes for all 50 states and DC.",
   alternates: { canonical: "/estate-planning" },

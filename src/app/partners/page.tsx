@@ -6,7 +6,7 @@ import { Cta, PageHeader } from "@/components/ui";
 
 export const metadata: Metadata = {
   title: "Working with referral partners",
-  description: `How ${firm.brandName} works with CPAs, advisors and other professionals who may refer clients: no payment, disclosure to every client, and no client information shared without a release.`,
+  description: `How ${firm.brandName} works with CPAs and advisors who refer clients: no referral payments, full disclosure, and nothing shared without a release.`,
   alternates: { canonical: "/partners" },
 };
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { bySlug, getLifeEvents } from "@/lib/content";
 import { resolveAll } from "@/lib/links";
@@ -14,7 +15,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const l = bySlug(getLifeEvents(), (await params).slug);
   if (!l) return {};
-  return { title: l.title, description: l.description, alternates: { canonical: `/life-events/${l.slug}` } };
+  return { title: pageTitle(l.title), description: l.description, alternates: { canonical: `/life-events/${l.slug}` } };
 }
 
 export default async function LifeEventPage({ params }: Props) {

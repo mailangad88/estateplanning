@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle, metaDescription } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { explainerForVideo, getVideo, VideoExplainer, videos } from "@/components/visuals/video";
@@ -16,8 +17,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const v = getVideo(slug);
   if (!v) return {};
   return {
-    title: v.title,
-    description: v.description,
+    title: pageTitle(v.title),
+    description: metaDescription(v.description),
     alternates: { canonical: `/videos/${v.slug}` },
     openGraph: {
       type: "video.other",

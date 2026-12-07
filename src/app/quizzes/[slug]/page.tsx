@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import ShareBar from "@/components/ShareBar";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, CardGrid, ReviewNote } from "@/components/ui";
@@ -19,7 +20,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const q = getQuiz((await params).slug);
   if (!q) return {};
-  return { title: q.title, description: q.description, alternates: { canonical: `/quizzes/${q.slug}` } };
+  return { title: pageTitle(q.title), description: q.description, alternates: { canonical: `/quizzes/${q.slug}` } };
 }
 
 export default async function QuizPage({ params }: Props) {

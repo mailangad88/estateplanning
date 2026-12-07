@@ -20,7 +20,7 @@ const FEATURED_GUIDES = ["how-to-make-a-will", "funding-your-trust", "guardiansh
 
 export const metadata: Metadata = {
   title: { absolute: `Estate planning attorney | ${firm.brandName}` },
-  description: `Wills, living trusts and powers of attorney for families, prepared by an Illinois estate planning attorney in our network. Flat fees, a clear plan, and a real person on the phone.`,
+  description: `Wills, living trusts and powers of attorney for families, prepared by an Illinois estate planning attorney in our network. Flat fees and a real person on the phone.`,
   alternates: { canonical: "/" },
 };
 

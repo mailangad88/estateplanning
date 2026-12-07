@@ -163,3 +163,31 @@ export function seoTitle(title: string): string {
   const head = title.split(": ")[0];
   return head !== title && head.length >= 25 && head.length <= 65 ? head : title;
 }
+
+/** Longest <title> that shows in full in a search result, near enough (Google cuts at about 600px). */
+export const TITLE_FIT = 65;
+const BRAND_SUFFIX = ` | ${firm.brandName}`;
+
+/**
+ * Page title for Next metadata. The layout template adds " | Family Future Planning"; when the page title
+ * plus that suffix would run past TITLE_FIT, the suffix is dropped (an absolute title) so the words that
+ * describe the page are the ones searchers see. The brand still shows as the site name in results.
+ */
+export function pageTitle(title: string): string | { absolute: string } {
+  return title.length + BRAND_SUFFIX.length <= TITLE_FIT ? title : { absolute: title };
+}
+
+/**
+ * Meta description that fits a search result snippet (about 160 characters). A longer one is cut at the
+ * last full sentence that fits, or failing that at a word boundary with an ellipsis. The page itself
+ * keeps the full text.
+ */
+export function metaDescription(text: string, max = 160): string {
+  const t = text.trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max + 1);
+  const sentenceEnd = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("? "), cut.lastIndexOf("! "));
+  if (sentenceEnd >= 70) return t.slice(0, sentenceEnd + 1);
+  const space = t.slice(0, max).lastIndexOf(" ");
+  return `${t.slice(0, space > 0 ? space : max - 1).replace(/[,;:\s]+$/, "")}…`;
+}

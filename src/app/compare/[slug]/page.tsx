@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { bySlug, getComparisons } from "@/lib/content";
 import { resolveAll } from "@/lib/links";
@@ -13,7 +14,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = bySlug(getComparisons(), (await params).slug);
   if (!c) return {};
-  return { title: c.title, description: c.description, alternates: { canonical: `/compare/${c.slug}` } };
+  return { title: pageTitle(c.title), description: c.description, alternates: { canonical: `/compare/${c.slug}` } };
 }
 
 export default async function ComparePage({ params }: Props) {

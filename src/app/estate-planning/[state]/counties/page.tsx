@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -29,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const s = stateOf(state);
   if (!s) return {};
   return {
-    title: `${s.name} probate by county: courts, clerks, fees and recorders`,
+    title: pageTitle(`${s.name} probate by county: courts, clerks, fees and recorders`),
     description: `County-by-county probate guides for ${s.name}: where estates are opened, where wills are filed, what each clerk charges and where deeds are recorded.`,
     alternates: { canonical: `/estate-planning/${s.slug}/counties` },
   };
