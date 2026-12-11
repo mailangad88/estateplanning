@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Handling an estate tied to Elizabethtown or a river cabin? Read [how probate works in Hardin County, Illinois](/learn/illinois/how-probate-works-in-hardin-county-illinois).
+
+Settling an estate in southeastern Illinois? See [how probate works in Gallatin County](/learn/illinois/how-probate-works-in-gallatin-county-illinois), from the Shawneetown courthouse to finding a parent's unlisted accounts.
+
+Hamilton County families can see how the McLeansboro Circuit Clerk handles a will and what happens when a parent with children from two marriages dies without one in [How probate works in Hamilton County, Illinois](/learn/illinois/how-probate-works-in-hamilton-county-illinois).
+
 Settling a parent's estate near Carmi, with old oil leases and royalty stubs to find? See [how probate works in White County, Illinois](/learn/illinois/how-probate-works-in-white-county-illinois).
 
 Living near the Indiana line? See [how probate works in Wabash County, Illinois](/learn/illinois/how-probate-works-in-wabash-county-illinois) for the Mount Carmel courthouse, the Circuit Clerk and what out-of-state heirs should expect.
