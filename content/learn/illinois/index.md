@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Handling an estate in southern Illinois? [How probate works in Johnson County, Illinois](/learn/illinois/how-probate-works-in-johnson-county-illinois) covers the Vienna courthouse, the Circuit Clerk and what happens when a child's power of attorney ends at death.
+
+Massac County families can read [how probate works in Massac County](/learn/illinois/how-probate-works-in-massac-county-illinois) for the Metropolis courthouse, the Circuit Clerk and how a surviving spouse can ask for money while the estate is open.
+
+Settling an estate in the 1st Circuit hill country? See [how probate works in Pope County, Illinois](/learn/illinois/how-probate-works-in-pope-county-illinois), including the Golconda courthouse and wooded land shared by siblings.
+
 Handling an estate tied to Elizabethtown or a river cabin? Read [how probate works in Hardin County, Illinois](/learn/illinois/how-probate-works-in-hardin-county-illinois).
 
 Settling an estate in southeastern Illinois? See [how probate works in Gallatin County](/learn/illinois/how-probate-works-in-gallatin-county-illinois), from the Shawneetown courthouse to finding a parent's unlisted accounts.
