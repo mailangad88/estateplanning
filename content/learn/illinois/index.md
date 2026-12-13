@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Families in Fairfield can read [how probate works in Wayne County, Illinois](/learn/illinois/how-probate-works-in-wayne-county-illinois), which covers the Circuit Clerk, the original will, remote hearings and a farm one child worked while the others want cash.
+
+[How probate works in Richland County, Illinois](/learn/illinois/how-probate-works-in-richland-county-illinois) covers the Olney courthouse, the Circuit Clerk, the original will and how long until a parent's house can be sold.
+
+Lawrence County families can read [how probate works in Lawrence County, Illinois](/learn/illinois/how-probate-works-in-lawrence-county-illinois) for the Lawrenceville courthouse, the original will and what happens to a financed car or truck.
+
 Crawford County families can read how the Robinson courthouse and Circuit Clerk handle an estate, plus what happens to oil and gas royalty checks, in [how probate works in Crawford County, Illinois](/learn/illinois/how-probate-works-in-crawford-county-illinois).
 
 Families in Marshall, Casey and Martinsville can read [how probate works in Clark County, Illinois](/learn/illinois/how-probate-works-in-clark-county-illinois), including the courthouse, the original will and what a handwritten note means.
