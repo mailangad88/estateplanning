@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Crawford County families can read how the Robinson courthouse and Circuit Clerk handle an estate, plus what happens to oil and gas royalty checks, in [how probate works in Crawford County, Illinois](/learn/illinois/how-probate-works-in-crawford-county-illinois).
+
+Families in Marshall, Casey and Martinsville can read [how probate works in Clark County, Illinois](/learn/illinois/how-probate-works-in-clark-county-illinois), including the courthouse, the original will and what a handwritten note means.
+
+Families in Tuscola, Arcola and Arthur can read [how probate works in Douglas County, Illinois](/learn/illinois/how-probate-works-in-douglas-county-illinois), including the courthouse, the original will and a minor grandchild's share.
+
 Handling an estate in Paris or elsewhere in Edgar County? Read [how probate works in Edgar County, Illinois](/learn/illinois/how-probate-works-in-edgar-county-illinois) for the courthouse, the original will and the steps when an heir cannot be found.
 
 If the person lived around Clinton, [how probate works in De Witt County, Illinois](/learn/illinois/how-probate-works-in-de-witt-county-illinois) covers the courthouse, the will, remote hearings and a caregiver child's possible claim.
