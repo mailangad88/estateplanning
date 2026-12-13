@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Handling an estate in Vandalia or elsewhere in Fayette County? See [how probate works in Fayette County, Illinois](/learn/illinois/how-probate-works-in-fayette-county-illinois), including what happens when the executor named in a will died first.
+
+Someone from the far southern tip of the state can read [how probate works in Alexander County, Illinois](/learn/illinois/how-probate-works-in-alexander-county-illinois) for the Cairo courthouse, the Circuit Clerk, and what to do about a house with a loan and back property taxes.
+
+If your relative lived in the southernmost county of the state, [how probate works in Pulaski County, Illinois](/learn/illinois/how-probate-works-in-pulaski-county-illinois) covers the Mound City courthouse, the Circuit Clerk and what a child who lives far away can do.
+
 Handling an estate in southern Illinois? [How probate works in Johnson County, Illinois](/learn/illinois/how-probate-works-in-johnson-county-illinois) covers the Vienna courthouse, the Circuit Clerk and what happens when a child's power of attorney ends at death.
 
 Massac County families can read [how probate works in Massac County](/learn/illinois/how-probate-works-in-massac-county-illinois) for the Metropolis courthouse, the Circuit Clerk and how a surviving spouse can ask for money while the estate is open.
