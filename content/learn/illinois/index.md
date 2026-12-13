@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Handling an estate in Watseka or elsewhere in Iroquois County? [How probate works in Iroquois County, Illinois](/learn/illinois/how-probate-works-in-iroquois-county-illinois) covers the clerk, the original will, remote hearings, case lookup and farmland with a tenant.
+
+Saline County families can read [how probate works in Saline County, Illinois](/learn/illinois/how-probate-works-in-saline-county-illinois) for the Harrisburg courthouse, the Circuit Clerk and when a small estate affidavit may replace a court case.
+
+Union County families can see where the Jonesboro court and Circuit Clerk sit and how land in a neighboring county fits in, in [how probate works in Union County, Illinois](/learn/illinois/how-probate-works-in-union-county-illinois).
+
 Settling an estate in southern Illinois? See [how probate works in Franklin County, Illinois](/learn/illinois/how-probate-works-in-franklin-county-illinois), including the Benton courthouse, the Circuit Clerk and heirs who live out of state.
 
 Families in Pinckneyville and Du Quoin can read [how probate works in Perry County, Illinois](/learn/illinois/how-probate-works-in-perry-county-illinois), including the courthouse, the Circuit Clerk and what to do when mineral rights are owned separately.
