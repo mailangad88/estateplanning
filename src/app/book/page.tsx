@@ -4,12 +4,12 @@ import { firm, LAUNCH_STATE, servedStates, SITE_DISCLAIMER, SERVED_AND, SERVED_O
 import { RichFaqList } from "@/components/money-page";
 import { Breadcrumbs } from "@/components/ui";
 import { PageHero } from "@/components/page-hero";
-import { abs, breadcrumbLd, JsonLd } from "@/lib/seo";
+import { abs, breadcrumbLd, JsonLd, pageTitle } from "@/lib/seo";
 import BookFlow from "./BookFlow";
 
 export const metadata: Metadata = {
-  title: "Book a consultation with an estate planning attorney",
-  description: `Pick a time to talk with an estate planning attorney in ${SERVED_OR} about a will, trust, powers of attorney or settling an estate. We match you with an appropriate attorney in our network.`,
+  title: pageTitle("Book a consultation with an estate planning attorney"),
+  description: `Pick a time to talk with an estate planning attorney in ${SERVED_OR} about a will, trust, power of attorney or settling an estate. Matched to an attorney in our network.`,
   alternates: { canonical: "/book" },
 };
 

@@ -2,7 +2,7 @@ import { firm } from "@/config/firm";
 import { PageHero } from "@/components/page-hero";
 import { Breadcrumbs } from "@/components/ui";
 
-export const metadata = { title: "Text message terms" };
+export const metadata = { title: "Text message terms", alternates: { canonical: "/legal/sms-terms" } };
 
 // DRAFT: must be reviewed and approved by the attorney before launch.
 export default function Page() {

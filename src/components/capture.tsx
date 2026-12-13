@@ -24,6 +24,12 @@ export function track(event: string, props: Record<string, string | number> = {}
     const w = window as unknown as { dataLayer?: object[] };
     w.dataLayer = w.dataLayer ?? [];
     w.dataLayer.push(payload);
+    // Without GTM, GA4 is loaded directly (Analytics.tsx) and needs gtag('event') rather than a dataLayer object.
+    const g = window as unknown as { __ga4Direct?: boolean; gtag?: (...args: unknown[]) => void };
+    if (g.__ga4Direct && g.gtag) {
+      const { event: name, ...params } = payload;
+      g.gtag("event", name, params);
+    }
   } catch {
     // analytics must never break the page
   }

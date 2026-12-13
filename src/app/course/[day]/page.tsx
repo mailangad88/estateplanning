@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getLessons } from "@/lib/content";
@@ -18,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { day } = await params;
   const l = getLessons().find((x) => String(x.day) === day);
   if (!l) return {};
-  return { title: l.title, description: l.description, alternates: { canonical: `/course/${l.day}` } };
+  return { title: pageTitle(l.title), description: l.description, alternates: { canonical: `/course/${l.day}` } };
 }
 
 export default async function LessonPage({ params }: Props) {

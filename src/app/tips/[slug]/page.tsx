@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SITE_DISCLAIMER } from "@/config/firm";
@@ -20,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const t = getSocialTip(slug);
   if (!t) return {};
   return {
-    title: t.title,
+    title: pageTitle(t.title),
     description: t.answer.split(". ").slice(0, 2).join(". ").slice(0, 158),
     alternates: { canonical: `/tips/${t.slug}` },
     // Drafts stay out of search until the attorney approves them; social traffic still lands here.

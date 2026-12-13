@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle, metaDescription } from "@/lib/seo";
 import ShareBar from "@/components/ShareBar";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const m = getMagnet((await params).slug);
   if (!m) return {};
   const title = `${m.title} (free ${MAGNET_FORMATS[m.format].toLowerCase()})`;
-  return { title, description: m.description, alternates: { canonical: `/free/${m.slug}` }, openGraph: { title, description: m.description } };
+  return { title: pageTitle(title), description: metaDescription(m.description), alternates: { canonical: `/free/${m.slug}` }, openGraph: { title, description: m.description } };
 }
 
 export default async function MagnetLanding({ params }: Props) {

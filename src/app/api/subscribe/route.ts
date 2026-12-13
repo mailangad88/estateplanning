@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 import { buildConsentRecord } from "@/lib/consent";
 import { postToCrm } from "@/lib/crm";
 import { subscribeSchema } from "@/lib/subscribe";
-import { CONTACT_KINDS, contactLeadRecord } from "@/server/contactLead";
+import { contactLeadRecord } from "@/server/contactLead";
 import { sendLeadAlert } from "@/server/leadAlert";
 import { getDb } from "@/server/runtime";
 import { ingestLead } from "@/server/services/leads";
@@ -46,10 +46,11 @@ export async function POST(request: Request) {
     consent,
   };
 
-  // Call-backs and questions also go to the intake queue and the firm's alert inbox.
+  // Every sign-up goes to the intake queue and the firm's alert inbox: call-backs and questions as contact
+  // requests, guides, courses and reports as resource leads. Without a CRM webhook this is the only copy.
   let stored = false;
-  const lead = CONTACT_KINDS.has(input.kind) ? contactLeadRecord(input, record.id, now, consent, pageUrl) : null;
-  if (lead && process.env.PORTAL_INGEST_LEADS === "true") {
+  const lead = contactLeadRecord(input, record.id, now, consent, pageUrl);
+  if (process.env.PORTAL_INGEST_LEADS === "true") {
     try {
       await ingestLead(await getDb(), lead, now);
       stored = true;
@@ -67,7 +68,7 @@ export async function POST(request: Request) {
   }
 
   // Tell the firm right away (generic alert, no personal details). Never fails the request.
-  if (lead) await sendLeadAlert(lead);
+  await sendLeadAlert(lead);
 
   return NextResponse.json({ ok: true });
 }

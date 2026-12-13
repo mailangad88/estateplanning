@@ -1,3 +1,4 @@
+import { pageTitle } from "@/lib/seo";
 import type { Metadata } from "next";
 import { getChecklists } from "@/lib/content";
 import { CardGrid, Cta, PageHeader } from "@/components/ui";
@@ -5,7 +6,7 @@ import { KitFaqs } from "@/components/page-kit";
 import { EmailCapture } from "@/components/capture";
 
 export const metadata: Metadata = {
-  title: "Free estate planning checklists and worksheets",
+  title: pageTitle("Free estate planning checklists and worksheets"),
   description: "Printable checklists for gathering documents, choosing guardians and executors, funding a trust and handling the first 30 days after a death.",
   alternates: { canonical: "/checklists" },
 };

@@ -9,7 +9,7 @@ import { abs, breadcrumbLd, JsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Contact us",
-  description: `Call, email, request a call back or book a consultation with an estate planning attorney in ${SERVED_OR}. Office address, hours, and what to expect when you reach out about a will, trust or probate.`,
+  description: `Call, email, request a call back or book a consultation with an estate planning attorney in ${SERVED_OR}. Office address, hours and what to expect.`,
   alternates: { canonical: "/contact" },
 };
 

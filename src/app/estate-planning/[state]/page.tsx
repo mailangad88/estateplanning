@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle, metaDescription } from "@/lib/seo";
 import ShareBar from "@/components/ShareBar";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -50,15 +51,15 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     const local = getLocalStatePages().find((x) => x.slug === state);
     if (!local) return {};
     return {
-      title: local.title,
+      title: pageTitle(local.title),
       description: local.description,
       alternates: { canonical: `/estate-planning/${local.slug}` },
       robots: local.indexable ? undefined : { index: false, follow: true },
     };
   }
   return {
-    title: s.title,
-    description: s.description,
+    title: pageTitle(s.title),
+    description: metaDescription(s.description),
     alternates: { canonical: s.url, types: { "text/markdown": `/raw${s.url}.md` } },
     robots: isIndexable(s) ? undefined : { index: false, follow: true },
     openGraph: { type: "article", title: s.title, description: s.description, url: s.url, modifiedTime: s.updated },

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import ShareBar from "@/components/ShareBar";
 import { notFound } from "next/navigation";
 import { bySlug, getChecklists } from "@/lib/content";
@@ -19,7 +20,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = bySlug(getChecklists(), (await params).slug);
   if (!c) return {};
-  return { title: c.title, description: c.description, alternates: { canonical: `/checklists/${c.slug}` } };
+  return { title: pageTitle(c.title), description: c.description, alternates: { canonical: `/checklists/${c.slug}` } };
 }
 
 export default async function ChecklistPage({ params }: Props) {

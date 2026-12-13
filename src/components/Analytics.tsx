@@ -7,6 +7,11 @@ import { track } from "@/components/capture";
 import { assignedVariants } from "@/lib/experiments";
 
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID;
+/**
+ * GA4 measurement ID (G-...). Used only when there is no GTM container: the site then loads gtag.js itself
+ * and track() forwards each event to GA4. With GTM set, GA4 lives inside GTM and this is ignored.
+ */
+export const GA4_ID = GTM_ID ? undefined : process.env.NEXT_PUBLIC_GA4_ID?.replace(/[^A-Z0-9-]/gi, "") || undefined;
 
 function pageType(path: string): string {
   const first = path.split("/")[1] ?? "";
@@ -63,6 +68,16 @@ export default function Analytics() {
 
   // Consent Mode v2 defaults (all ad and analytics storage denied) are set in src/app/layout.tsx before this
   // loads, so GTM tags wait for the visitor's choice made in CookieConsent.
+  if (!GTM_ID && GA4_ID) {
+    return (
+      <>
+        <Script id="ga4-src" strategy="afterInteractive" src={`https://www.googletagmanager.com/gtag/js?id=${GA4_ID}`} />
+        <Script id="ga4" strategy="afterInteractive">
+          {`window.__ga4Direct=true;gtag('js',new Date());gtag('config','${GA4_ID}',{send_page_view:true});`}
+        </Script>
+      </>
+    );
+  }
   if (!GTM_ID) return null;
   return (
     <Script id="gtm" strategy="afterInteractive">

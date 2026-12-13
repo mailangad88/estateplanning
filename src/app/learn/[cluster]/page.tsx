@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AnswerBox from "@/components/AnswerBox";
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const p = getPillar(cluster);
   if (!p) return {};
   return {
-    title: p.title,
+    title: pageTitle(p.title),
     description: p.description,
     alternates: { canonical: p.url, types: { "text/markdown": `/raw${p.url}.md` } },
     robots: isIndexable(p) ? undefined : { index: false, follow: true },

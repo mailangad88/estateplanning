@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import ShareBar from "@/components/ShareBar";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -38,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const c = find(state, county);
   if (!c) return {};
   return {
-    title: `${c.name} probate and estate planning guide (${c.state.abbr})`,
+    title: pageTitle(`${c.name} probate and estate planning guide (${c.state.abbr})`),
     description: `Where probate is filed in ${c.name}, ${c.state.name}: the courthouse, the clerk, filing fees, where to record a deed or transfer on death instrument, and local help.`,
     alternates: { canonical: c.url },
   };

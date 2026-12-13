@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import ShareBar from "@/components/ShareBar";
 import { notFound } from "next/navigation";
 import { TOOLS } from "@/config/tools";
@@ -67,7 +68,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const t = TOOLS.find((x) => x.slug === slug);
   if (!t) return {};
-  return { title: t.title, description: t.description, alternates: { canonical: `/tools/${t.slug}` } };
+  return { title: pageTitle(t.title), description: t.description, alternates: { canonical: `/tools/${t.slug}` } };
 }
 
 export default async function ToolPage({ params }: Props) {

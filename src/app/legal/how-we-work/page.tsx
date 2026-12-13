@@ -2,7 +2,7 @@ import { firm } from "@/config/firm";
 import { PageHero } from "@/components/page-hero";
 import { Breadcrumbs } from "@/components/ui";
 
-export const metadata = { title: "How we work" };
+export const metadata = { title: "How we work", alternates: { canonical: "/legal/how-we-work" } };
 
 // DRAFT: must be reviewed and approved by the attorney before launch.
 export default function Page() {
