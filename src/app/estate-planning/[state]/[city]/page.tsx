@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { pageTitle } from "@/lib/seo";
+import { cityTitle, pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -12,7 +12,7 @@ import { faqsFor } from "@/lib/page-faqs";
 import JsonLd from "@/components/JsonLd";
 import { PageHero } from "@/components/page-hero";
 import PageMeta from "@/components/PageMeta";
-import { servedStates } from "@/config/firm";
+import { fees as firmFees, servedStates } from "@/config/firm";
 import { countyForCity, getCities, getClusters, getPillar, getStateGuide, isClusterServed } from "@/lib/library";
 import { breadcrumbSchema, cityServiceSchema, graph } from "@/lib/schema";
 
@@ -44,10 +44,10 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { state, city } = await params;
   const c = find(state, city);
   if (!c) return {};
-  const title = `Estate planning in ${c.name}, ${c.state.abbr}: wills, trusts and probate`;
+  const title = cityTitle(c.name, c.state.abbr);
   return {
     title: pageTitle(title),
-    description: `Wills, living trusts, powers of attorney and probate help for families in ${c.name} and ${c.county}. Plain answers, flat-fee quotes and a free plan finder.`,
+    description: `Get matched with ${c.state.name === "Illinois" ? "an Illinois" : `a ${c.state.name}`} estate planning attorney for ${c.name} and ${c.county}. Wills, living trusts and probate help. Flat fees from ${firmFees.essentials}, quoted before you sign.`,
     alternates: { canonical: c.url },
   };
 }

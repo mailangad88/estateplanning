@@ -191,3 +191,71 @@ export function metaDescription(text: string, max = 160): string {
   const space = t.slice(0, max).lastIndexOf(" ");
   return `${t.slice(0, space > 0 ? space : max - 1).replace(/[,;:\s]+$/, "")}…`;
 }
+
+/*
+ * Search Console (2026-12-13): glossary pages showed for "what is a living trust" (719 impressions, position 5)
+ * and "what is a power of attorney" (position 4) with no clicks. The old titles ("Living trust: meaning in
+ * estate planning...") did not repeat the question people typed. Glossary titles now ask it.
+ */
+const KEEP_CASE = /^(HIPAA|POLST|QTIP|UTMA|ABLE|TOD|POD|ILIT|TODI|DNR|Illinois|Medicaid|Form|\(?[A-Z]{2,}\)?)$/;
+/** Terms read as a mass noun or a rule, not "a ___": "What is probate?", not "What is a probate?". */
+const NO_ARTICLE = new Set([
+  "probate", "incapacity", "intestate", "intestate succession", "per capita", "per stirpes", "portability",
+  "community property", "undue influence", "domicile", "escheat", "decanting", "testamentary capacity",
+  "transfer-on-death", "payable-on-death", "trust funding", "fiduciary duty", "step-up in basis", "tenancy by the entirety", "estate tax", "inheritance tax",
+  "joint tenancy with right of survivorship", "independent administration", "supervised administration",
+  "renunciation of will", "publication of notice", "formal proof of will", "medicaid estate recovery",
+  "waiver of bond",
+]);
+/** Plural terms: "What are letters of office?" */
+const PLURAL = new Set(["digital assets", "letters of administration", "letters of office", "letters testamentary"]);
+/** Adjectives and Latin phrases read better as "What does ___ mean?" */
+const DOES_MEAN = new Set(["intestate", "per stirpes", "per capita"]);
+/** Terms that take "the": there is only one of each. */
+const THE_ARTICLE = new Set([
+  "unlimited marital deduction", "annual gift tax exclusion", "medicaid look-back period", "slayer rule",
+  "claims bar date", "spouse's award", "child's award", "homestead exemption", "community spouse resource allowance",
+  "elective share", "residuary estate", "probate estate", "illinois form 700", "generation-skipping transfer tax",
+]);
+
+function lowerTerm(term: string): string {
+  return term
+    .split(" ")
+    .map((w) => (KEEP_CASE.test(w.replace(/[(),]/g, "")) || /[A-Z].*[A-Z]/.test(w) ? w : w.toLowerCase()))
+    .join(" ");
+}
+
+/** "What is a living trust?", "What is probate?", "What are digital assets?", "What is the slayer rule?", "What does per stirpes mean?" */
+export function glossaryQuestion(term: string): string {
+  const lower = lowerTerm(term);
+  const key = term.replace(/\s*\(.*?\)\s*/g, " ").trim().toLowerCase();
+  if (PLURAL.has(key)) return `What are ${lower}?`;
+  if (DOES_MEAN.has(key)) return `What does ${lower} mean?`;
+  if (NO_ARTICLE.has(key)) return `What is ${lower}?`;
+  if (THE_ARTICLE.has(key)) return `What is the ${lower}?`;
+  // Sound, not spelling: "a UTMA account" (you-tee-em-ay), "a unanimous", "an heir".
+  const vowelSound = (/^[aeiou]/i.test(key) && !/^(uni|use|eu|utma)/i.test(key)) || /^(heir|hour|honest)/i.test(key);
+  const article = vowelSound ? "an" : "a";
+  return `What is ${article} ${lower}?`;
+}
+
+/** Glossary page title: the question, then as much of "meaning and an example" as fits. */
+export function glossaryTitle(term: string): string {
+  const q = glossaryQuestion(term);
+  const tails = q.endsWith("mean?") ? [" Plain English, with an example", " With an example", ""] : [" Meaning, with an example", " Meaning and example", ""];
+  for (const tail of tails) {
+    if ((q + tail).length <= TITLE_FIT) return q + tail;
+  }
+  return q;
+}
+
+/**
+ * City page title. Search Console showed these pages for "[city] il estate planning lawyer" (St. Charles at
+ * position 7, Palatine 8, Naperville 9) while the title said only "Estate planning in X". The referral network
+ * finds the visitor an attorney, so "Find an estate planning attorney" is accurate and matches the search.
+ */
+export function cityTitle(city: string, abbr: string): string {
+  const base = `Find an estate planning attorney in ${city}, ${abbr}`;
+  const withTail = `${base}: flat-fee wills and trusts`;
+  return withTail.length <= TITLE_FIT ? withTail : base;
+}
