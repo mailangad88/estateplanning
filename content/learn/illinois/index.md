@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Families in Cambridge, Kewanee and Geneseo can read [how probate works in Henry County, Illinois](/learn/illinois/how-probate-works-in-henry-county-illinois), including the courthouse, remote hearing notice and what a second spouse and stepchildren inherit.
+
+Jefferson County families can read [how probate works in Jefferson County, Illinois](/learn/illinois/how-probate-works-in-jefferson-county-illinois) for the Mount Vernon courthouse, the Circuit Clerk and what happens when an adult child's power of attorney ends at a parent's death.
+
+Handling an estate in Freeport or elsewhere in Stephenson County? See [how probate works in Stephenson County](/learn/illinois/how-probate-works-in-stephenson-county), including the courthouse, filing the will and outdated beneficiary forms.
+
 Families in the 4th Judicial Circuit can read [how probate works in Effingham County, Illinois](/learn/illinois/how-probate-works-in-effingham-county), which covers the Effingham clerk, filing the will, self-help and what a parent's living trust changes.
 
 Handling an estate in Galesburg or elsewhere in Knox County? See [how probate works in Knox County, Illinois](/learn/illinois/how-probate-works-in-knox-county-illinois), including the courthouse, filing the will and what to do if the original is missing.
