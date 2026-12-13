@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Owning a cabin or rental near Galena, or settling an estate there? See [how probate works in Jo Daviess County, Illinois](/learn/illinois/how-probate-works-in-jo-daviess-county-illinois), including the temporary court location and which county handles a vacation home.
+
+Families in Princeton, Spring Valley and Ladd can read [how probate works in Bureau County, Illinois](/learn/illinois/how-probate-works-in-bureau-county-illinois), including the courthouse, the original will and what a widow can do to stay in the house.
+
+Handling an estate in Hillsboro and want the clerk, the original will and a truck or guns with no will explained? See [how probate works in Montgomery County, Illinois](/learn/illinois/how-probate-works-in-montgomery-county-illinois).
+
 Probate in Carlinville and the rest of Macoupin County runs through the Circuit Clerk on East Main Street, and [how probate works in Macoupin County, Illinois](/learn/illinois/how-probate-works-in-macoupin-county-illinois) also covers what to do when siblings disagree about selling a parent's house.
 
 Handling an estate in Shelbyville or elsewhere in the county? See [how probate works in Shelby County, Illinois](/learn/illinois/how-probate-works-in-shelby-county-illinois), including the courthouse, the clerk and a gift to a child who died first.
