@@ -30,7 +30,11 @@ export const firm = {
   /** What the site promises about response time. Keep it true. */
   responseTime: "the same day during office hours", // Angad, 2026-11-08
   /** Profile URLs (state bar, Google Business Profile and similar) that identify the firm. Empty omits sameAs from structured data. */
-  sameAs: [] as string[],
+  sameAs: [
+    // Free profiles that name this site, added 2026-12-13. Add Bing Places, Yelp, BBB, Facebook,
+    // LinkedIn and Apple once each listing is verified and has a public URL. Keep NAP identical.
+    "https://www.youtube.com/@familyfutureplanning",
+  ] as string[],
   /**
    * Booking page embedded after a consult request (Calendly, Cal.com, Lawmatics or Clio Grow).
    * Must be an https URL the scheduler allows in an iframe. Null keeps the "our team will reach out"
