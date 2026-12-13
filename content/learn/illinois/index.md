@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Estate in Carlyle or Breese? See [how probate works in Clinton County, Illinois](/learn/illinois/how-probate-works-in-clinton-county-illinois), with the courthouse, clerk, will filing, Zoom hearings and a parent's safe deposit box.
+
+Families in Taylorville and Pana can read [how probate works in Christian County, Illinois](/learn/illinois/how-probate-works-in-christian-county-illinois) for the courthouse, the clerk and what to do when a relative doubts the will.
+
+Handling an estate in Chester, Sparta or Red Bud? See [how probate works in Randolph County, Illinois](/learn/illinois/how-probate-works-in-randolph-county-illinois), including the courthouse, the Circuit Clerk and what happens when no one will serve.
+
 Monroe County families in Waterloo and Columbia can read [how probate works in Monroe County, Illinois](/learn/illinois/how-probate-works-in-monroe-county-illinois), which covers the courthouse, the Circuit Clerk, filing a will and a parent with land in Missouri.
 
 Fulton County families can find the Lewistown courthouse and clerk, Zoom rules, self-help sites and the estate inventory in [How probate works in Fulton County, Illinois](/learn/illinois/how-probate-works-in-fulton-county-illinois).
