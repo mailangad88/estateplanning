@@ -30,5 +30,7 @@ describe("duplicate titles", () => {
       }
     }
     expect(clashes).toEqual([]);
-  });
+    // Pairwise over every article title: about 3s locally and just past vitest's 5s default on CI runners
+    // once the county probate pages landed, so it gets its own budget.
+  }, 30_000);
 });
