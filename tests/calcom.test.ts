@@ -42,3 +42,28 @@ describe("calcom payload", () => {
     expect(parseCalcomPayload("nope")).toBeNull();
   });
 });
+
+describe("calcom booking with no lead", () => {
+  it("reads name, phone, start time and notes", () => {
+    const b = parseCalcomPayload(
+      body("BOOKING_CREATED", {
+        startTime: "2026-12-20T15:00:00Z",
+        attendees: [{ email: "Sam@Example.com", name: "Sam Lee Park" }],
+        responses: { attendeePhoneNumber: { value: "+16305550100" }, notes: { value: "Need a trust" } },
+      }),
+    );
+    expect(b).toMatchObject({ name: "Sam Lee Park", phone: "+16305550100", startTime: "2026-12-20T15:00:00Z", notes: "Need a trust" });
+  });
+  it("builds a call-back lead from the booking", async () => {
+    const { bookingLeadRecord } = await import("@/server/bookingLead");
+    const b = parseCalcomPayload(body("BOOKING_CREATED", { attendees: [{ email: "sam@example.com", name: "Sam Lee Park", phoneNumber: "6305550100" }] }))!;
+    const lead = bookingLeadRecord(b, "id1", new Date("2026-12-13T00:00:00Z"))!;
+    expect(lead.contact).toMatchObject({ firstName: "Sam", lastName: "Lee Park", email: "sam@example.com", phone: "6305550100", state: "IL" });
+    expect(lead.capture).toMatchObject({ tool: "callback", resource: "calcom-booking" });
+    expect(lead.contactMethod).toBe("phone");
+  });
+  it("needs an email", async () => {
+    const { bookingLeadRecord } = await import("@/server/bookingLead");
+    expect(bookingLeadRecord({ event: "BOOKING_CREATED", emails: [] }, "x", new Date())).toBeNull();
+  });
+});

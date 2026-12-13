@@ -201,6 +201,226 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Handling an estate in Vandalia or elsewhere in Fayette County? See [how probate works in Fayette County, Illinois](/learn/illinois/how-probate-works-in-fayette-county-illinois), including what happens when the executor named in a will died first.
+
+Someone from the far southern tip of the state can read [how probate works in Alexander County, Illinois](/learn/illinois/how-probate-works-in-alexander-county-illinois) for the Cairo courthouse, the Circuit Clerk, and what to do about a house with a loan and back property taxes.
+
+If your relative lived in the southernmost county of the state, [how probate works in Pulaski County, Illinois](/learn/illinois/how-probate-works-in-pulaski-county-illinois) covers the Mound City courthouse, the Circuit Clerk and what a child who lives far away can do.
+
+Handling an estate in southern Illinois? [How probate works in Johnson County, Illinois](/learn/illinois/how-probate-works-in-johnson-county-illinois) covers the Vienna courthouse, the Circuit Clerk and what happens when a child's power of attorney ends at death.
+
+Massac County families can read [how probate works in Massac County](/learn/illinois/how-probate-works-in-massac-county-illinois) for the Metropolis courthouse, the Circuit Clerk and how a surviving spouse can ask for money while the estate is open.
+
+Settling an estate in the 1st Circuit hill country? See [how probate works in Pope County, Illinois](/learn/illinois/how-probate-works-in-pope-county-illinois), including the Golconda courthouse and wooded land shared by siblings.
+
+Handling an estate tied to Elizabethtown or a river cabin? Read [how probate works in Hardin County, Illinois](/learn/illinois/how-probate-works-in-hardin-county-illinois).
+
+Settling an estate in southeastern Illinois? See [how probate works in Gallatin County](/learn/illinois/how-probate-works-in-gallatin-county-illinois), from the Shawneetown courthouse to finding a parent's unlisted accounts.
+
+Hamilton County families can see how the McLeansboro Circuit Clerk handles a will and what happens when a parent with children from two marriages dies without one in [How probate works in Hamilton County, Illinois](/learn/illinois/how-probate-works-in-hamilton-county-illinois).
+
+Settling a parent's estate near Carmi, with old oil leases and royalty stubs to find? See [how probate works in White County, Illinois](/learn/illinois/how-probate-works-in-white-county-illinois).
+
+Living near the Indiana line? See [how probate works in Wabash County, Illinois](/learn/illinois/how-probate-works-in-wabash-county-illinois) for the Mount Carmel courthouse, the Circuit Clerk and what out-of-state heirs should expect.
+
+Families in Albion and West Salem can read [how probate works in Edwards County, Illinois](/learn/illinois/how-probate-works-in-edwards-county-illinois), including the courthouse, the clerk, remote hearings and land still titled to a grandparent.
+
+Families in Fairfield can read [how probate works in Wayne County, Illinois](/learn/illinois/how-probate-works-in-wayne-county-illinois), which covers the Circuit Clerk, the original will, remote hearings and a farm one child worked while the others want cash.
+
+[How probate works in Richland County, Illinois](/learn/illinois/how-probate-works-in-richland-county-illinois) covers the Olney courthouse, the Circuit Clerk, the original will and how long until a parent's house can be sold.
+
+Lawrence County families can read [how probate works in Lawrence County, Illinois](/learn/illinois/how-probate-works-in-lawrence-county-illinois) for the Lawrenceville courthouse, the original will and what happens to a financed car or truck.
+
+Crawford County families can read how the Robinson courthouse and Circuit Clerk handle an estate, plus what happens to oil and gas royalty checks, in [how probate works in Crawford County, Illinois](/learn/illinois/how-probate-works-in-crawford-county-illinois).
+
+Families in Marshall, Casey and Martinsville can read [how probate works in Clark County, Illinois](/learn/illinois/how-probate-works-in-clark-county-illinois), including the courthouse, the original will and what a handwritten note means.
+
+Families in Tuscola, Arcola and Arthur can read [how probate works in Douglas County, Illinois](/learn/illinois/how-probate-works-in-douglas-county-illinois), including the courthouse, the original will and a minor grandchild's share.
+
+Handling an estate in Paris or elsewhere in Edgar County? Read [how probate works in Edgar County, Illinois](/learn/illinois/how-probate-works-in-edgar-county-illinois) for the courthouse, the original will and the steps when an heir cannot be found.
+
+If the person lived around Clinton, [how probate works in De Witt County, Illinois](/learn/illinois/how-probate-works-in-de-witt-county-illinois) covers the courthouse, the will, remote hearings and a caregiver child's possible claim.
+
+Handling an estate in the northwest corner of the state, including a decades-old will that names people who have died, is covered in [how probate works in Carroll County, Illinois](/learn/illinois/how-probate-works-in-carroll-county-illinois).
+
+Owning a cabin or rental near Galena, or settling an estate there? See [how probate works in Jo Daviess County, Illinois](/learn/illinois/how-probate-works-in-jo-daviess-county-illinois), including the temporary court location and which county handles a vacation home.
+
+Families in Princeton, Spring Valley and Ladd can read [how probate works in Bureau County, Illinois](/learn/illinois/how-probate-works-in-bureau-county-illinois), including the courthouse, the original will and what a widow can do to stay in the house.
+
+Handling an estate in Hillsboro and want the clerk, the original will and a truck or guns with no will explained? See [how probate works in Montgomery County, Illinois](/learn/illinois/how-probate-works-in-montgomery-county-illinois).
+
+Probate in Carlinville and the rest of Macoupin County runs through the Circuit Clerk on East Main Street, and [how probate works in Macoupin County, Illinois](/learn/illinois/how-probate-works-in-macoupin-county-illinois) also covers what to do when siblings disagree about selling a parent's house.
+
+Handling an estate in Shelbyville or elsewhere in the county? See [how probate works in Shelby County, Illinois](/learn/illinois/how-probate-works-in-shelby-county-illinois), including the courthouse, the clerk and a gift to a child who died first.
+
+Handling an estate in Lincoln or elsewhere in the county? See [how probate works in Logan County](/learn/illinois/how-probate-works-in-logan-county-illinois), including the courthouse, e-filing and a house left empty after a nursing home stay.
+
+Handling an estate in Watseka or elsewhere in Iroquois County? [How probate works in Iroquois County, Illinois](/learn/illinois/how-probate-works-in-iroquois-county-illinois) covers the clerk, the original will, remote hearings, case lookup and farmland with a tenant.
+
+Saline County families can read [how probate works in Saline County, Illinois](/learn/illinois/how-probate-works-in-saline-county-illinois) for the Harrisburg courthouse, the Circuit Clerk and when a small estate affidavit may replace a court case.
+
+Union County families can see where the Jonesboro court and Circuit Clerk sit and how land in a neighboring county fits in, in [how probate works in Union County, Illinois](/learn/illinois/how-probate-works-in-union-county-illinois).
+
+Settling an estate in southern Illinois? See [how probate works in Franklin County, Illinois](/learn/illinois/how-probate-works-in-franklin-county-illinois), including the Benton courthouse, the Circuit Clerk and heirs who live out of state.
+
+Families in Pinckneyville and Du Quoin can read [how probate works in Perry County, Illinois](/learn/illinois/how-probate-works-in-perry-county-illinois), including the courthouse, the Circuit Clerk and what to do when mineral rights are owned separately.
+
+Families in Nashville, Okawville and Irvington can read [how probate works in Washington County, Illinois](/learn/illinois/how-probate-works-in-washington-county-illinois) for the courthouse, the clerk, case lookup and what to do about rented farmland.
+
+Estate in Carlyle or Breese? See [how probate works in Clinton County, Illinois](/learn/illinois/how-probate-works-in-clinton-county-illinois), with the courthouse, clerk, will filing, Zoom hearings and a parent's safe deposit box.
+
+Families in Taylorville and Pana can read [how probate works in Christian County, Illinois](/learn/illinois/how-probate-works-in-christian-county-illinois) for the courthouse, the clerk and what to do when a relative doubts the will.
+
+Handling an estate in Chester, Sparta or Red Bud? See [how probate works in Randolph County, Illinois](/learn/illinois/how-probate-works-in-randolph-county-illinois), including the courthouse, the Circuit Clerk and what happens when no one will serve.
+
+Monroe County families in Waterloo and Columbia can read [how probate works in Monroe County, Illinois](/learn/illinois/how-probate-works-in-monroe-county-illinois), which covers the courthouse, the Circuit Clerk, filing a will and a parent with land in Missouri.
+
+Fulton County families can find the Lewistown courthouse and clerk, Zoom rules, self-help sites and the estate inventory in [How probate works in Fulton County, Illinois](/learn/illinois/how-probate-works-in-fulton-county-illinois).
+
+Handling an estate in Jacksonville? [How probate works in Morgan County, Illinois](/learn/illinois/how-probate-works-in-morgan-county-illinois) covers the courthouse and clerk, filing the will, remote hearings, self-help, case lookup and what to know when the executor is also an heir.
+
+Families around Salem and Centralia can read [how probate works in Marion County, Illinois](/learn/illinois/how-probate-works-in-marion-county-illinois) for the courthouse and clerk, remote hearings, case lookup and retitling a parent's truck.
+
+Livingston County families in Pontiac and nearby can read [how probate works in Livingston County, Illinois](/learn/illinois/how-probate-works-in-livingston-county-illinois), including the courthouse, e-filing, remote hearings and farmland passing to several children.
+
+Lee County families can see where the Dixon Circuit Clerk sits, how an estate opens and how a guardianship ends at death in [How probate works in Lee County, Illinois](/learn/illinois/how-probate-works-in-lee-county-illinois).
+
+Families in Cambridge, Kewanee and Geneseo can read [how probate works in Henry County, Illinois](/learn/illinois/how-probate-works-in-henry-county-illinois), including the courthouse, remote hearing notice and what a second spouse and stepchildren inherit.
+
+Jefferson County families can read [how probate works in Jefferson County, Illinois](/learn/illinois/how-probate-works-in-jefferson-county-illinois) for the Mount Vernon courthouse, the Circuit Clerk and what happens when an adult child's power of attorney ends at a parent's death.
+
+Handling an estate in Freeport or elsewhere in Stephenson County? See [how probate works in Stephenson County](/learn/illinois/how-probate-works-in-stephenson-county), including the courthouse, filing the will and outdated beneficiary forms.
+
+Families in the 4th Judicial Circuit can read [how probate works in Effingham County, Illinois](/learn/illinois/how-probate-works-in-effingham-county), which covers the Effingham clerk, filing the will, self-help and what a parent's living trust changes.
+
+Handling an estate in Galesburg or elsewhere in Knox County? See [how probate works in Knox County, Illinois](/learn/illinois/how-probate-works-in-knox-county-illinois), including the courthouse, filing the will and what to do if the original is missing.
+
+Families in Charleston and Mattoon can read [how probate works in Coles County, Illinois](/learn/illinois/how-probate-works-in-coles-county-illinois), which covers the courthouse, the original will and an executor's first 30 days.
+
+Families in Marion, Herrin and Carterville can read [how probate works in Williamson County, Illinois](/learn/illinois/how-probate-works-in-williamson-county-illinois) for the courthouse, the clerk, filing the will and how a parent's debts are paid.
+
+Families in Sterling, Rock Falls and Morrison can read [how probate works in Whiteside County](/learn/illinois/how-probate-works-in-whiteside-county) for the courthouse, the clerk, remote hearings and what happens when a parent died on Medicaid.
+
+Grundy County families can read [how probate works in Grundy County, Illinois](/learn/illinois/how-probate-works-in-grundy-county-illinois) for the Morris courthouse, filing the original will, in-person hearings and how a surviving spouse's bank accounts pass.
+
+Jackson County families in Murphysboro and Carbondale can read [how probate works in Jackson County, Illinois](/learn/illinois/how-probate-works-in-jackson-county-illinois), which covers the courthouse, the Circuit Clerk, filing the will and what happens when someone dies with no will.
+
+Probate in Ogle County: [how probate works in Ogle County, Illinois](/learn/illinois/how-probate-works-in-ogle-county), covering the Oregon Judicial Center, the Circuit Clerk, remote hearings and an executor who lives out of state.
+
+Settling an estate in Belvidere or elsewhere in Boone County? Read [how probate works in Boone County, Illinois](/learn/illinois/how-probate-works-in-boone-county-illinois) for the courthouse, e-filing, self-help and why a house needs more than a small estate affidavit.
+
+Families in Quincy and across the county can read [how probate works in Adams County, Illinois](/learn/illinois/how-probate-works-in-adams-county-illinois), including where to file the original will and what to do if a relative suspects a caregiver pressured the parent.
+
+Vermilion County, Illinois families can see where the Danville Circuit Clerk is, what to do with the original will and how a modest estate avoids court costs in [How probate works in Vermilion County, Illinois](/learn/illinois/how-probate-works-in-vermilion-county).
+
+Settling an estate in Ottawa, Peru, Streator or Mendota? See [how probate works in LaSalle County](/learn/illinois/how-probate-works-in-lasalle-county), including the courthouse, the original will and how cabins, boats and vehicles pass.
+
+Tazewell County families can read [how probate works in Tazewell County, Illinois](/learn/illinois/how-probate-works-in-tazewell-county), which covers the Pekin courthouse, filing the original will, remote hearings, self-help, case lookup and what to do when only a copy of the will turns up.
+
+Decatur and Macon County families can read [how probate works in Macon County, Illinois](/learn/illinois/how-probate-works-in-macon-county-illinois) for the courthouse, the clerk, the original will and why a pension or 401(k) follows its beneficiary form.
+
+Parent in Moline or Rock Island, executor across the river? See [how probate works in Rock Island County](/learn/illinois/how-probate-works-in-rock-island-county) for the clerk, the will, remote hearings and Illinois venue.
+
+Kankakee, Bourbonnais, Bradley or Manteno families can read [how probate works in Kankakee County](/learn/illinois/how-probate-works-in-kankakee-county) for the clerk's Room 209, e-filing, remote hearings and Medicaid estate recovery.
+
+Living in Sycamore, DeKalb or Genoa? See [how probate works in DeKalb County, Illinois](/learn/illinois/how-probate-works-in-dekalb-county-illinois), including the courthouse, e-filing and a parent's rented farmland.
+
+Kendall County families can read [how probate works in Kendall County](/learn/illinois/how-probate-works-in-kendall-county), covering the Yorkville Circuit Clerk, will filing, remote appearances and what happens to a parent's mortgaged house.
+
+Handling an estate in Bloomington or Normal? See [how probate works in McLean County](/learn/illinois/how-probate-works-in-mclean-county), including the Law and Justice Center, e-filing, remote hearings and what siblings do with a shared house.
+
+If the estate belongs in Belleville, O'Fallon or East St. Louis, [how probate works in St. Clair County, Illinois](/learn/illinois/how-probate-works-in-st-clair-county-illinois) covers the courthouse, the Circuit Clerk, filing the will, Zoom and case lookup.
+
+Madison County, Illinois families can read [how probate works in Madison County, Illinois](/learn/illinois/how-probate-works-in-madison-county-illinois), covering the Edwardsville courthouse, e-filing, Zoom hearings and case search.
+
+Probate for a Champaign, Urbana, Rantoul or Mahomet family runs through the Urbana courthouse: see [how probate works in Champaign County](/learn/illinois/how-probate-works-in-champaign-county).
+
+Settling an estate in Peoria, Peoria Heights, Chillicothe or Dunlap? See [how probate works in Peoria County](/learn/illinois/how-probate-works-in-peoria-county), including the clerk's office, will filing, Zoom requests and who serves if no one will.
+
+Handling an estate in Springfield, Chatham or Rochester? See [how probate works in Sangamon County](/learn/illinois/how-probate-works-in-sangamon-county), including the courthouse, e-filing, case lookup and a pension example.
+
+Rockford families can read [how probate works in Winnebago County, Illinois](/learn/illinois/how-probate-works-in-winnebago-county), covering the courthouse, filing the original will, remote hearings and case lookup.
+
+Lived in Woodstock, Crystal Lake, Algonquin or Huntley? See [how probate works in McHenry County](/learn/illinois/how-probate-works-in-mchenry-county), from the Room 136 will filing to remote hearings and a family farm example.
+
+Lake County, Illinois families can see where the Waukegan courthouse is, how the original will is filed and how remote hearings work in [how probate works in Lake County, Illinois](/learn/illinois/how-probate-works-in-lake-county-illinois).
+
+Handling an estate in Joliet, Bolingbrook or Plainfield? See [how probate works in Will County](/learn/illinois/how-probate-works-in-will-county) for where the clerk takes the will, how estates are e-filed and what independent administration allows.
+
+[How probate works in DuPage County](/learn/illinois/how-probate-works-in-dupage-county) covers the Wheaton courthouse, filing the will and petition, remote hearings and finding a case online.
+
+Fox Valley families can follow [how probate works in Kane County](/learn/illinois/how-probate-works-in-kane-county), from the Geneva courthouse and the clerk's original-will rule to e-filing, Zoom hearings and the online case search.
+
+[How to transfer a house to your child in Illinois](/learn/illinois/how-to-transfer-a-house-to-your-child-in-illinois) compares a deed now, joint tenancy, a TODI, a living trust, a will and a life estate on timing, control, tax basis, Medicaid and probate.
+
+Covering the bills between admission and approval, from Medicare rehab days to spending down savings, is explained in [how to pay for a nursing home before Medicaid in Illinois](/learn/illinois/paying-for-a-nursing-home-before-medicaid-in-illinois).
+
+For a Chicago or suburban estate, [how probate works in Cook County](/learn/illinois/how-probate-works-in-cook-county) covers the Probate Division at the Daley Center, why the clerk says to hire an attorney to open an estate, the usual timeline and the clerk's online case search.
+
+If a parent or spouse is in hospice, [what to sign first when someone is in hospice in Illinois](/learn/illinois/estate-planning-when-someone-is-in-hospice-in-illinois) covers bedside and video will signings, signing for someone who cannot hold a pen, and what happens if capacity is gone.
+
+Divorced parents who expect the other parent to raise the children can still choose who controls the money, as explained in [estate planning for divorced parents in Illinois](/learn/illinois/estate-planning-for-divorced-parents-in-illinois).
+
+If you are in your 20s or 30s with no kids or a new partner, [estate planning in your 20s and 30s in Illinois](/learn/illinois/estate-planning-for-young-adults-in-illinois) covers who inherits, powers of attorney, your 401(k) form and protecting a partner, with a starter checklist.
+
+Empty nesters can work through [updating your estate plan when the kids are grown](/learn/illinois/updating-your-estate-plan-when-kids-are-grown-in-illinois), with a document-by-document review table covering the guardian clause, adult children as executor or agent, equal or unequal shares, and when to move from a will to a trust.
+
+If you just closed on a home, [estate planning after buying a house in Illinois](/learn/illinois/estate-planning-after-buying-a-house-in-illinois) covers how to check your deed, what happens to the mortgage at a death, TODI or trust, life insurance and unmarried co-buyers, with a 90-day checklist.
+
+If you are the adult child, [helping aging parents with estate planning in Illinois](/learn/illinois/helping-aging-parents-with-estate-planning-in-illinois) covers auditing their papers, booking the attorney and why your parent must decide alone.
+
+If you own firearms, [estate planning for gun owners in Illinois](/learn/illinois/estate-planning-for-gun-owners-in-illinois) shows how to name recipients who can legally hold them, prepare your executor and write a letter of instruction.
+
+[Will vs. trust in Illinois](/learn/illinois/will-vs-trust-in-illinois) sorts common family situations into a will alone, a will plus a TODI and beneficiary forms, or a living trust, and shows what a trust does for children.
+
+If you own a business, [estate planning for small business owners in Illinois](/learn/illinois/estate-planning-for-small-business-owners-in-illinois) shows what happens to a sole proprietorship, LLC, corporation or partnership at death and which document covers each gap.
+
+Just married? [Estate planning after getting married in Illinois](/learn/illinois/estate-planning-for-newlyweds-in-illinois) explains why marriage does not revoke an old will, what a new spouse inherits by law, whether to hold the home as tenants by the entirety, and a first-year update checklist.
+
+Named in a will and not sure what the role involves? [What does an executor do in Illinois](/learn/illinois/what-does-an-executor-do-in-illinois) lays out the job in order, from filing the will to the discharge order, with a link to the page on each step.
+
+[Who is next of kin in Illinois](/learn/illinois/who-is-next-of-kin-in-illinois) compares the four separate orders Illinois uses for medical decisions, inheritance, the funeral and appointment as administrator, with a worked family example.
+
+Veterans and service members can see why SGLI and VGLI forms override a will, what to sign before a deployment and what survivors need to claim VA benefits in [estate planning for veterans and military families in Illinois](/learn/illinois/estate-planning-for-veterans-and-military-families-in-illinois).
+
+[How to make a will in Illinois](/learn/illinois/how-to-make-a-will-in-illinois) walks through the ten steps in order, from the asset list and backup choices to signing day with two witnesses and storing the original.
+
+Teachers, nurses at public hospitals, police, firefighters and other public workers can line up pension, 403(b), 457(b) and group life forms with a will, guardian and powers of attorney in [estate planning for teachers and public employees in Illinois](/learn/illinois/estate-planning-for-teachers-and-public-employees-in-illinois).
+
+If you want to swap an executor, add a gift or update after a marriage or divorce, [how to change a will in Illinois](/learn/illinois/how-to-change-a-will-in-illinois) shows which change needs a witnessed codicil, which needs a new will, and why pen edits on the original fail.
+
+[How to revoke a health care power of attorney in Illinois](/learn/illinois/how-to-revoke-a-health-care-power-of-attorney-in-illinois) explains the three ways to revoke under 755 ILCS 45/4-6, the 30-day delay option, and how to make sure doctors, hospitals and care facilities stop relying on the old form.
+
+For the months between a parent's death and the sale, [taking care of a deceased parent's house in Illinois](/learn/illinois/taking-care-of-a-deceased-parents-house-in-illinois) explains who has authority over the house, who pays the mortgage, taxes and utilities, and how to handle a sibling who lives there.
+
+If you own a two-flat, rented condos or a small building, [estate planning for rental property owners in Illinois](/learn/illinois/estate-planning-for-rental-property-owners-in-illinois) compares an LLC, a living trust, a land trust, a TODI and joint title, and shows who collects rent during incapacity and probate.
+
+If you are thinking about a kit or a homemade trust, [can I make my own living trust in Illinois](/learn/illinois/can-i-make-my-own-living-trust-in-illinois) explains what the Trust Code requires and the steps where do-it-yourself trusts usually break, from the deed to the Illinois estate tax.
+
+If you are your parent's agent and the house needs to be sold, [can a power of attorney sell a house in Illinois](/learn/illinois/can-a-power-of-attorney-sell-a-house-in-illinois) covers what the title company asks for, where the money goes and who signs the deed when a trust holds the house or your parent has died.
+
+Parents worried about an inheritance landing in the hands of a child who struggles with substance use can read [how to leave money to a child with addiction in Illinois](/learn/illinois/how-to-leave-money-to-a-child-with-addiction-in-illinois), which covers spendthrift trust terms, choosing a sibling or professional trustee, and keeping shares fair.
+
+Worried Medicaid will take a parent's house? [How to protect your house from a nursing home in Illinois](/learn/illinois/protecting-your-house-from-a-nursing-home-in-illinois) goes move by move through a spouse at home, gifts and the look-back, allowed transfers, a TODI or trust, a sale and estate recovery.
+
+Parents who want one child to keep the family home can compare a will, a TODI, a trust and a deed in [how to leave the house to one child in Illinois](/learn/illinois/how-to-leave-the-house-to-one-child-in-illinois), including buyout clauses and ways to head off a contest.
+
+If you have been widowed, [estate planning after your spouse dies in Illinois](/learn/illinois/estate-planning-after-your-spouse-dies-in-illinois) sets out the order for replacing your will, both powers of attorney, beneficiary forms and house title, and rechecking the $4 million estate tax line.
+
+Wondering whether a parent's credit cards, hospital bills or nursing home balance are now yours? [Do you inherit your parents' debt in Illinois](/learn/illinois/do-you-inherit-your-parents-debt-in-illinois) sorts each debt by who owes it after death and when a child can be personally liable.
+
+If you are wondering whether a relative left you anything, [how to find out if you are named in a will in Illinois](/learn/illinois/how-to-find-out-if-you-are-named-in-a-will-in-illinois) shows where wills, trusts, beneficiary forms and unclaimed property surface after a death, who gets notice, and which deadlines run from the admission date.
+
+Wondering whether you can write your own will? [Do I need a lawyer to make a will in Illinois?](/learn/illinois/do-i-need-a-lawyer-for-a-will-in-illinois) explains that the law does not require one and sorts the seven Illinois situations where a do-it-yourself will tends to fail.
+
+New parents can see the whole first plan, from guardian and backup to a children's trust, emergency guardian papers and both powers of attorney, in [estate planning for new parents in Illinois](/learn/illinois/estate-planning-for-new-parents-in-illinois).
+
+Retiring here? [Estate planning for retirees in Illinois](/learn/illinois/estate-planning-for-retirees-in-illinois) walks through the decisions that change at retirement, from 401(k) rollovers and pension survivor forms to nursing home costs, the house, incapacity documents and the $4 million estate tax line.
+
+An adult child cannot get power of attorney alone; [how to get power of attorney for a parent in Illinois](/learn/illinois/how-to-get-power-of-attorney-for-a-parent-in-illinois) walks through the parent's signing, the capacity question, both statutory forms, a parent who refuses, and using the documents at the bank and with Social Security.
+
+Making a plan from scratch? The [Illinois estate planning checklist](/learn/illinois/estate-planning-checklist-illinois) goes document by document, with each Illinois signing rule and what to gather before meeting an attorney.
+
 If a late spouse or parent is still on the deed, see [how to remove a deceased owner from a deed in Illinois](/learn/illinois/how-to-remove-a-deceased-owner-from-a-deed-in-illinois) for what to record and where.
 
 Wondering whether money you inherit is split in a divorce? Read [is an inheritance marital property in Illinois](/learn/illinois/is-inheritance-marital-property-in-illinois) for how mixing, tracing and trusts affect it.
