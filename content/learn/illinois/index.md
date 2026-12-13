@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Settling a parent's estate near Carmi, with old oil leases and royalty stubs to find? See [how probate works in White County, Illinois](/learn/illinois/how-probate-works-in-white-county-illinois).
+
+Living near the Indiana line? See [how probate works in Wabash County, Illinois](/learn/illinois/how-probate-works-in-wabash-county-illinois) for the Mount Carmel courthouse, the Circuit Clerk and what out-of-state heirs should expect.
+
+Families in Albion and West Salem can read [how probate works in Edwards County, Illinois](/learn/illinois/how-probate-works-in-edwards-county-illinois), including the courthouse, the clerk, remote hearings and land still titled to a grandparent.
+
 Families in Fairfield can read [how probate works in Wayne County, Illinois](/learn/illinois/how-probate-works-in-wayne-county-illinois), which covers the Circuit Clerk, the original will, remote hearings and a farm one child worked while the others want cash.
 
 [How probate works in Richland County, Illinois](/learn/illinois/how-probate-works-in-richland-county-illinois) covers the Olney courthouse, the Circuit Clerk, the original will and how long until a parent's house can be sold.
