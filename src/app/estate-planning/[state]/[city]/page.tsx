@@ -12,7 +12,7 @@ import { faqsFor } from "@/lib/page-faqs";
 import JsonLd from "@/components/JsonLd";
 import { PageHero } from "@/components/page-hero";
 import PageMeta from "@/components/PageMeta";
-import { fees as firmFees, servedStates } from "@/config/firm";
+import { fees as firmFees, firm, packages, servedStates } from "@/config/firm";
 import { countyForCity, getCities, getClusters, getPillar, getStateGuide, isClusterServed } from "@/lib/library";
 import { breadcrumbSchema, cityServiceSchema, graph } from "@/lib/schema";
 
@@ -64,7 +64,13 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
     { name: c.name, url: c.url },
   ];
   const county = countyForCity(c);
-  const nearby = served().filter((n) => n.state.slug === c.state.slug && c.nearby.includes(n.slug));
+  // Listed neighbours first, then other served cities in the same county, so no city page is a dead end.
+  const sameState = served().filter((n) => n.state.slug === c.state.slug && n.slug !== c.slug);
+  const nearby = [
+    ...sameState.filter((n) => c.nearby.includes(n.slug)),
+    ...sameState.filter((n) => !c.nearby.includes(n.slug) && n.county === c.county),
+  ].slice(0, 10);
+  const isOfficeCity = c.state.abbr === "IL" && /\bSt\.? Charles,/i.test(firm.officeAddress) && c.slug === "st-charles";
   const fees = county ? feesFor(county) : undefined;
   const court = c.probateCourt;
   const short =
@@ -89,7 +95,7 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
         path={c.url}
         art="HeroFamilyHome"
         title={`Estate planning in ${c.name}, ${c.state.name}`}
-        lead={`Wills, trusts, powers of attorney and probate for families in ${c.name} and across ${c.county}.`}
+        lead={`Wills, trusts, powers of attorney and probate for families in ${c.name} and across ${c.county}. We match you with an estate planning attorney in our network, at a flat fee you see before you sign.`}
       >
         <PageMeta updated={c.updated} />
       </PageHero>
@@ -151,6 +157,32 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
           and taxes.
         </p>
       )}
+      <h2>Working with an attorney from {c.name}</h2>
+      <p>
+        {isOfficeCity
+          ? `Our office is here in ${c.name}, at ${firm.officeAddress}.`
+          : `Our office is at ${firm.officeAddress}.`}{" "}
+        You can meet by phone or video call, so {c.name} families do not need to travel to get started. Hours:{" "}
+        {firm.officeHours}. Call <a href={`tel:${firm.phone.replace(/[^0-9+]/g, "")}`}>{firm.phone}</a> or{" "}
+        <Link href={`/book?from=city-${c.slug}`}>pick a time</Link>.
+      </p>
+      <div className="table-wrap">
+        <table>
+          <caption>Flat fees for {c.name} families</caption>
+          <thead>
+            <tr><th scope="col">Plan</th><th scope="col">Fee</th><th scope="col">Usually fits</th></tr>
+          </thead>
+          <tbody>
+            {packages.map((p) => (
+              <tr key={p.id}><th scope="row">{p.name}</th><td>{p.price}</td><td>{p.for}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>
+        What each plan includes and leaves out is on our <Link href="/pricing">pricing page</Link>. The attorney confirms
+        the fee in writing before any work starts.
+      </p>
       <ProbateTimeline caption={`The usual stages of probate. ${c.state.name} sets the deadlines; the ${c.county} clerk and court handle the filings.`} />
       <FaqList faqs={faqs} title={`Questions ${c.name} families ask`} />
       <CtaBox topic={`estate planning in ${c.name}`} from={`city-${c.slug}`} />
@@ -165,11 +197,12 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
       </ul>
       {nearby.length > 0 && (
         <>
-          <h2>Nearby</h2>
+          <h2>Estate planning near {c.name}</h2>
           <ul className="chips">
             {nearby.map((n) => (
               <li key={n.slug}><Link href={n.url}>{n.name}</Link></li>
             ))}
+            <li><Link href={`/estate-planning/${c.state.slug}`}>All of {c.state.name}</Link></li>
           </ul>
         </>
       )}
