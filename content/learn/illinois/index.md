@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Families around Salem and Centralia can read [how probate works in Marion County, Illinois](/learn/illinois/how-probate-works-in-marion-county-illinois) for the courthouse and clerk, remote hearings, case lookup and retitling a parent's truck.
+
+Livingston County families in Pontiac and nearby can read [how probate works in Livingston County, Illinois](/learn/illinois/how-probate-works-in-livingston-county-illinois), including the courthouse, e-filing, remote hearings and farmland passing to several children.
+
+Lee County families can see where the Dixon Circuit Clerk sits, how an estate opens and how a guardianship ends at death in [How probate works in Lee County, Illinois](/learn/illinois/how-probate-works-in-lee-county-illinois).
+
 Families in Cambridge, Kewanee and Geneseo can read [how probate works in Henry County, Illinois](/learn/illinois/how-probate-works-in-henry-county-illinois), including the courthouse, remote hearing notice and what a second spouse and stepchildren inherit.
 
 Jefferson County families can read [how probate works in Jefferson County, Illinois](/learn/illinois/how-probate-works-in-jefferson-county-illinois) for the Mount Vernon courthouse, the Circuit Clerk and what happens when an adult child's power of attorney ends at a parent's death.
