@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Ford County families in Paxton and nearby towns can see the courthouse, clerk, e-filing, remote hearing and case lookup details, plus what a spouse left out of a will can do, in [how probate works in Ford County, Illinois](/learn/illinois/how-probate-works-in-ford-county-illinois).
+
+For a Monticello family, [how probate works in Piatt County, Illinois](/learn/illinois/how-probate-works-in-piatt-county-illinois) covers the courthouse, the Circuit Clerk, filing a will and what happens when a parent's trust was never funded.
+
+Moultrie County families can read how probate works in [Moultrie County, Illinois](/learn/illinois/how-probate-works-in-moultrie-county-illinois), including the Sullivan courthouse, the Circuit Clerk and which county opens the estate when a parent died in a care facility elsewhere.
+
 Families in Toledo, Greenup and Neoga can read [how probate works in Cumberland County, Illinois](/learn/illinois/how-probate-works-in-cumberland-county-illinois), including what an unsigned typed will draft means.
 
 Families in Louisville, Flora and Clay City can read [how probate works in Clay County, Illinois](/learn/illinois/how-probate-works-in-clay-county-illinois) for the courthouse, the Circuit Clerk and what to do with a parent's car and belongings.
