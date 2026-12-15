@@ -1,6 +1,8 @@
 ---
 term: "Inheritance tax"
 short: "An inheritance tax is a state tax charged to the person who receives an inheritance, often at lower rates for close relatives and higher rates for distant ones."
+seoTitle: "Inheritance tax: who pays it and how it differs from estate tax"
+seoDescription: "Inheritance tax is charged to the person who inherits, not the estate, and only a few states have one. See how it works, with a short example."
 also: ["State inheritance tax"]
 seeAlso: ["estate-tax", "beneficiary", "step-up-in-basis"]
 related: ["estate-tax/state-estate-and-inheritance-taxes", "after-a-death/inheritance-taxes-for-heirs", "estate-tax"]

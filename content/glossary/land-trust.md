@@ -1,6 +1,8 @@
 ---
 term: "Land trust"
 short: "A land trust is an Illinois arrangement in which a trustee holds legal title to real estate while the owner keeps the beneficial interest and control."
+seoTitle: "Illinois land trust: what it is and why property owners use one"
+seoDescription: "An Illinois land trust puts a trustee on the title while you keep control and the benefits of the property. See how it works, with a short example."
 also: ["Illinois land trust", "Land title holding trust"]
 seeAlso: ["trust", "trustee", "funding"]
 related: ["illinois/illinois-land-trust-when-the-owner-dies", "illinois/land-trust-vs-living-trust", "trusts/illinois-land-trust-vs-living-trust"]

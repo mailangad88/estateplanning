@@ -1,6 +1,8 @@
 ---
 term: "Living trust"
 short: "A living trust is a trust you create while alive, usually revocable, to hold your assets, name who manages them if you cannot, and pass them to heirs without probate."
+seoTitle: "What is a living trust? Simple definition and how it avoids probate"
+seoDescription: "A living trust holds your assets while you are alive, names who takes over if you cannot, and passes them to heirs without probate. With a real example."
 also: ["Inter vivos trust", "Revocable living trust"]
 seeAlso: ["revocable-trust", "funding", "successor-trustee"]
 related: ["trusts/revocable-living-trust", "trusts/will-vs-trust", "trusts"]

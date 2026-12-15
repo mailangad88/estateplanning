@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { glossaryTitle, pageTitle } from "@/lib/seo";
+import { glossaryTitle, metaDescription, pageTitle } from "@/lib/seo";
 import ShareBar from "@/components/ShareBar";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -27,10 +27,11 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { term } = await params;
   const g = getGlossaryEntry(term);
   if (!g) return {};
-  const title = glossaryTitle(g.term);
+  const title = g.seoTitle ?? glossaryTitle(g.term);
+  const description = g.seoDescription ?? g.short;
   return {
     title: pageTitle(title),
-    description: g.short.length > 160 ? `${g.short.slice(0, 157)}...` : g.short,
+    description: metaDescription(description),
     alternates: { canonical: g.url, types: { "text/markdown": `/raw${g.url}.md` } },
   };
 }

@@ -1,6 +1,8 @@
 ---
 term: "Trust"
 short: "A trust is a legal arrangement in which a trustee holds and manages property for the benefit of others, following written rules set by the person who created it."
+seoTitle: "What is a trust? Plain-English meaning, how it works, example"
+seoDescription: "A trust lets a trustee hold and manage property for someone else under written rules. See how trusts work and why they matter, with a real example."
 also: ["Express trust"]
 seeAlso: ["trustee", "beneficiary", "grantor"]
 related: ["trusts", "trusts/revocable-living-trust", "trusts/will-vs-trust"]
