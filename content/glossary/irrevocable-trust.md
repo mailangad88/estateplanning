@@ -1,6 +1,8 @@
 ---
 term: "Irrevocable trust"
 short: "An irrevocable trust is a trust that generally cannot be changed or canceled after it is signed, which can protect assets and may reduce taxes."
+seoTitle: "Irrevocable trust: what it means and why people use one"
+seoDescription: "An irrevocable trust generally cannot be changed once signed, which is why it can protect assets and may cut taxes. See how it works, with an example."
 also: ["Irrevocable living trust"]
 seeAlso: ["revocable-trust", "grantor", "special-needs-trust"]
 related: ["trusts/irrevocable-trusts", "elder-care/medicaid-planning", "estate-tax/federal-estate-tax-exemption"]

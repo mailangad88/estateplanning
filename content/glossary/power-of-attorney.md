@@ -1,6 +1,8 @@
 ---
 term: "Power of attorney"
 short: "A power of attorney is a legal document that lets you authorize another person to make financial or medical decisions for you, now or if you become unable to."
+seoTitle: "What is a power of attorney? Types, example and when it ends"
+seoDescription: "A power of attorney lets someone you choose handle your money or medical decisions. See the main types, when it ends, and a short real-life example."
 also: ["POA", "Letter of attorney"]
 seeAlso: ["agent", "principal", "durable-power-of-attorney"]
 related: ["power-of-attorney", "power-of-attorney/durable-financial-power-of-attorney", "power-of-attorney/springing-vs-immediate-power-of-attorney"]

@@ -98,6 +98,9 @@ export interface GlossaryEntry extends Rendered {
   url: string;
   term: string;
   short: string;
+  /** Optional search-result title and snippet, set for terms Search Console shows on page one with few clicks. */
+  seoTitle?: string;
+  seoDescription?: string;
   also: string[];
   seeAlso: string[];
   related: string[];
@@ -421,6 +424,8 @@ export function getGlossary(): GlossaryEntry[] {
           url: `/glossary/${slug}`,
           term: String(data.term ?? name),
           short: String(data.short ?? "").trim(),
+          ...(data.seoTitle ? { seoTitle: String(data.seoTitle).trim() } : {}),
+          ...(data.seoDescription ? { seoDescription: String(data.seoDescription).trim() } : {}),
           also: asStrings(data.also),
           seeAlso: asStrings(data.seeAlso),
           related: asStrings(data.related),
