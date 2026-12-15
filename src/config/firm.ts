@@ -35,6 +35,7 @@ export const firm = {
     // LinkedIn and Apple once each listing is verified and has a public URL. Keep NAP identical.
     "https://www.youtube.com/@familyfutureplanning",
     "https://nextdoor.com/page/family-future-planning-st-charles-il/",
+    "https://www.crunchbase.com/organization/family-future-planning",
   ] as string[],
   /**
    * Booking page embedded after a consult request (Calendly, Cal.com, Lawmatics or Clio Grow).
