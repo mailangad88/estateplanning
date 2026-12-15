@@ -14,7 +14,12 @@ const FOOTER_CITIES = ["st-charles", "geneva", "batavia", "aurora", "naperville"
 
 const SERVICE_KEYS = ["wills", "living-trusts", "power-of-attorney", "healthcare-directives", "probate", "trust-administration", "estate-planning-for-parents"];
 
-/** Grouped site map shown above the legal notices. Counts and lists come from the same data the hubs use. */
+/**
+ * Grouped site map shown above the legal notices. Counts and lists come from the same data the hubs use.
+ * The order is the column order: on desktop the groups flow down three columns (src/app/polish/pages.css),
+ * Services + life stage + Company, then Free tools + Free resources, then Learn + Near you, which keeps the
+ * three columns about the same height. Re-check that balance when adding a group or a long list.
+ */
 export default function MegaFooter() {
   const services = SERVICE_KEYS.map((k) => MONEY_PAGES[k]).filter(Boolean);
   const served = servedStates();
@@ -42,12 +47,18 @@ export default function MegaFooter() {
         </ul>
       </div>
       <div>
-        <h2>Learn</h2>
+        <h2>Company</h2>
         <ul>
-          {hubs.map((h) => (
-            <li key={h.href}><Link href={h.href}>{h.label}</Link> <span className="count">({h.count})</span></li>
-          ))}
-          <li><Link href="/resources">Everything in one place</Link></li>
+          <li><Link href="/about">About</Link></li>
+          <li><Link href="/about-the-attorney">About the attorney</Link></li>
+          <li><Link href="/editorial-policy">How we review</Link></li>
+          <li><Link href="/contact">Contact</Link></li>
+          <li><Link href="/intake">Full intake form</Link></li>
+          <li><Link href="/callback">Request a call back</Link></li>
+          <li><Link href="/legal/privacy">Privacy</Link></li>
+          <li><Link href="/legal/disclaimer">Disclaimer</Link></li>
+          <li><Link href="/legal/sms-terms">Text message terms</Link></li>
+          <li><Link href="/legal/how-we-work">How we work</Link></li>
         </ul>
       </div>
       <div>
@@ -69,6 +80,15 @@ export default function MegaFooter() {
           <li><Link href="/course">7-day course</Link></li>
         </ul>
       </div>
+      <div>
+        <h2>Learn</h2>
+        <ul>
+          {hubs.map((h) => (
+            <li key={h.href}><Link href={h.href}>{h.label}</Link> <span className="count">({h.count})</span></li>
+          ))}
+          <li><Link href="/resources">Everything in one place</Link></li>
+        </ul>
+      </div>
       {cities.length > 0 && (
         <div>
           <h2>Near you</h2>
@@ -80,21 +100,6 @@ export default function MegaFooter() {
           </ul>
         </div>
       )}
-      <div>
-        <h2>Company</h2>
-        <ul>
-          <li><Link href="/about">About</Link></li>
-          <li><Link href="/about-the-attorney">About the attorney</Link></li>
-          <li><Link href="/editorial-policy">How we review</Link></li>
-          <li><Link href="/contact">Contact</Link></li>
-          <li><Link href="/intake">Full intake form</Link></li>
-          <li><Link href="/callback">Request a call back</Link></li>
-          <li><Link href="/legal/privacy">Privacy</Link></li>
-          <li><Link href="/legal/disclaimer">Disclaimer</Link></li>
-          <li><Link href="/legal/sms-terms">Text message terms</Link></li>
-          <li><Link href="/legal/how-we-work">How we work</Link></li>
-        </ul>
-      </div>
     </nav>
   );
 }

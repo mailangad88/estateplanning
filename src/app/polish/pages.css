@@ -41,19 +41,25 @@
 .mega-footer li { padding: 5px 0; }
 .footer-brand p { max-width: 30ch; }
 .footer-legal p { max-width: 110ch; }
-/* The tools list is twice as long as the others: give it two columns of its own so
-   the second row is not one tall column beside two short ones. */
+/* Flowing columns instead of fixed grid areas: each group stacks under the one before it,
+   so a short group never leaves a hole beside a long one and a new group never lands
+   alone on an extra row. Groups stay whole. On desktop the 4th and 6th groups (Free tools,
+   Learn) start a new column, which gives three columns of about the same height; the group
+   order lives in MegaFooter.tsx. On tablet the long tools list may continue into the second
+   column so the two columns balance. */
+.mega-footer { display: block; columns: 3; column-gap: 28px; }
+.mega-footer > div { break-inside: avoid; margin-bottom: 32px; }
+.mega-footer > div:last-child { margin-bottom: 0; }
+.mega-footer h2 { break-after: avoid; }
+.mega-footer li { break-inside: avoid; }
 @media (min-width: 901px) {
-  .mega-footer { grid-template-columns: repeat(3, 1fr); grid-template-areas: "a b c" "d d e" "d d f"; align-items: start; gap: 36px 28px; }
-  .mega-footer > div:nth-child(1) { grid-area: a; }
-  .mega-footer > div:nth-child(2) { grid-area: b; }
-  .mega-footer > div:nth-child(3) { grid-area: c; }
-  .mega-footer > div:nth-child(4) { grid-area: d; }
-  .mega-footer > div:nth-child(5) { grid-area: e; }
-  .mega-footer > div:nth-child(6) { grid-area: f; }
-  .mega-footer > div:nth-child(4) ul { columns: 2; column-gap: 28px; }
-  .mega-footer > div:nth-child(4) li { break-inside: avoid; }
+  .mega-footer > div:nth-child(4), .mega-footer > div:nth-child(6) { break-before: column; }
 }
+@media (max-width: 900px) {
+  .mega-footer { columns: 2; }
+  .mega-footer > div:nth-child(4) { break-inside: auto; }
+}
+@media (max-width: 520px) { .mega-footer { columns: 1; } }
 
 /* ---------- Phone contact bar and cookie banner ---------- */
 @media (max-width: 800px) {
