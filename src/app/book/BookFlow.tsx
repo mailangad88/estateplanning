@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import CalcomEmbed from "@/components/CalcomEmbed";
 import { CallbackForm, track } from "@/components/capture";
 import { firm, US_STATES } from "@/config/firm";
-import { BOOK_TOPICS, bookingNotes, bookTopic, parseBookParams } from "@/lib/book";
+import { BOOK_QUALIFIERS, BOOK_TOPICS, bookingNotes, bookTopic, parseBookParams, type QualifierAnswers } from "@/lib/book";
 import { isServedState } from "@/lib/planFinder";
 import { stateName } from "@/config/compliance";
 
@@ -13,8 +13,8 @@ const listNames = (codes: string[]) => codes.map(stateName).join(" and ");
 import { loadVisitor } from "@/lib/visitor";
 
 /**
- * Calendar-first booking. Two optional taps (state, topic) sit above the calendar; nothing has to be
- * answered before a time can be picked. Out-of-state visitors are told before they book, not after.
+ * Free 15-minute consult booking. Optional taps (topic, then a few qualifying questions) come before the
+ * calendar; every one can be skipped, and "Pick a time" opens the calendar whatever was answered. Out-of-state visitors are told before they book, not after.
  * Analytics carry placement and topic id only, never contact details.
  */
 export default function BookFlow({ servedStates, defaultState }: { servedStates: string[]; defaultState: string }) {
@@ -26,6 +26,10 @@ export default function BookFlow({ servedStates, defaultState }: { servedStates:
   const single = servedStates.length === 1 ? servedStates[0] : null;
   const [changingState, setChangingState] = useState(false);
   const [wantCallback, setWantCallback] = useState(false);
+  const [answers, setAnswers] = useState<QualifierAnswers>({});
+  // The calendar re-renders when its notes change, so it opens once the questions are done or skipped.
+  const [showTimes, setShowTimes] = useState(false);
+  const answered = Object.keys(answers).length;
 
   useEffect(() => {
     const p = parseBookParams(window.location.search);
@@ -145,14 +149,58 @@ export default function BookFlow({ servedStates, defaultState }: { servedStates:
             )}
           </section>
 
+          <section aria-labelledby="book-qualify" className="book-qualify">
+            <h2 id="book-qualify">{single ? "2" : "3"}. A few quick questions <span className="notice">(about 20 seconds, skip any)</span></h2>
+            <p className="notice">So the 15 minutes go to your questions, not background.</p>
+            {BOOK_QUALIFIERS.map((q) => (
+              <fieldset key={q.id} className="book-qualify__q">
+                <legend>{q.question}</legend>
+                <div className="inline-options">
+                  {q.options.map((o) => (
+                    <label className="option" key={o.id}>
+                      <input
+                        type="radio"
+                        name={`q-${q.id}`}
+                        value={o.id}
+                        checked={answers[q.id] === o.id}
+                        onChange={() => {
+                          setAnswers((a) => ({ ...a, [q.id]: o.id }));
+                          track("book_qualify", { q: q.id, a: o.id });
+                        }}
+                      />
+                      <span>{o.label}</span>
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+            ))}
+            {!showTimes && (
+              <p className="cta-row">
+                <button
+                  type="button"
+                  className="button"
+                  onClick={() => {
+                    setShowTimes(true);
+                    track("book_qualify_done", { answered });
+                    requestAnimationFrame(() => document.getElementById("book-time")?.scrollIntoView({ behavior: "smooth", block: "start" }));
+                  }}
+                >
+                  {firm.calcomLink || scheduler ? "Next: pick a time" : "Next: where to call you"}
+                </button>
+                {answered === 0 && <span className="notice">You can skip these.</span>}
+              </p>
+            )}
+          </section>
+
+          {showTimes && (
           <section aria-labelledby="book-time">
-            <h2 id="book-time">{single ? "2" : "3"}. {firm.calcomLink || scheduler ? "Pick a time" : "Where should we call you?"}</h2>
+            <h2 id="book-time">{single ? "3" : "4"}. {firm.calcomLink || scheduler ? "Pick a time" : "Where should we call you?"}</h2>
             {firm.calcomLink ? (
               <>
                 <CalcomEmbed
                   link={firm.calcomLink}
-                  notes={bookingNotes(topic, from)}
-                  metadata={{ from: from ?? "direct", topic: topic ?? "" }}
+                  notes={bookingNotes(topic, from, answers)}
+                  metadata={{ from: from ?? "direct", topic: topic ?? "", ...Object.fromEntries(Object.entries(answers).map(([k, v]) => [`q_${k}`, v])) }}
                   onBooked={() => setBooked(true)}
                 />
                 <p className="notice">
@@ -178,6 +226,7 @@ export default function BookFlow({ servedStates, defaultState }: { servedStates:
               </>
             )}
           </section>
+          )}
         </>
       )}
     </>

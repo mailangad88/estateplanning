@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/ui";
-import { SERVED_OR } from "@/config/firm";
+import { SERVED_OR, CONSULT_CTA } from "@/config/firm";
 
 export const metadata: Metadata = {
   title: "Page not found",
@@ -36,7 +36,7 @@ export default function NotFound() {
       <aside className="cta" style={{ marginTop: "2rem" }}>
         <strong>Rather talk it through?</strong>
         <p>Pick a time and we will match you with an estate planning attorney in {SERVED_OR}.</p>
-        <Link className="button" href="/book?from=404">Book a consult</Link>
+        <Link className="button" href="/book?from=404">{CONSULT_CTA}</Link>
       </aside>
     </>
   );

@@ -62,6 +62,26 @@ export const firm = {
   } as Record<string, string>,
 };
 
+/**
+ * The first call the site leads with (Angad, 2026-12-15: "book free consultation for 15 mins with Sargun to
+ * understand their needs rather than prices"). Every booking button, the home hero, service pages, /pricing
+ * and /book read these, so the length, the price or the name changes in one place.
+ * `withName` is the only place the site shows the attorney's name in page copy; null goes back to unnamed.
+ */
+export const consult = {
+  minutes: 15,
+  free: true,
+  withName: "Sargun Singh" as string | null,
+};
+/** "with Sargun Singh" or "with an estate planning attorney". */
+export const CONSULT_WITH = consult.withName ? `with ${consult.withName}` : "with an estate planning attorney";
+/** Short button label: "Free 15-min consult". */
+export const CONSULT_SHORT = `${consult.free ? "Free " : ""}${consult.minutes}-min consult`;
+/** Main button label: "Book a free 15-minute consult". */
+export const CONSULT_CTA = `Book a ${consult.free ? "free " : ""}${consult.minutes}-minute consult`;
+/** Sentence form: "a free 15-minute consultation with Sargun Singh". */
+export const CONSULT_PHRASE = `a ${consult.free ? "free " : ""}${consult.minutes}-minute consultation ${CONSULT_WITH}`;
+
 export interface Package {
   /** Stable id used on engagements: essentials (good), complete (better), legacy (best) */
   id: "essentials" | "complete" | "legacy";

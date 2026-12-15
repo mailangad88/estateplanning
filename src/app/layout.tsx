@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SourceTracker from "@/components/SourceTracker";
-import { firm, servedStates } from "@/config/firm";
+import { firm, servedStates, CONSULT_CTA } from "@/config/firm";
 import { ExitIntent, StickyContactBar } from "@/components/capture";
 import { Disclosures } from "@/components/Disclosures";
 import MegaFooter from "@/components/MegaFooter";
@@ -79,7 +79,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   <p>Pick a time, answer a few questions, or just call. Nothing is signed until you have seen the fee.</p>
                 </div>
                 <p className="cta-row">
-                  <Link className="button" href="/book?from=footer">Book a consult</Link>
+                  <Link className="button" href="/book?from=footer">{CONSULT_CTA}</Link>
                   <Link className="button ghost-light" href="/plan-finder">Start the plan finder</Link>
                   <span className="footer-cta__call">or call <TrackedPhoneLink fallback={firm.phone} /></span>
                 </p>

@@ -6,7 +6,7 @@ import { topicFor } from "@/lib/visual-topic";
 import { CallbackForm, EmailCapture } from "@/components/capture";
 import { bookHref, topicForPath } from "@/lib/book";
 import { Breadcrumbs, CardGrid, Cta, ReviewNote } from "@/components/ui";
-import { firm } from "@/config/firm";
+import { CONSULT_CTA, CONSULT_PHRASE, firm } from "@/config/firm";
 import type { MoneyPageData, Block } from "@/content/money-pages";
 import { serviceBoardFor } from "@/config/life-game";
 import { LifeGame } from "@/components/life-game";
@@ -132,12 +132,12 @@ export function MoneyPage({ page }: { page: MoneyPageData }) {
   const primary = callFirst ? (
     <a className="button" href={`tel:${digits}`}>Call {firm.phone}</a>
   ) : (
-    <Link className="button" href={bookHref("service-page", topicForPath(page.path))}>Book a consult</Link>
+    <Link className="button" href={bookHref("service-page", topicForPath(page.path))}>{CONSULT_CTA}</Link>
   );
   const secondary = callFirst ? (
-    <Link className="button secondary" href={bookHref("service-page", topicForPath(page.path))}>Book a consult</Link>
+    <Link className="button secondary" href={bookHref("service-page", topicForPath(page.path))}>{CONSULT_CTA}</Link>
   ) : (
-    <Link className="button secondary" href="/pricing">See our flat fees</Link>
+    <Link className="button secondary" href="/plan-finder">Find my plan in 2 minutes</Link>
   );
 
   return (
@@ -154,6 +154,7 @@ export function MoneyPage({ page }: { page: MoneyPageData }) {
         crumbs={<Breadcrumbs items={[{ href: "/", label: "Home" }, { label: page.crumb }]} />}
       >
         <p className="cta-row no-print">{primary}{secondary}</p>
+        {!callFirst && <p className="consult-note no-print">Start with {CONSULT_PHRASE}. Tell us what is going on and leave knowing what your family needs.</p>}
       </PageHero>
       <ReviewNote reviewed={false} updated="October 2026" />
       <div className="answer">

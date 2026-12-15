@@ -7,6 +7,7 @@ import {
   CRITERIA, CRITERIA_SHORT, CRITERIA_TEXT, FLAG_NOTES, candidateLabel, defaultImportance, drivers, rank,
   type AgeBand, type Candidate, type Crit, type Rating, type Weight,
 } from "@/lib/tools/guardianPicker";
+import { CONSULT_CTA } from "@/config/firm";
 
 const SLUG = "guardian-picker";
 const AGES: [AgeBand, string][] = [["under_40", "Under 40"], ["40_54", "40 to 54"], ["55_69", "55 to 69"], ["70_plus", "70 or older"]];
@@ -193,7 +194,7 @@ export default function GuardianPicker() {
           />
 
           <h3>When to talk to an attorney</h3>
-          <p>Naming a guardian in a will is a nomination, and a court makes the final decision based on what serves the child&apos;s interests. An attorney can put your choice and a backup in writing, and set up money for the children. <Link href="/book?from=guardian-picker&topic=kids">Book a consult</Link>.</p>
+          <p>Naming a guardian in a will is a nomination, and a court makes the final decision based on what serves the child&apos;s interests. An attorney can put your choice and a backup in writing, and set up money for the children. <Link href="/book?from=guardian-picker&topic=kids">{CONSULT_CTA}</Link>.</p>
           <p className="notice">This is general educational information, not legal advice, and using this tool does not create an attorney-client relationship. Laws change and your facts matter.</p>
         </>
       )}

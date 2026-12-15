@@ -9,7 +9,7 @@ import { useTrackingNumber } from "@/components/TrackedPhone";
 import FormDisclaimer from "@/components/FormDisclaimer";
 import { useVariant } from "@/lib/experiments";
 import { bookHref, fromForPath, topicForPath } from "@/lib/book";
-import { firm } from "@/config/firm";
+import { firm, CONSULT_CTA } from "@/config/firm";
 
 type Kind = "magnet" | "course" | "newsletter" | "callback" | "question" | "report";
 
@@ -142,7 +142,7 @@ export function EmailCapture({
     return (
       <div className="cta" role="status">
         <strong>{success}</strong>
-        <p>Want to talk it through? <Link href="/book?from=email-capture">Book a consult</Link> and pick a time.</p>
+        <p>Want to talk it through? <Link href="/book?from=email-capture">{CONSULT_CTA}</Link> and pick a time.</p>
       </div>
     );
   }
@@ -276,7 +276,7 @@ function StickyBook() {
   const p = usePathname() ?? "/";
   const href = bookHref(`sticky-${fromForPath(p)}`.slice(0, 60), topicForPath(p));
   if (p.startsWith("/book")) return null;
-  return <Link href={href} onClick={() => track("cta_book", { from: "sticky" })}>Book a consult</Link>;
+  return <Link href={href} onClick={() => track("cta_book", { from: "sticky" })}>{CONSULT_CTA}</Link>;
 }
 
 /**
