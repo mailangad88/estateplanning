@@ -1,6 +1,8 @@
 ---
 term: "Durable power of attorney"
 short: "A durable power of attorney is a document naming an agent to handle your finances that stays valid even if you later become mentally incapacitated."
+seoTitle: "What is a durable power of attorney? Meaning and an example"
+seoDescription: "A durable power of attorney names someone to handle your money and stays valid if you lose capacity. See how it differs from a regular one, with an example."
 also: ["Durable financial power of attorney", "DPOA"]
 seeAlso: ["power-of-attorney", "agent", "springing-power-of-attorney"]
 related: ["power-of-attorney/durable-financial-power-of-attorney", "power-of-attorney/when-does-power-of-attorney-end", "power-of-attorney/bank-refuses-power-of-attorney"]
