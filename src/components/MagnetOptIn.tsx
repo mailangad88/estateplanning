@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { track } from "@/components/capture";
 import { assignedVariants } from "@/lib/experiments";
 import FormDisclaimer from "@/components/FormDisclaimer";
+import { CONSULT_CTA } from "@/config/firm";
 
 const PROFILE_KEY = "efp-profile";
 const UNLOCKED_KEY = "efp-unlocked";
@@ -155,7 +156,7 @@ export default function MagnetOptIn({ magnet, compact = false, heading }: { magn
         </Link>
         {magnet.sequence === "B" && (
           <p className="notice" style={{ marginTop: 12 }}>
-            Want help putting it into practice? <Link href="/book?from=free-resource">Book a consult</Link>.
+            Want help putting it into practice? <Link href="/book?from=free-resource">{CONSULT_CTA}</Link>.
           </p>
         )}
       </div>

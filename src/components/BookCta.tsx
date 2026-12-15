@@ -5,14 +5,14 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { track } from "@/components/capture";
 import { useTrackingNumber } from "@/components/TrackedPhone";
-import { firm } from "@/config/firm";
+import { CONSULT_CTA, firm } from "@/config/firm";
 import { bookHref, fromForPath, topicForPath } from "@/lib/book";
 import { useVariant } from "@/lib/experiments";
 import { offerForPath } from "@/config/booking-offers";
 
 /** Label for the booking button under the `book_cta_copy` test. */
 export function useBookLabel(): string {
-  return useVariant("book_cta_copy") === "see_times" ? "See open times" : "Book a consult";
+  return useVariant("book_cta_copy") === "see_times" ? "See open times" : CONSULT_CTA;
 }
 
 /** Fires `cta_view` once when the element is half on screen, so click-through can be read per placement. */

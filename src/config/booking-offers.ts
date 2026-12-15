@@ -11,6 +11,8 @@
  * speaks Spanish is confirmed.
  */
 
+import { CONSULT_PHRASE } from "@/config/firm";
+
 export interface BookingOffer {
   id: string;
   /** Matched against the page path, lower-cased. First match wins. */
@@ -110,9 +112,10 @@ export const BOOKING_OFFERS: readonly BookingOffer[] = [
     id: "fit-call",
     match: /.*/,
     topic: "will-or-trust",
+    // Approved by Angad 2026-12-15 (see ALWAYS_APPROVED): the free 15-minute consult is the site's main offer.
     needsOk: true,
-    title: "Start with a free 15-minute fit call",
-    body: "Not sure what you need? Pick a time for a short call. We match you with an estate planning attorney in our network, and you see the flat fee before anything is signed.",
+    title: `Start with ${CONSULT_PHRASE}`,
+    body: "Tell us about your family and what worries you. In 15 minutes you will know what kind of plan fits and what the next step is. No cost and no obligation.",
     neutral: {
       title: "Talk it through with an attorney",
       body: "Pick a time that suits you and we match you with an estate planning attorney in our network. No questionnaire first, and you see the flat fee before anything is signed.",
@@ -120,9 +123,15 @@ export const BOOKING_OFFERS: readonly BookingOffer[] = [
   },
 ];
 
-/** Offer ids Sargun has approved, from NEXT_PUBLIC_APPROVED_OFFERS. Empty until he says yes. */
+/**
+ * Offers approved in code. Angad, 2026-12-15: the site leads with a free 15-minute consult with Sargun
+ * (src/config/firm.ts `consult`), so the fit call shows its free, 15-minute wording without the env var.
+ */
+export const ALWAYS_APPROVED: readonly string[] = ["fit-call"];
+
+/** Offer ids approved: ALWAYS_APPROVED plus NEXT_PUBLIC_APPROVED_OFFERS (comma separated). */
 export function approvedOffers(raw: string | undefined = process.env.NEXT_PUBLIC_APPROVED_OFFERS): Set<string> {
-  return new Set((raw ?? "").split(",").map((s) => s.trim()).filter(Boolean));
+  return new Set([...ALWAYS_APPROVED, ...(raw ?? "").split(",").map((s) => s.trim()).filter(Boolean)]);
 }
 
 export interface ResolvedOffer {

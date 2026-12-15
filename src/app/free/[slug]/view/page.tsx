@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import PrintButton from "@/components/PrintButton";
 import { Prose, ReviewNote } from "@/components/ui";
-import { firm } from "@/config/firm";
+import { firm, CONSULT_CTA } from "@/config/firm";
 import { MAGNET_FORMATS, getMagnet, getMagnets } from "@/lib/magnets";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -45,7 +45,7 @@ export default async function MagnetView({ params }: Props) {
         state and change over time. Using this resource does not create an attorney-client relationship.
       </p>
       {m.sequence === "B" && (
-        <p className="no-print">Questions about your own plan? <Link href="/book?from=free-resource-print">Book a consult</Link>.</p>
+        <p className="no-print">Questions about your own plan? <Link href="/book?from=free-resource-print">{CONSULT_CTA}</Link>.</p>
       )}
     </article>
   );

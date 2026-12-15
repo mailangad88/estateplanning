@@ -911,3 +911,8 @@ input[type="checkbox"], input[type="radio"] { width: 22px; height: 22px; flex: n
 /* Staff portal (/portal, /admin): the app shell takes the whole page, so the site's centred column steps aside. */
 main#main:has(> .staff-app) { max-width: none; padding: 0; margin: 0; }
 .staff-app--bare { max-width: 520px; margin: 48px auto; padding: 0 16px; }
+
+/* Free 15-minute consult (2026-12-15): the one-line promise under the main booking button. */
+.consult-note { margin: 10px 0 0; font-size: 0.95rem; color: var(--muted); max-width: 56ch; }
+.book-qualify__q { border: 0; padding: 0; margin: 0 0 14px; }
+.book-qualify__q legend { font-weight: 600; margin-bottom: 6px; padding: 0; }

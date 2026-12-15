@@ -9,6 +9,7 @@ import {
   Scale, ScrollText, Search, ShieldCheck, Stethoscope, Sun, Users, Video, X, type LucideIcon,
 } from "lucide-react";
 import { NAV } from "@/config/navigation";
+import { CONSULT_SHORT } from "@/config/firm";
 import { useTrackingNumber } from "@/components/TrackedPhone";
 import { telHref } from "@/lib/tracking-number";
 
@@ -180,7 +181,7 @@ export default function SiteHeader({ brandName, phone: fallback }: { brandName: 
               <Phone size={16} aria-hidden="true" />
               <span>{phone}</span>
             </a>
-            <Link href="/book?from=header" className="button">Book a consult</Link>
+            <Link href="/book?from=header" className="button">{CONSULT_SHORT}</Link>
           </div>
         </nav>
         <div className="site-header__mobile">
