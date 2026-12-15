@@ -63,8 +63,8 @@ export const firm = {
 };
 
 /**
- * The first call the site leads with (Angad, 2026-12-15: "book free consultation for 15 mins with Sargun to
- * understand their needs rather than prices"). Every booking button, the home hero, service pages, /pricing
+ * The first call the site leads with (Angad, 2026-12-15, paraphrased: offer a free 15-minute consult with Sargun to
+ * understand their needs, rather than leading with prices). Every booking button, the home hero, service pages, /pricing
  * and /book read these, so the length, the price or the name changes in one place.
  * `withName` is the only place the site shows the attorney's name in page copy; null goes back to unnamed.
  */
