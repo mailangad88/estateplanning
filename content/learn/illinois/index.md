@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Families in Hennepin or Granville can read [how probate works in Putnam County, Illinois](/learn/illinois/how-probate-works-in-putnam-county-illinois), which covers the clerk, Zoom hearings and a sibling dispute over the family home.
+
+Settling an estate in Lacon or elsewhere in Marshall County? See [how probate works in Marshall County, Illinois](/learn/illinois/how-probate-works-in-marshall-county-illinois), including the courthouse, the original will and how a boat and trailer pass.
+
+Families in Eureka, Metamora and Roanoke can read [how probate works in Woodford County, Illinois](/learn/illinois/how-probate-works-in-woodford-county-illinois), including the courthouse, the clerk and beneficiary forms that override a will.
+
 Ford County families in Paxton and nearby towns can see the courthouse, clerk, e-filing, remote hearing and case lookup details, plus what a spouse left out of a will can do, in [how probate works in Ford County, Illinois](/learn/illinois/how-probate-works-in-ford-county-illinois).
 
 For a Monticello family, [how probate works in Piatt County, Illinois](/learn/illinois/how-probate-works-in-piatt-county-illinois) covers the courthouse, the Circuit Clerk, filing a will and what happens when a parent's trust was never funded.
