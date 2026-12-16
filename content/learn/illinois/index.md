@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Families in Toledo, Greenup and Neoga can read [how probate works in Cumberland County, Illinois](/learn/illinois/how-probate-works-in-cumberland-county-illinois), including what an unsigned typed will draft means.
+
+Families in Louisville, Flora and Clay City can read [how probate works in Clay County, Illinois](/learn/illinois/how-probate-works-in-clay-county-illinois) for the courthouse, the Circuit Clerk and what to do with a parent's car and belongings.
+
+Families in Newton and the rest of Jasper County can read [how probate works in Jasper County, Illinois](/learn/illinois/how-probate-works-in-jasper-county-illinois) for the courthouse, the Circuit Clerk and a joint bank account that one child holds.
+
 Handling an estate in Vandalia or elsewhere in Fayette County? See [how probate works in Fayette County, Illinois](/learn/illinois/how-probate-works-in-fayette-county-illinois), including what happens when the executor named in a will died first.
 
 Someone from the far southern tip of the state can read [how probate works in Alexander County, Illinois](/learn/illinois/how-probate-works-in-alexander-county-illinois) for the Cairo courthouse, the Circuit Clerk, and what to do about a house with a loan and back property taxes.
