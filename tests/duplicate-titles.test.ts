@@ -30,5 +30,6 @@ describe("duplicate titles", () => {
       }
     }
     expect(clashes).toEqual([]);
-  });
+    // Loads the whole library, which takes several seconds on a CI runner.
+  }, 30_000);
 });
