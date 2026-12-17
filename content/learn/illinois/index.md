@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Petersburg families can read [how probate works in Menard County, Illinois](/learn/illinois/how-probate-works-in-menard-county-illinois), including the courthouse, the clerks and how to protect an adult child's benefits.
+
+Living near Havana or the Illinois River? See [how probate works in Mason County, Illinois](/learn/illinois/how-probate-works-in-mason-county-illinois), from the courthouse and clerk to a river cabin shared by a stepfamily.
+
+Handling an estate for someone from Toulon or Wyoming? Read [how probate works in Stark County, Illinois](/learn/illinois/how-probate-works-in-stark-county-illinois), including the Toulon courthouse, e-filing and what happens to a farm with a cash-rent tenant.
+
 Families in Hennepin or Granville can read [how probate works in Putnam County, Illinois](/learn/illinois/how-probate-works-in-putnam-county-illinois), which covers the clerk, Zoom hearings and a sibling dispute over the family home.
 
 Settling an estate in Lacon or elsewhere in Marshall County? See [how probate works in Marshall County, Illinois](/learn/illinois/how-probate-works-in-marshall-county-illinois), including the courthouse, the original will and how a boat and trailer pass.
