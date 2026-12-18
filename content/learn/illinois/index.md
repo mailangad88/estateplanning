@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Brown County families can read [how probate works in Brown County, Illinois](/learn/illinois/how-probate-works-in-brown-county-illinois), which covers the Mount Sterling courthouse and who may act for a late parent's animals and equipment.
+
+[How probate works in Schuyler County, Illinois](/learn/illinois/how-probate-works-in-schuyler-county-illinois) covers the Rushville courthouse and Circuit Clerk, and what a Medicaid estate recovery claim can mean for a parent's house.
+
+Cass County families can read [how probate works in Cass County, Illinois](/learn/illinois/how-probate-works-in-cass-county-illinois) for the Virginia courthouse, the Circuit Clerk, and a no-will example with a house, a pickup and a pay-on-death account.
+
 Petersburg families can read [how probate works in Menard County, Illinois](/learn/illinois/how-probate-works-in-menard-county-illinois), including the courthouse, the clerks and how to protect an adult child's benefits.
 
 Living near Havana or the Illinois River? See [how probate works in Mason County, Illinois](/learn/illinois/how-probate-works-in-mason-county-illinois), from the courthouse and clerk to a river cabin shared by a stepfamily.
