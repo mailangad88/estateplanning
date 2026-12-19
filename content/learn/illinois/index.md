@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+A widow in Winchester or elsewhere in the county can see how the courthouse and 7th Circuit fit in, and what to do when her husband's name is still on the deed and car title, in [how probate works in Scott County, Illinois](/learn/illinois/how-probate-works-in-scott-county-illinois).
+
+Calhoun County families can read [how probate works in Calhoun County, Illinois](/learn/illinois/how-probate-works-in-calhoun-county-illinois) for the Hardin courthouse and what happens to land two siblings owned together.
+
+If a parent lived in Pittsfield, Barry or Griggsville, see [how probate works in Pike County, Illinois](/learn/illinois/how-probate-works-in-pike-county-illinois) for the courthouse, the Circuit Clerk and how a will's guns, quilts and coins are divided.
+
 Brown County families can read [how probate works in Brown County, Illinois](/learn/illinois/how-probate-works-in-brown-county-illinois), which covers the Mount Sterling courthouse and who may act for a late parent's animals and equipment.
 
 [How probate works in Schuyler County, Illinois](/learn/illinois/how-probate-works-in-schuyler-county-illinois) covers the Rushville courthouse and Circuit Clerk, and what a Medicaid estate recovery claim can mean for a parent's house.
