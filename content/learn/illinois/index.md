@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+If the person who died lived in Monmouth or elsewhere in Warren County, [how probate works in Warren County, Illinois](/learn/illinois/how-probate-works-in-warren-county-illinois) covers the courthouse, the will filing and why bills are paid before a house or bank accounts are split.
+
+Handling an estate in Macomb or elsewhere in McDonough County? Read [how probate works in McDonough County, Illinois](/learn/illinois/how-probate-works-in-mcdonough-county-illinois) for the courthouse, the Circuit Clerk and what happens to a rental duplex, its tenants and their deposits.
+
+Family in Nauvoo, Warsaw or Carthage? See [how probate works in Hancock County, Illinois](/learn/illinois/how-probate-works-in-hancock-county-illinois), including the Carthage courthouse and what happens to a lot co-owned with a friend.
+
 A widow in Winchester or elsewhere in the county can see how the courthouse and 7th Circuit fit in, and what to do when her husband's name is still on the deed and car title, in [how probate works in Scott County, Illinois](/learn/illinois/how-probate-works-in-scott-county-illinois).
 
 Calhoun County families can read [how probate works in Calhoun County, Illinois](/learn/illinois/how-probate-works-in-calhoun-county-illinois) for the Hardin courthouse and what happens to land two siblings owned together.
