@@ -201,6 +201,14 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Jersey County, Illinois families can read [how probate works in Jersey County, Illinois](/learn/illinois/how-probate-works-in-jersey-county-illinois) for the Jerseyville courthouse, the 7th Circuit and what happens when a 401(k) still names an ex-spouse.
+
+Handling an estate in the Carrollton courthouse area? [How probate works in Greene County, Illinois](/learn/illinois/how-probate-works-in-greene-county-illinois) covers the 7th Circuit courthouse and what happens when the named executor lives elsewhere and declines.
+
+Settling a farm estate in western Illinois: [how probate works in Mercer County, Illinois](/learn/illinois/how-probate-works-in-mercer-county-illinois) covers the Aledo courthouse, stored grain and equipment loans.
+
+Handling an estate in Oquawka? [How probate works in Henderson County, Illinois](/learn/illinois/how-probate-works-in-henderson-county-illinois) covers the courthouse, Zoom hearings and how a niece who is the only heir becomes administrator.
+
 If the person who died lived in Monmouth or elsewhere in Warren County, [how probate works in Warren County, Illinois](/learn/illinois/how-probate-works-in-warren-county-illinois) covers the courthouse, the will filing and why bills are paid before a house or bank accounts are split.
 
 Handling an estate in Macomb or elsewhere in McDonough County? Read [how probate works in McDonough County, Illinois](/learn/illinois/how-probate-works-in-mcdonough-county-illinois) for the courthouse, the Circuit Clerk and what happens to a rental duplex, its tenants and their deposits.
