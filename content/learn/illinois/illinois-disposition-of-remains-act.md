@@ -108,6 +108,9 @@ A dispute in the first week is miserable for everyone. The better move is to avo
 
 Our guide to [Illinois health care powers of attorney](/learn/illinois/illinois-healthcare-power-of-attorney) is worth a look because that document can carry disposition powers too. If you are the named executor, [the Illinois probate process](/learn/illinois/illinois-probate-process) explains what follows the funeral, and [writing a will that holds up](/learn/illinois/illinois-will-requirements) covers where funeral wishes belong. A [letter of instruction](/learn/basics/letter-of-instruction) is a good companion for the details the statute does not reach, such as music and readings.
 
+If you are thinking of paying for your own funeral ahead of time, [prepaying your funeral in Illinois](/learn/illinois/prepaying-your-funeral-in-illinois) explains how pre-need contracts are funded and what a refund looks like.
+
+
 ## How we can help
 
 If you want a partner, a friend or one particular child to make these calls, our attorneys can prepare the notarized agent form and make sure your will and health care power of attorney say the same thing. Use the [plan finder](/plan-finder) to see where your documents stand, or book a consultation.

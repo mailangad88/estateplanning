@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+If the person running an open estate dies, [what happens if the executor dies in the middle of an Illinois probate](/learn/illinois/what-happens-if-the-executor-dies-during-an-illinois-probate) explains who can be appointed as successor and what the family can safely do while the estate waits.
+
+Thinking of paying for a funeral ahead of time? [Is it safe to prepay your funeral in Illinois](/learn/illinois/prepaying-your-funeral-in-illinois) explains how the Comptroller's pre-need rules hold the money, what a refund looks like and what a funeral contract leaves out.
+
+Families in Greenville and the rest of Bond County can read [how probate works in Bond County, Illinois](/learn/illinois/how-probate-works-in-bond-county-illinois), which explains the clerk, the 3rd Judicial Circuit, the surety bond and a house plus a CD with a helper's name on it.
+
 Jersey County, Illinois families can read [how probate works in Jersey County, Illinois](/learn/illinois/how-probate-works-in-jersey-county-illinois) for the Jerseyville courthouse, the 7th Circuit and what happens when a 401(k) still names an ex-spouse.
 
 Handling an estate in the Carrollton courthouse area? [How probate works in Greene County, Illinois](/learn/illinois/how-probate-works-in-greene-county-illinois) covers the 7th Circuit courthouse and what happens when the named executor lives elsewhere and declines.
