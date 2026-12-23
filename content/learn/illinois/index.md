@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+If a sibling or caregiver is holding a parent's money or belongings, see [how an Illinois citation can get estate property back](/learn/illinois/getting-back-estate-property-from-a-relative-in-illinois).
+
+If you own unused burial spaces, see [whether you can leave cemetery plots in an Illinois will](/learn/illinois/can-you-leave-cemetery-plots-in-a-will-in-illinois) and what happens if you do not name them.
+
+If a sibling says their power of attorney lets them keep you away, see [who can limit visits to a parent](/learn/illinois/can-a-power-of-attorney-stop-family-visits-in-illinois), including the nursing home rule and the court options.
+
 If the person running an open estate dies, [what happens if the executor dies in the middle of an Illinois probate](/learn/illinois/what-happens-if-the-executor-dies-during-an-illinois-probate) explains who can be appointed as successor and what the family can safely do while the estate waits.
 
 Thinking of paying for a funeral ahead of time? [Is it safe to prepay your funeral in Illinois](/learn/illinois/prepaying-your-funeral-in-illinois) explains how the Comptroller's pre-need rules hold the money, what a refund looks like and what a funeral contract leaves out.

@@ -143,6 +143,8 @@ So keep the contract, every receipt and each annual trust statement. Tell your e
 
 The [funeral wishes planner](/free/funeral-wishes-planner) has a section for recording prepaid terms and the questions to ask. The [Illinois funeral rights and costs kit](/free/illinois-funeral-rights-and-costs-kit) goes through what families usually face when someone dies.
 
+Burial spaces bought years ago raise a separate question once the owner dies. The page on [leaving cemetery plots in an Illinois will](/learn/illinois/can-you-leave-cemetery-plots-in-a-will-in-illinois) explains how unused spaces pass and why naming the person in the will matters.
+
 ## How we can help
 
 An Illinois estate planning attorney can read a prepaid funeral contract with you, explain how it fits with your will and powers of attorney, and prepare the agent form that names who decides. If long-term care is a possibility, the attorney can explain how an irrevocable contract is treated before you commit. You can [book a consultation](/book?from=learn-prepaying-your-funeral-in-illinois&topic=will) or start with the [plan finder](/plan-finder).
