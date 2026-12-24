@@ -101,6 +101,8 @@ Illinois does not tax Social Security or most retirement income, and our article
 
 Talk first, then paper. Decide together what the surviving spouse needs to live on, and what should go to children. Many couples find that the spouse keeps the 401(k) while the children receive life insurance or the house, which avoids a waiver altogether. If a waiver is the right choice, put the reasons in writing, and consider having each spouse speak with a lawyer separately. A waiver signed under pressure or without knowing the account's size can be challenged later. Write down the balance on the day of signing, and keep the consent form with your plan papers.
 
+Workers saving through the state program have a separate form to keep current. The page on [what happens to an Illinois Secure Choice account when you die](/learn/illinois/what-happens-to-an-illinois-secure-choice-account-when-you-die) covers who inherits it and what heirs need.
+
 ## How we can help
 
 Our attorneys can read your plan documents, prepare the spousal agreement, and balance the result across your other assets. Start with the [plan finder](/plan-finder), or [book a consultation](/book?from=learn).
