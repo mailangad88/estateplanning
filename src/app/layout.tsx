@@ -11,7 +11,7 @@ import "@fontsource-variable/inter";
 import { TrackedPhoneLink } from "@/components/TrackedPhone";
 import Script from "next/script";
 import Analytics from "@/components/Analytics";
-import SiteChat from "@/components/SiteChat";
+import SiteChat from "@/components/SiteChatLazy";
 import SiteChrome from "@/components/SiteChrome";
 import WebVitals from "@/components/WebVitals";
 import { cloudflareBeaconToken, searchVerification } from "@/lib/search-verification";

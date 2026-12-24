@@ -47,9 +47,9 @@ const GREETING = "Hi. I can point you to the right guide, or set up a call with 
  * "Ask us" chat, bottom right on every public page (see src/lib/chat.ts for what it does and does not do).
  * Hidden on staff, client and booking pages. Opens only when the visitor clicks it.
  */
-export default function SiteChat({ servedStates, firmPhone }: { servedStates: string[]; firmPhone: string }) {
+export default function SiteChat({ servedStates, firmPhone, startOpen = false }: { servedStates: string[]; firmPhone: string; startOpen?: boolean }) {
   const pathname = usePathname();
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(startOpen);
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [step, setStep] = useState<Step>("topic");
   const [topicId, setTopicId] = useState<string | null>(null);
