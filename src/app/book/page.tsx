@@ -50,13 +50,7 @@ export default function BookPage() {
             ? "Tap through a few quick questions, then pick a time that suits you."
             : "Tap through a few quick questions, then tell us the best time to reach you."
         }
-      >
-        <ul className="book-facts" aria-label="About the consult">
-          <li>{consult.minutes} minutes{consult.free ? ", free" : ""}, by phone or video</li>
-          <li>We listen first, then explain your options</li>
-          <li>No obligation to sign anything</li>
-        </ul>
-      </PageHero>
+      />
 
       <div className="book-layout">
         <div>
@@ -65,6 +59,16 @@ export default function BookPage() {
         <aside aria-label="What to expect">
           {/* PHOTO SLOT: the attorney's photo, once it exists (src/config/photos.ts). Shows nothing until then. */}
           <PhotoSlot name="attorney" className="book-aside-photo" caption={consult.withName ? `${consult.withName} takes the free call.` : undefined} fallback={null} />
+          <h2>The call at a glance</h2>
+          <table className="glance">
+            <tbody>
+              <tr><th scope="row">Length</th><td>{consult.minutes} minutes</td></tr>
+              <tr><th scope="row">Cost</th><td>{consult.free ? "Free, no obligation" : "Quoted when you book"}</td></tr>
+              <tr><th scope="row">How</th><td>Phone or video</td></tr>
+              <tr><th scope="row">Bring</th><td>Nothing. No documents needed.</td></tr>
+              <tr><th scope="row">After</th><td>A flat-fee quote in writing, if you want help</td></tr>
+            </tbody>
+          </table>
           <h2>What happens on the call</h2>
           <ol className="steps">
             {STEPS.map((s) => (

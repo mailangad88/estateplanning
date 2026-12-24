@@ -113,3 +113,6 @@ body:has(.plain-page) .sticky-bar a { border-radius: 6px; }
 .plain-page .step-list li::before { border-radius: 4px; }
 .plain-page .book-layout aside .steps li { background: none; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; padding: 14px 0 14px 40px; }
 .plain-page .book-layout aside .steps li::before { border-radius: 4px; width: 26px; height: 26px; left: 0; top: 14px; font-size: var(--text-sm); }
+.plain-page table.glance { border: 0; box-shadow: none; width: 100%; border-collapse: collapse; margin: 0 0 8px; font-size: var(--text-sm); }
+.plain-page table.glance th, .plain-page table.glance td { border: 0; text-align: left; padding: 8px 0; border-bottom: 1px solid var(--border); vertical-align: top; background: none; }
+.plain-page table.glance th { width: 30%; font-weight: 600; color: var(--muted); }
