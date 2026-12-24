@@ -6,6 +6,7 @@ import { Breadcrumbs } from "@/components/ui";
 import { PageHero } from "@/components/page-hero";
 import { abs, breadcrumbLd, JsonLd, pageTitle } from "@/lib/seo";
 import BookFlow from "./BookFlow";
+import { SpotVideoCall } from "@/components/visuals";
 
 export const metadata: Metadata = {
   title: pageTitle(`Book a free ${consult.minutes}-minute estate planning consultation`),
@@ -42,12 +43,12 @@ export default function BookPage() {
         crumbs={<Breadcrumbs items={[{ href: "/", label: "Home" }, { label: "Book a consult" }]} />}
         kicker={consult.free ? `Free ${consult.minutes}-minute consult` : "Book a consult"}
         path="/book"
-        art="SpotVideoCall"
+        noArt
         title={hasCalendar ? `Book ${CONSULT_PHRASE}` : `Request ${CONSULT_PHRASE}`}
         lead={
           hasCalendar
-            ? "Answer a few quick questions so we understand your needs, then pick a time that suits you."
-            : "Answer a few quick questions so we understand your needs, then tell us the best time to reach you."
+            ? "Tap through a few quick questions, then pick a time that suits you."
+            : "Tap through a few quick questions, then tell us the best time to reach you."
         }
       >
         <ul className="book-facts" aria-label="About the consult">
@@ -62,6 +63,8 @@ export default function BookPage() {
           <BookFlow servedStates={served} defaultState={defaultState} />
         </div>
         <aside aria-label="What to expect">
+          {/* The picture moved here from the hero, so the questions sit above the fold. */}
+          <div className="book-aside-art"><SpotVideoCall bare /></div>
           <h2>What happens on the call</h2>
           <ol className="steps">
             {STEPS.map((s) => (

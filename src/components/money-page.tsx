@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { Check, Info, X } from "lucide-react";
 import { PageHero } from "@/components/page-hero";
@@ -10,6 +11,7 @@ import { CONSULT_CTA, CONSULT_PHRASE, firm } from "@/config/firm";
 import type { MoneyPageData, Block } from "@/content/money-pages";
 import { serviceBoardFor } from "@/config/life-game";
 import { LifeGame } from "@/components/life-game";
+import BookCta from "@/components/BookCta";
 import { abs, ATTORNEY_ID, breadcrumbLd, howToLd, JsonLd, SITE_URL } from "@/lib/seo";
 
 const TOKEN = /\[([^\]]+)\]\((\/[^)\s]*)\)|\*\*([^*]+)\*\*|(\[(?:Attorney|Flat fee|Firm|Company|Office|Bar number)[^\]]*\])/g;
@@ -161,14 +163,6 @@ export function MoneyPage({ page }: { page: MoneyPageData }) {
         <strong>In short</strong>
         <Rich text={page.answer} />
       </div>
-      {board && (
-        <section className="lgame-section" aria-labelledby="what-if-game">
-          <p className="kicker">The what-if game</p>
-          <h2 id="what-if-game">What happens if this waits?</h2>
-          <p>Move along the board. At each what-if, plan for it or put it off, and see what usually happens.</p>
-          <LifeGame squares={board} bookHref="/book?from=life-game" phone={firm.phone} senior={callFirst} id="game-service" />
-        </section>
-      )}
       {page.jump && (
         <p className="no-print">{page.jump.map((j, i) => <span key={j.id}>{i > 0 && " · "}<a href={`#${j.id}`}>{j.label}</a></span>)}</p>
       )}
@@ -177,9 +171,21 @@ export function MoneyPage({ page }: { page: MoneyPageData }) {
           <strong>{page.urgent.title}</strong> <Rich text={page.urgent.body} /> <a href={`tel:${digits}`}>Call {firm.phone}</a>
         </aside>
       )}
-      {page.sections.map((s) => (
-        <SectionView key={s.h} s={s} />
+      {page.sections.map((s, i) => (
+        <Fragment key={s.h}>
+          <SectionView s={s} />
+          {/* Half-way prompt, so a reader convinced by the first sections does not have to scroll to the end. */}
+          {i === 1 && page.sections.length > 3 && <BookCta layout="inline" from="service-page-mid" topic={topicForPath(page.path)} />}
+        </Fragment>
       ))}
+      {board && (
+        <section className="lgame-section" aria-labelledby="what-if-game">
+          <p className="kicker">The what-if game</p>
+          <h2 id="what-if-game">What happens if this waits?</h2>
+          <p>Move along the board. At each what-if, plan for it or put it off, and see what usually happens.</p>
+          <LifeGame squares={board} bookHref="/book?from=life-game" phone={firm.phone} senior={callFirst} id="game-service" />
+        </section>
+      )}
       {page.callbackForm && (
         <section id="call-back">
           <h2>Talk to us about this</h2>

@@ -98,33 +98,41 @@ export default function Pricing() {
       </div>
       <p>Complete is the usual fit for families with a home and children. It is not the right package for everyone, and if Essentials fits you, the attorney should say so.</p>
 
-      <h2>What is not included</h2>
-      <p>Probate or trust administration (see below), litigation or will contests, tax return preparation, Medicaid applications, deeds for property outside your state, and work needed because your situation turns out to be more complex than described. If that happens, the attorney tells you before doing the extra work and quotes the difference in writing.</p>
-
-      <h2>Add-ons</h2>
-      <p>Each add-on is quoted by the attorney before any work starts.</p>
-      <ul>{ADDONS.map((a) => <li key={a}>{a}</li>)}</ul>
-
-      <h2>Probate and trust administration</h2>
-      <p>Ask on your first call about probate help and how it is billed. The attorney gives a written estimate before any work starts. Trustee help, whether a single consult, guided administration or full administration, is also quoted by the attorney before any work starts. Court costs, appraisals and publication fees are paid separately. See <Link href="/probate">probate</Link> and <Link href="/trust-administration">trust administration</Link>.</p>
-
-      <h2>What changes the price</h2>
-      <ul>
-        <li>A second or third property, or property in another state</li>
-        <li>A blended family or children from earlier relationships</li>
-        <li>A beneficiary with special needs</li>
-        <li>A business, rental properties or large retirement accounts</li>
-        <li>Tax planning for estates near the federal exemption (see <Link href="/guides/estate-and-inheritance-taxes">estate and inheritance taxes</Link>)</li>
-        <li>Documents that need to be fixed after a divorce, death or move</li>
-      </ul>
-      <p>The <Link href="/tools/probate-cost-estimator">probate cost estimator</Link> and the <Link href="/tools/will-or-trust">will or trust comparison</Link> help you see which way your situation points before you call.</p>
-
-      <h2>How you pay</h2>
-      <p>Ask on your first call about payment plans. Before you sign, the attorney explains the deposit, when the balance is due, which payment methods they accept, and how advance fees are held under {SERVED_OR} rules. You get a receipt.</p>
-
-      <h2>Fee disclaimer</h2>
-      <p>Fees depend on the facts of your situation. The fee shown is a starting point and is not an offer. The final fee is stated in your written engagement agreement. Fees do not include court costs, recording fees or third-party charges.</p>
-      <p>Prices belong on this page so you do not have to book a call to find out. If your situation needs a different price, you hear it before you pay anything.</p>
+      <h2>The fine print</h2>
+      <p>Tap any line to open it. Nothing here is hidden from the written quote you get before you pay.</p>
+      <div className="fine-print">
+        <details>
+          <summary><h3>What is not included</h3></summary>
+          <p>Probate or trust administration (see below), litigation or will contests, tax return preparation, Medicaid applications, deeds for property outside your state, and work needed because your situation turns out to be more complex than described. If that happens, the attorney tells you before doing the extra work and quotes the difference in writing.</p>
+        </details>
+        <details>
+          <summary><h3>Add-ons</h3></summary>
+          <p>Each add-on is quoted by the attorney before any work starts.</p>
+          <ul>{ADDONS.map((a) => <li key={a}>{a}</li>)}</ul>
+        </details>
+        <details>
+          <summary><h3>Probate and trust administration</h3></summary>
+          <p>Ask on your first call about probate help and how it is billed. The attorney gives a written estimate before any work starts. Trustee help, whether a single consult, guided administration or full administration, is also quoted by the attorney before any work starts. Court costs, appraisals and publication fees are paid separately. See <Link href="/probate">probate</Link> and <Link href="/trust-administration">trust administration</Link>.</p>
+        </details>
+        <details open>
+          <summary><h3>What changes the price</h3></summary>
+          <ul>
+            <li>A second or third property, or property in another state</li>
+            <li>A blended family or children from earlier relationships</li>
+            <li>A beneficiary with special needs</li>
+            <li>A business, rental properties or large retirement accounts</li>
+            <li>Tax planning for estates near the federal exemption (see <Link href="/guides/estate-and-inheritance-taxes">estate and inheritance taxes</Link>)</li>
+            <li>Documents that need to be fixed after a divorce, death or move</li>
+          </ul>
+          <p>The <Link href="/tools/probate-cost-estimator">probate cost estimator</Link> and the <Link href="/tools/will-or-trust">will or trust comparison</Link> help you see which way your situation points before you call.</p>
+        </details>
+        <details>
+          <summary><h3>How you pay</h3></summary>
+          <p>Ask on your first call about payment plans. Before you sign, the attorney explains the deposit, when the balance is due, which payment methods they accept, and how advance fees are held under {SERVED_OR} rules. You get a receipt.</p>
+        </details>
+      </div>
+      <p className="notice"><strong>Fee disclaimer.</strong> Fees depend on the facts of your situation. The fee shown is a starting point and is not an offer. The final fee is stated in your written engagement agreement. Fees do not include court costs, recording fees or third-party charges.</p>
+      <p className="notice">Prices belong on this page so you do not have to book a call to find out. If your situation needs a different price, you hear it before you pay anything.</p>
 
       <p className="cta-row no-print">
         <Link className="button" href="/book?from=pricing">{CONSULT_CTA}</Link>
