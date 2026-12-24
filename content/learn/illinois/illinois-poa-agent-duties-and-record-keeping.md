@@ -108,6 +108,8 @@ Most problems start with kindness, not greed. These are the ones we see most oft
 
 When in doubt, write down what you did and why on the same day.
 
+An agent's duties do not include deciding who may see the parent. The guide to [whether a power of attorney can stop family visits in Illinois](/learn/illinois/can-a-power-of-attorney-stop-family-visits-in-illinois) explains the residents' rights rules and the court options when a relative is shut out.
+
 ## How we can help
 
 Our attorneys can walk you through what a new agent should do, how to set up records, and how to respond to a request for an accounting. You can start with the [plan finder](/plan-finder) or [book a consultation](/book?from=learn).

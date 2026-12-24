@@ -68,7 +68,8 @@ describe("llms.txt", () => {
     expect(text).toContain("## Key facts");
     expect(text).toContain("/llms-full.txt");
     expect(text).not.toMatch(/\[Firm legal name\]/);
-  });
+    // Re-imports the route after resetModules, which reloads the whole library.
+  }, 30_000);
 });
 
 import { leadChannel } from "@/lib/channel";

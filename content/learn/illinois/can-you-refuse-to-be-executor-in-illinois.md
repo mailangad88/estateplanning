@@ -108,6 +108,9 @@ Say yes if you are organized, live close enough to manage the house, and get alo
 
 If you are the one writing the will, ask the person first, and name a backup. That one sentence prevents most of the trouble on this page.
 
+If an executor dies after the court has appointed them, a different process applies; see [what happens if the executor dies during an Illinois probate](/learn/illinois/what-happens-if-the-executor-dies-during-an-illinois-probate).
+
+
 ## How we can help
 
 If you have been named as an executor and are unsure whether to serve, our attorneys can read the will with you and explain what the 30 days mean for your family. If you are writing your own will, the [plan finder](/plan-finder) can help you decide who to name and how to set up a backup.
