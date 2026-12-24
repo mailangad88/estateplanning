@@ -104,10 +104,9 @@ function SectionView({ s, plain }: { s: MoneyPageData["sections"][number]; plain
 
 /**
  * `plain` is the calmer look from 2026-12-24 (Angad: make the site look less AI-made): no hero illustration,
- * no icon badges on headings, one main button. It is on for /wills first; other service pages follow once Angad
- * has seen the before and after.
+ * no icon badges on headings, one main button. On for every service page (Angad approved the rollout 2026-12-24).
  */
-export function MoneyPage({ page, plain }: { page: MoneyPageData; plain?: boolean }) {
+export function MoneyPage({ page, plain = true }: { page: MoneyPageData; plain?: boolean }) {
   const digits = firm.phone.replace(/\D/g, "");
   const callFirst = page.cta === "call";
   const crumbs = [{ name: "Home", path: "/" }, { name: page.crumb, path: page.path }];

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
-import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { ArrowRight, CircleCheck, Phone } from "lucide-react";
 import { firm } from "@/config/firm";
@@ -10,25 +9,12 @@ import { bySlug, getAudiences, type Audience } from "@/lib/content";
 import { resolveAll } from "@/lib/links";
 import { ArticlePage } from "@/components/article";
 import { Breadcrumbs } from "@/components/ui";
-import { Band, FeatureCard, SectionHead, LifeCycle, StageArt, TrustRow } from "@/components/landing";
-import {
-  HeroBusinessSuccession, HeroEstateSettlement, HeroPowersOfAttorney, HeroSpecialNeeds, HeroTrusts, HeroWills,
-} from "@/components/visuals";
+import { Band, FeatureCard, SectionHead, LifeCycle, TrustRow } from "@/components/landing";
 import { JsonLd } from "@/lib/seo";
 import { stageBoard, stageLibrary } from "@/config/life-game";
 import { LifeGame } from "@/components/life-game";
 
 type Props = { params: Promise<{ slug: string }> };
-
-/** Pictures for the situation pages that are not life stages. */
-const SITUATION_ART: Partial<Record<string, () => ReactNode>> = {
-  "after-a-death": () => <HeroEstateSettlement bare />,
-  "after-a-diagnosis": () => <HeroPowersOfAttorney bare />,
-  "special-needs-families": () => <HeroSpecialNeeds bare />,
-  "small-business-owners": () => <HeroBusinessSuccession bare />,
-  "real-estate-investors": () => <HeroTrusts bare />,
-  physicians: () => <HeroTrusts bare />,
-};
 
 export function generateStaticParams() {
   return getAudiences().map((a) => ({ slug: a.slug }));
@@ -47,8 +33,8 @@ function crumbs(a: Audience) {
 
 function StageHero({ a, stage, digits }: { a: Audience; stage: LifeStage; digits: string }) {
   return (
-    <Band className={`stage-hero stage-hero--${stage.tone}${stage.senior ? " is-senior" : ""}`} label="Introduction">
-      <div className="hero-x">
+    <Band className={`stage-hero stage-hero--plain${stage.senior ? " is-senior" : ""}`} label="Introduction">
+      <div>
         <div>
           {crumbs(a)}
           <p className="kicker">Estate planning for {stage.label.toLowerCase()}</p>
@@ -80,19 +66,15 @@ function StageHero({ a, stage, digits }: { a: Audience; stage: LifeStage; digits
             ]}
           />
         </div>
-        <div className="art-wrap">
-          <StageArt name={stage.illustration} />
-        </div>
       </div>
     </Band>
   );
 }
 
 function SituationHero({ a, digits, bookHref }: { a: Audience; digits: string; bookHref: string }) {
-  const art = SITUATION_ART[a.slug];
   return (
-    <Band className={`stage-hero stage-hero--${a.sensitive ? "sage" : "accent"}`} label="Introduction">
-      <div className={art ? "hero-x" : ""}>
+    <Band className="stage-hero stage-hero--plain" label="Introduction">
+      <div>
         <div>
           {crumbs(a)}
           <h1>{a.headline}</h1>
@@ -102,11 +84,6 @@ function SituationHero({ a, digits, bookHref }: { a: Audience; digits: string; b
             <Link className="button secondary" href={bookHref}>Book a consultation</Link>
           </p>
         </div>
-        {art && (
-          <div className="art-wrap">
-            <div className="art-frame">{art()}</div>
-          </div>
-        )}
       </div>
     </Band>
   );

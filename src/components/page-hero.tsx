@@ -9,7 +9,7 @@ const BLANK = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAI
  * The picture, icon and colour come from the page's path and title unless `art`/`tone` are given.
  */
 export function PageHero({
-  title, lead, kicker, crumbs, path, art, tone, children, compact, noArt, plain, aside,
+  title, lead, kicker, crumbs, path, art, tone, children, compact, noArt, plain: plainProp, aside, illustrated,
 }: {
   title: ReactNode;
   lead?: ReactNode;
@@ -28,7 +28,10 @@ export function PageHero({
   /** Plain look: no illustration, no icon badge, no tinted band. `aside` (a photo slot, say) takes the art's place. */
   plain?: boolean;
   aside?: ReactNode;
+  /** Opt back in to the old illustrated hero. Off everywhere since 2026-12-24 (less AI-made look). */
+  illustrated?: boolean;
 }) {
+  const plain = plainProp ?? !illustrated;
   const t = topicFor(path, typeof title === "string" ? title : undefined);
   const src = illustrationSrc(art ?? t.art);
   const alt = illustrationAlt(art ?? t.art, typeof title === "string" ? title : undefined);
