@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { fees, firm, packages as PACKAGES, SERVED_AND, SERVED_OR } from "@/config/firm";
+import { CONSULT_CTA, CONSULT_PHRASE, CONSULT_WITH, consult, fees, firm, packages as PACKAGES, SERVED_AND, SERVED_OR } from "@/config/firm";
 import { Rich, RichFaqList } from "@/components/money-page";
 import { Breadcrumbs, Cta } from "@/components/ui";
 import { PageHero } from "@/components/page-hero";
@@ -30,7 +30,7 @@ const ADDONS = ["Additional real estate deed", "Pet trust", "Digital assets prov
 
 const FAQS = [
   { q: "Why flat fees instead of hourly?", a: "You know the full cost before you commit, and you can call with questions without watching the clock. Hourly billing suits uncertain or disputed matters, and the attorney says so in advance when something is billed that way." },
-  { q: "Does the first consultation cost anything?", a: "Ask when you book. Your first call is with an estate planning attorney in our network, who explains how it works and the next steps before anything is charged." },
+  { q: "Does the first consultation cost anything?", a: `No. The first call is ${CONSULT_PHRASE}. It is there to understand what your family needs, and nothing is charged unless you later sign an engagement agreement.` },
   { q: "Why is a trust more expensive than a will?", a: "It is more documents and more work: the trust, a pour-over will, a deed and funding instructions. Whether it is worth it depends on probate costs in your state, the property you own and your family. See [will vs trust](/learn/trusts/will-vs-trust)." },
   { q: "What is not included?", a: "Probate, trust administration, litigation and will contests, tax return preparation, Medicaid applications, deeds for property outside the state, and work needed because your situation turns out to be more complex than described. The attorney tells you before doing extra work and quotes the difference in writing." },
   { q: "Are there other costs?", a: `Recording a deed costs a county recording fee, which differs by county in ${SERVED_AND}. Notary or witness fees may apply, and extra complexity may add cost. The engagement agreement lists them.` },
@@ -50,13 +50,16 @@ export default function Pricing() {
         title="What estate planning costs"
       >
         <p className="cta-row no-print">
-          <Link className="button" href="/plan-finder">Start the plan finder</Link>
-          <Link className="button secondary" href="/how-it-works">See what happens on the call</Link>
+          <Link className="button" href="/book?from=pricing-hero">{CONSULT_CTA}</Link>
+          <Link className="button secondary" href="/plan-finder">Start the plan finder</Link>
+        </p>
+        <p className="consult-note no-print">
+          Not sure which plan you need? Start with {CONSULT_PHRASE}. We listen first, then tell you which package fits, if any.
         </p>
       </PageHero>
       <div className="answer">
         <strong>In short</strong>
-        Attorneys in our network charge flat fees for estate planning, quoted in writing before you pay. A will-based plan is a flat{" "}
+        The first step is {CONSULT_PHRASE}, so we understand your family before talking price. Attorneys in our network charge flat fees for estate planning, quoted in writing before you pay. A will-based plan is a flat{" "}
         {fees.essentials} and a plan with a living trust is a flat {fees.complete}, for one person or a couple, each with one round of revisions. Complex situations such as blended families, business interests or property in more than one
         state are quoted after a short consult. Everything included and excluded is listed below.
       </div>
@@ -69,13 +72,12 @@ export default function Pricing() {
             <h3>{p.name}</h3>
             <p className="notice">{p.for}</p>
             <ul className="price-tier__list">{p.includes.map((i) => <li key={i}>{i}</li>)}</ul>
-            <Link className="button" href="/plan-finder">Get my flat-fee quote</Link>
+            <Link className="button" href={`/book?from=pricing-${p.id}`}>{CONSULT_CTA}</Link>
           </li>
         ))}
       </ul>
       <p className="notice price-tiers__note">
-        Start with a few short questions, then talk with an attorney in our network. You see the fee in writing before you sign
-        anything.
+        Start with a free {consult.minutes}-minute call {CONSULT_WITH}. You see the fee in writing before you sign anything.
       </p>
 
       <h2>Compare the packages</h2>
@@ -125,7 +127,7 @@ export default function Pricing() {
       <p>Prices belong on this page so you do not have to book a call to find out. If your situation needs a different price, you hear it before you pay anything.</p>
 
       <p className="cta-row no-print">
-        <Link className="button" href="/book?from=pricing">Book a consult</Link>
+        <Link className="button" href="/book?from=pricing">{CONSULT_CTA}</Link>
         <Link className="button secondary" href="/wills">Wills</Link>
         <Link className="button secondary" href="/living-trusts">Living trusts</Link>
       </p>
