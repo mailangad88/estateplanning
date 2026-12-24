@@ -165,3 +165,11 @@
 .plain-page .answer-box { background: none; border: 0; border-left: 3px solid var(--brand); border-radius: 0; padding: 4px 0 4px 20px; }
 .plain-page .answer-box .answer { border: 0; padding: 0; background: none; }
 .plain-page .content > table.glance { max-width: 520px; margin: 8px 0 32px; }
+
+/* Tools, results, lead forms and the remaining hard-coded round corners */
+.plain-page .tool, .plain-page .card:has(> label.field), .plain-page .card:has(> .question),
+.plain-page .result, .plain-page .lead-form, .plain-page .price-tier, .plain-page .modal,
+.plain-page .book-state-line, .plain-page .vk-whatif__result, .plain-page .vk-picker__result,
+.plain-page .vk-related__item, .plain-page .vk-opt, .plain-page .vk-btn, .plain-page .lgame-tile__btn,
+.plain-page .lgame-finish__open, .plain-page .error[role="alert"], .plain-page .tier { border-radius: 4px; box-shadow: none; }
+.plain-page .vk-tool__icon, .plain-page .vk-related__icon { display: none; }
