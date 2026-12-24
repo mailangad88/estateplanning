@@ -25,15 +25,15 @@ export default function EditorialPolicy() {
             <tr><th scope="col">Step</th><th scope="col">Who</th><th scope="col">What the page shows</th></tr>
           </thead>
           <tbody>
-            <tr><td>1. Research and draft</td><td>Editors, with software help</td><td>Draft pending attorney review</td></tr>
-            <tr><td>2. Legal check</td><td>{REVIEWER}</td><td>Draft pending attorney review</td></tr>
-            <tr><td>3. Approved</td><td>{REVIEWER}</td><td>Reviewed, with the review date</td></tr>
+            <tr><td>1. Research and draft</td><td>Editors, with software help</td><td>&quot;Written by our editorial team&quot; (not yet reviewed)</td></tr>
+            <tr><td>2. Legal check</td><td>{REVIEWER}</td><td>&quot;Written by our editorial team&quot; (not yet reviewed)</td></tr>
+            <tr><td>3. Approved</td><td>{REVIEWER}</td><td>&quot;Reviewed by an estate planning attorney in our network&quot;, with the review date</td></tr>
             <tr><td>4. Yearly re-check</td><td>Editors and {firm.publishAttorneyName ? firm.attorneyName : "the reviewing attorney"}</td><td>New &quot;Updated&quot; date</td></tr>
           </tbody>
         </table>
       </div>
       <h2>Who reviews it</h2>
-      <p>Each page is reviewed by {firm.publishAttorneyName ? `${firm.attorneyName}, ${firm.attorneyTitle.toLowerCase()}` : firm.attorneyPublicLabel}. Pages show &quot;Draft pending attorney review&quot; until that review is done, and the review date once it is.</p>
+      <p>Pages are reviewed by {firm.publishAttorneyName ? `${firm.attorneyName}, ${firm.attorneyTitle.toLowerCase()}` : firm.attorneyPublicLabel}. Not every page has been reviewed yet. A page that has been reviewed says &quot;Reviewed by an estate planning attorney in our network&quot; with the date. A page that only says &quot;Written by our editorial team&quot; has not been reviewed yet, so treat it as general background and check your own situation with an attorney.</p>
       <h2>Keeping it current</h2>
       <p>Pages that cite dollar figures or deadlines are re-checked every January and whenever the law changes. Each page shows the date it was last updated.</p>
       <h2>What this content is not</h2>

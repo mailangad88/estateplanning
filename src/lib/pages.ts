@@ -91,7 +91,7 @@ export function allPages(): SitePage[] {
   }
   // Trust pages (E-E-A-T): how content is written and reviewed, and the firm's legal notices.
   pages.push(
-    { path: "/editorial-policy", title: "Editorial and review policy", description: "How our guides are written, fact-checked and reviewed by an attorney, and how we correct mistakes.", updated: TODAY, section: "About" },
+    { path: "/editorial-policy", title: "Editorial and review policy", description: "How our guides are written and fact-checked, how a page gets attorney review and how to tell which pages have it, and how we correct mistakes.", updated: TODAY, section: "About" },
     { path: "/legal/how-we-work", title: "How we work", description: "Who the firm represents, when an attorney-client relationship begins, and how intake works.", updated: TODAY, section: "About" },
     { path: "/legal/attorney-advertising", title: "Attorney advertising notice", description: "Attorney advertising disclosures for this website.", updated: TODAY, section: "About" },
     { path: "/legal/disclaimer", title: "Disclaimer", description: "This website is general information, not legal advice.", updated: TODAY, section: "About" },
