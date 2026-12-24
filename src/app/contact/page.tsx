@@ -30,14 +30,22 @@ export default function Contact() {
         crumbs={<Breadcrumbs items={[{ href: "/", label: "Home" }, { label: "Contact" }]} />}
         kicker="Contact"
         path="/contact"
-        art="SpotVideoCall"
+        noArt
         title="Talk to us"
+        lead={`Call, book a time online, or leave your number below and we call you back. Hours: ${firm.officeHours}.`}
       >
         <p className="cta-row no-print">
           <a className="button" href={`tel:${digits}`}>Call {firm.phone}</a>
           <Link className="button secondary" href="/book?from=contact">{CONSULT_CTA}</Link>
         </p>
       </PageHero>
+      <h2>Request a call back</h2>
+      <CallbackForm />
+      <p className="notice">
+        Please do not include Social Security numbers, account numbers or medical details. Contacting us does not create an
+        attorney-client relationship, and what you send may not be protected until an attorney agrees to represent you.
+      </p>
+
       <div className="answer">
         <strong>In short</strong>
         The fastest way to reach us is by phone at {firm.phone}. You can also email <a href={`mailto:${firm.email}`}>{firm.email}</a>, book a consultation online or request a call back, and a
@@ -45,7 +53,7 @@ export default function Contact() {
         member is in the hospital, call, and tell us that first.
       </div>
 
-      <h2>Choose how to reach us</h2>
+      <h2>Other ways to reach us</h2>
       <ul className="cards">
         <li><a className="card-link" href={`tel:${digits}`}><span className="tag">Call</span><strong>{firm.phone}</strong><span className="card-desc">Talk now, or leave a message. Hours: {firm.officeHours}</span></a></li>
         {firm.textNumber && (
@@ -55,13 +63,6 @@ export default function Contact() {
         <li><Link className="card-link" href="/book?from=contact"><span className="tag">Online</span><strong>{CONSULT_CTA}</strong><span className="card-desc">A few quick questions, then pick a time on the calendar.</span></Link></li>
         <li><Link className="card-link" href="/plan-finder"><span className="tag">Not sure</span><strong>Start the plan finder</strong><span className="card-desc">See what people in your situation commonly plan for.</span></Link></li>
       </ul>
-
-      <h2>Request a call back</h2>
-      <CallbackForm />
-      <p className="notice">
-        Please do not include Social Security numbers, account numbers or medical details. Contacting us does not create an
-        attorney-client relationship, and what you send may not be protected until an attorney agrees to represent you.
-      </p>
 
       <h2>Office and hours</h2>
       <p><Rich text={`${firm.brandName}, ${firm.officeAddress}. Hours: ${firm.officeHours}.`} /></p>

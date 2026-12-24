@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SourceTracker from "@/components/SourceTracker";
-import { firm, servedStates, CONSULT_CTA } from "@/config/firm";
+import { firm, servedStates, CONSULT_CTA, CONSULT_PHRASE } from "@/config/firm";
 import { ExitIntent, StickyContactBar } from "@/components/capture";
 import { Disclosures } from "@/components/Disclosures";
 import MegaFooter from "@/components/MegaFooter";
@@ -26,6 +26,7 @@ import "./polish/articles.css";
 import "./polish/tools.css";
 import "./polish/pages.css";
 import "./polish/page-kit.css";
+import "./polish/simplify.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -75,8 +76,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <div className="container wide footer-cta__inner">
                 <div>
                   <p className="kicker">Ready when you are</p>
-                  <h2>Talk it through with an attorney, at a flat fee.</h2>
-                  <p>Pick a time, answer a few questions, or just call. Nothing is signed until you have seen the fee.</p>
+                  <h2>Start with {CONSULT_PHRASE}.</h2>
+                  <p>Tell us what is going on and leave knowing what your family needs. No cost, no obligation, and nothing is signed until you have seen the fee.</p>
                 </div>
                 <p className="cta-row">
                   <Link className="button" href="/book?from=footer">{CONSULT_CTA}</Link>

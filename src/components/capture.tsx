@@ -9,7 +9,7 @@ import { useTrackingNumber } from "@/components/TrackedPhone";
 import FormDisclaimer from "@/components/FormDisclaimer";
 import { useVariant } from "@/lib/experiments";
 import { bookHref, fromForPath, topicForPath } from "@/lib/book";
-import { firm, CONSULT_CTA } from "@/config/firm";
+import { firm, CONSULT_CTA, CONSULT_PHRASE, CONSULT_SHORT } from "@/config/firm";
 
 type Kind = "magnet" | "course" | "newsletter" | "callback" | "question" | "report";
 
@@ -276,7 +276,7 @@ function StickyBook() {
   const p = usePathname() ?? "/";
   const href = bookHref(`sticky-${fromForPath(p)}`.slice(0, 60), topicForPath(p));
   if (p.startsWith("/book")) return null;
-  return <Link href={href} onClick={() => track("cta_book", { from: "sticky" })}>{CONSULT_CTA}</Link>;
+  return <Link href={href} onClick={() => track("cta_book", { from: "sticky" })}>{CONSULT_SHORT}</Link>;
 }
 
 /**
@@ -319,8 +319,7 @@ export function ExitIntent() {
           <>
             <h2 id="exit-title" style={{ marginTop: 0 }}>Before you go: want to just ask an attorney?</h2>
             <p>
-              Pick a time that suits you and we match you with an estate planning attorney in our network. No questionnaire first,
-              and you see the flat fee before anything is signed.
+              Start with {CONSULT_PHRASE}. Pick a time that suits you, and you see the flat fee before anything is signed.
             </p>
             <p className="cta-row">
               <Link
