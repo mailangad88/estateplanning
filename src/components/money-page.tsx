@@ -87,22 +87,27 @@ function BlockView({ b, negative }: { b: Block; negative?: boolean }) {
   );
 }
 
-function SectionView({ s }: { s: MoneyPageData["sections"][number] }) {
+function SectionView({ s, plain }: { s: MoneyPageData["sections"][number]; plain?: boolean }) {
   const t = topicFor(s.h);
   const Icon = ICON_MAP[t.icon] ?? ICON_MAP.FileText;
   const negative = /\b(not|cannot|can't|don't|doesn't|without|mistakes?)\b/i.test(s.h);
   return (
     <section id={s.id} className="mp-section">
-      <h2 className="h-icon">
+      {plain ? <h2>{s.h}</h2> : <h2 className="h-icon">
         <span className={`icon-badge icon-badge--${t.tone}`} aria-hidden="true"><Icon size={22} /></span>
         {s.h}
-      </h2>
+      </h2>}
       {s.blocks.map((b, i) => <BlockView key={i} b={b} negative={negative} />)}
     </section>
   );
 }
 
-export function MoneyPage({ page }: { page: MoneyPageData }) {
+/**
+ * `plain` is the calmer look from 2026-12-24 (Angad: make the site look less AI-made): no hero illustration,
+ * no icon badges on headings, one main button. It is on for /wills first; other service pages follow once Angad
+ * has seen the before and after.
+ */
+export function MoneyPage({ page, plain }: { page: MoneyPageData; plain?: boolean }) {
   const digits = firm.phone.replace(/\D/g, "");
   const callFirst = page.cta === "call";
   const crumbs = [{ name: "Home", path: "/" }, { name: page.crumb, path: page.path }];
@@ -136,29 +141,41 @@ export function MoneyPage({ page }: { page: MoneyPageData }) {
   ) : (
     <Link className="button" href={bookHref("service-page", topicForPath(page.path))}>{CONSULT_CTA}</Link>
   );
-  const secondary = callFirst ? (
+  const secondary = plain ? (
+    callFirst ? (
+      <Link className="plain-link" href={bookHref("service-page", topicForPath(page.path))}>or book {CONSULT_PHRASE}</Link>
+    ) : (
+      <a className="plain-link" href={`tel:${digits}`}>or call {firm.phone}</a>
+    )
+  ) : callFirst ? (
     <Link className="button secondary" href={bookHref("service-page", topicForPath(page.path))}>{CONSULT_CTA}</Link>
   ) : (
     <Link className="button secondary" href="/plan-finder">Find my plan in 2 minutes</Link>
   );
 
   return (
-    <article>
+    <article className={plain ? "plain-page" : undefined}>
       <PageHero
+        plain={plain}
         path={page.path}
         kicker={page.crumb}
         title={page.h1}
         lead={
           callFirst
             ? "If someone you love has just died, there is no rush to decide everything today. The steps are explained in order below, and you can talk it through with an attorney whenever you are ready."
-            : page.description
+            : plain ? (page.lead ?? page.description) : page.description
         }
         crumbs={<Breadcrumbs items={[{ href: "/", label: "Home" }, { label: page.crumb }]} />}
       >
         <p className="cta-row no-print">{primary}{secondary}</p>
-        {!callFirst && <p className="consult-note no-print">Start with {CONSULT_PHRASE}. Tell us what is going on and leave knowing what your family needs.</p>}
+        {!callFirst && !plain && <p className="consult-note no-print">Start with {CONSULT_PHRASE}. Tell us what is going on and leave knowing what your family needs.</p>}
       </PageHero>
-      <ReviewNote reviewed={false} updated="October 2026" />
+      {plain ? (
+        // Says who wrote it without announcing an unfinished review next to the booking ask. Swap for ReviewNote reviewed once the attorney signs off.
+        <p className="meta">Written by our editorial team · Updated October 2026 · <Link href="/editorial-policy">How we write and review</Link></p>
+      ) : (
+        <ReviewNote reviewed={false} updated="October 2026" />
+      )}
       <div className="answer">
         <strong>In short</strong>
         <Rich text={page.answer} />
@@ -173,7 +190,7 @@ export function MoneyPage({ page }: { page: MoneyPageData }) {
       )}
       {page.sections.map((s, i) => (
         <Fragment key={s.h}>
-          <SectionView s={s} />
+          <SectionView s={s} plain={plain} />
           {/* Half-way prompt, so a reader convinced by the first sections does not have to scroll to the end. */}
           {i === 1 && page.sections.length > 3 && <BookCta layout="inline" from="service-page-mid" topic={topicForPath(page.path)} />}
         </Fragment>

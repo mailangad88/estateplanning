@@ -27,6 +27,7 @@ import "./polish/tools.css";
 import "./polish/pages.css";
 import "./polish/page-kit.css";
 import "./polish/simplify.css";
+import "./polish/plain.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

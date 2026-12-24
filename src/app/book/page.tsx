@@ -6,7 +6,7 @@ import { Breadcrumbs } from "@/components/ui";
 import { PageHero } from "@/components/page-hero";
 import { abs, breadcrumbLd, JsonLd, pageTitle } from "@/lib/seo";
 import BookFlow from "./BookFlow";
-import { SpotVideoCall } from "@/components/visuals";
+import { PhotoSlot } from "@/components/photo-slot";
 
 export const metadata: Metadata = {
   title: pageTitle(`Book a free ${consult.minutes}-minute estate planning consultation`),
@@ -38,12 +38,12 @@ export default function BookPage() {
   // Without a calendar the flow ends in a call-back form, so the page must not promise "pick a time".
   const hasCalendar = Boolean(firm.calcomLink || firm.schedulerUrl);
   return (
-    <>
+    <div className="plain-page">
       <PageHero
         crumbs={<Breadcrumbs items={[{ href: "/", label: "Home" }, { label: "Book a consult" }]} />}
         kicker={consult.free ? `Free ${consult.minutes}-minute consult` : "Book a consult"}
         path="/book"
-        noArt
+        plain
         title={hasCalendar ? `Book ${CONSULT_PHRASE}` : `Request ${CONSULT_PHRASE}`}
         lead={
           hasCalendar
@@ -63,8 +63,8 @@ export default function BookPage() {
           <BookFlow servedStates={served} defaultState={defaultState} />
         </div>
         <aside aria-label="What to expect">
-          {/* The picture moved here from the hero, so the questions sit above the fold. */}
-          <div className="book-aside-art"><SpotVideoCall bare /></div>
+          {/* PHOTO SLOT: the attorney's photo, once it exists (src/config/photos.ts). Shows nothing until then. */}
+          <PhotoSlot name="attorney" className="book-aside-photo" caption={consult.withName ? `${consult.withName} takes the free call.` : undefined} fallback={null} />
           <h2>What happens on the call</h2>
           <ol className="steps">
             {STEPS.map((s) => (
@@ -87,6 +87,6 @@ export default function BookPage() {
         Attorney advertising. {SITE_DISCLAIMER} Booking a call does not by itself create an attorney-client relationship.
       </p>
       <JsonLd data={[breadcrumbLd([{ name: "Home", path: "/" }, { name: "Book a consult", path: "/book" }]), { "@context": "https://schema.org", "@type": "ContactPage", name: `Book ${CONSULT_PHRASE}`, url: abs("/book") }]} />
-    </>
+    </div>
   );
 }

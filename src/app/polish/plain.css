@@ -1,0 +1,115 @@
+/*
+ * 2026-12-24 plain look (Angad: "make it less AI and cartoony"). Scoped to pages wrapped in .plain-page
+ * (home, /book, /wills for now), plus the header and footer on those pages through body:has(.plain-page).
+ * Rules: square-ish corners, no shadows or gradients, no icon badges, one filled button per section,
+ * hairline borders instead of floating cards. Loaded last so it wins.
+ */
+
+/* ---------- Buttons: small radius, no glow; header and footer buttons match on these pages ---------- */
+body:has(.plain-page) .button { border-radius: 6px; box-shadow: none; }
+body:has(.plain-page) .button:hover { transform: none; }
+body:has(.plain-page) .icon-button,
+body:has(.plain-page) .mega__trigger { border-radius: 6px; }
+body:has(.plain-page) .footer-cta,
+body:has(.plain-page) .band--brand { background-image: none; }
+body:has(.plain-page) .sticky-bar a { border-radius: 6px; }
+.plain-link { font-weight: 600; color: var(--brand); text-decoration: underline; text-underline-offset: 3px; align-self: center; }
+
+/* ---------- Bands: flat colour, no gradient ---------- */
+.plain-page .hero-band,
+.plain-page .page-hero--plain { background: var(--bg); border-bottom: 1px solid var(--border); }
+.plain-page .hero-band { padding: 56px 0 56px; }
+.plain-page .band--sand { background: var(--sand); }
+.plain-page .kicker { color: var(--muted); }
+
+/* ---------- Home hero ---------- */
+.plain-page .hero-band h1 { font-size: clamp(2.1rem, 4.2vw, 3.1rem); line-height: 1.1; letter-spacing: -0.02em; max-width: 16ch; margin: 0 0 20px; }
+.plain-page .hero-band .lead { color: var(--text); max-width: 54ch; }
+.plain-page .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.plain-facts { list-style: none; padding: 0; margin: 28px 0 0; border-top: 1px solid var(--border); max-width: 54ch; }
+.plain-facts li { padding: 10px 0; border-bottom: 1px solid var(--border); font-size: var(--text-sm); color: var(--text); }
+
+/* The photo spot. With no photo yet it holds a plain "on the call" note, not a picture. */
+.photo-slot { margin: 0; }
+.photo-slot img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.photo-slot figcaption { font-size: var(--text-xs); color: var(--muted); margin-top: 8px; }
+.call-card { border: 1px solid var(--border); border-top: 3px solid var(--brand); background: var(--surface); padding: 24px 28px; }
+.call-card__label { font-family: var(--font-display); font-size: var(--text-lg); font-weight: 600; margin: 0 0 12px; }
+.call-card ol { margin: 0; padding-left: 1.25em; display: grid; gap: 10px; }
+.call-card li { line-height: 1.5; }
+.call-card__foot { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--border); font-size: var(--text-sm); color: var(--muted); }
+@media (max-width: 900px) { .plain-page .hero-photo { margin-top: 8px; } }
+
+/* ---------- Lists that replace the illustrated card grids ---------- */
+.plain-rows { list-style: none; padding: 0; margin: 8px 0 0; border-top: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+.plain-rows li { border-bottom: 1px solid var(--border); }
+.plain-rows a { display: flex; flex-direction: column; gap: 2px; padding: 16px 0; color: var(--text); text-decoration: none; }
+.plain-rows a strong { color: var(--brand); font-weight: 600; }
+.plain-rows a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.plain-rows a span { color: var(--muted); font-size: var(--text-sm); }
+@media (max-width: 760px) { .plain-rows { grid-template-columns: 1fr; } }
+
+.plain-cols { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.plain-cols--3 { grid-template-columns: repeat(3, 1fr); }
+.plain-cols li { border-top: 2px solid var(--text); padding-top: 14px; }
+.plain-cols a { font-family: var(--font-display); font-size: var(--text-lg); font-weight: 600; color: var(--text); }
+.plain-cols p { margin: 6px 0 0; color: var(--muted); font-size: var(--text-sm); }
+@media (max-width: 900px) { .plain-cols, .plain-cols--3 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .plain-cols, .plain-cols--3 { grid-template-columns: 1fr; gap: 20px; } }
+
+.plain-steps { margin: 0 0 20px; padding-left: 1.3em; display: grid; gap: 14px; max-width: 58ch; }
+.plain-steps li { line-height: 1.55; padding-left: 4px; }
+.plain-steps li::marker { font-family: var(--font-display); font-weight: 600; color: var(--brand); }
+.plain-aside { border-left: 3px solid var(--brand); padding: 4px 0 4px 24px; }
+.plain-aside h3 { margin: 0 0 10px; }
+.plain-aside p { margin: 0 0 10px; }
+
+/* ---------- Pricing tiers: flat boxes, no badge or tick bubbles ---------- */
+.plain-page .tier { border-radius: 4px; box-shadow: none; border: 1px solid var(--border); }
+.plain-page .tier.is-featured { border-width: 1px; }
+.plain-page .tier.is-featured::before { content: none; }
+.plain-page .tier li::before { content: "–"; background: none; width: auto; height: auto; top: 0; color: var(--muted); }
+
+/* ---------- Service page (plain) ---------- */
+.plain-page .page-hero--plain { padding: 32px 0 40px; margin-bottom: 24px; }
+.plain-page .page-hero--plain .hero-x { grid-template-columns: 1fr; }
+.plain-page .page-hero--plain h1 { max-width: 22ch; }
+.plain-page .page-hero--plain .lead { color: var(--text); max-width: 60ch; }
+.plain-page .answer { background: none; border-radius: 0; border-left: 3px solid var(--brand); padding: 4px 0 4px 20px; }
+.plain-page .check-grid { gap: 0; grid-template-columns: 1fr; border-top: 1px solid var(--border); }
+.plain-page .check-grid > li { background: none; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; box-shadow: none; padding: 12px 0; }
+.plain-page .check-grid__mark { background: none; width: 20px; height: 26px; }
+.plain-page .callout--icon { background: var(--sand); border-radius: 0; }
+.plain-page .cta, .plain-page .cta-box { border-radius: 4px; }
+.plain-page .cta::after, .plain-page .cta-box::after { content: none; }
+.plain-page .card-link, .plain-page .vcard { border-radius: 4px; box-shadow: none; }
+.plain-page .card-link:hover, .plain-page .vcard:hover { transform: none; box-shadow: none; }
+.plain-page .icon-badge { display: none; }
+.plain-page .table-wrap, .plain-page table { border-radius: 0; box-shadow: none; }
+
+/* ---------- /book ---------- */
+.plain-page .book-facts { list-style: disc; display: block; padding-left: 1.2em; margin: 0; color: var(--text); }
+.plain-page .book-facts li { background: none; border: 0; padding: 2px 0; border-radius: 0; }
+.plain-page .book-layout > div > section,
+.plain-page .book-stepper { border-radius: 4px; box-shadow: none; }
+.plain-page .book-stepper__option { border-radius: 4px; }
+.plain-page .book-layout aside { border-radius: 0; background: none; border-left: 1px solid var(--border); padding: 0 0 0 28px; }
+@media (max-width: 900px) { .plain-page .book-layout aside { border-left: 0; border-top: 1px solid var(--border); padding: 24px 0 0; } }
+.book-aside-photo { max-width: 240px; margin: 0 0 20px; }
+
+/* ---------- Forms and FAQs on these pages ---------- */
+.plain-page label.field input, .plain-page label.field select, .plain-page label.field textarea { border-radius: 4px; }
+.plain-page .capture, .plain-page .email-capture { border-radius: 4px; box-shadow: none; }
+
+/* ---------- Life game: keep the game, drop its cartoon square pictures ---------- */
+.plain-page .lgame-card__art { display: none; }
+.plain-page .lgame-card, .plain-page .lgame-side, .plain-page .lgame-plan { border-radius: 4px; box-shadow: none; }
+.plain-page .lgame-card, .plain-page .lgame-tray, .plain-page .lgame-all, .plain-page .lgame-result { border-radius: 4px; box-shadow: none; }
+
+/* ---------- Link cards: text only, no cartoon or icon tile ---------- */
+.plain-page .vcard__media { display: none; }
+.plain-page .vcard { border-radius: 4px; box-shadow: none; }
+.plain-page .vcard:hover { transform: none; box-shadow: none; border-color: var(--brand); }
+.plain-page .step-list li::before { border-radius: 4px; }
+.plain-page .book-layout aside .steps li { background: none; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; padding: 14px 0 14px 40px; }
+.plain-page .book-layout aside .steps li::before { border-radius: 4px; width: 26px; height: 26px; left: 0; top: 14px; font-size: var(--text-sm); }
