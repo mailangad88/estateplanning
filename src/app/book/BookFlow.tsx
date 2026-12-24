@@ -30,11 +30,17 @@ export default function BookFlow({ servedStates, defaultState }: { servedStates:
   // The calendar re-renders when its notes change, so it opens once the questions are done or skipped.
   const [showTimes, setShowTimes] = useState(false);
   const answered = Object.keys(answers).length;
+  const [step, setStep] = useState(0);
+  // A topic set by the page that sent the visitor is not asked again.
+  const [topicPreset, setTopicPreset] = useState(false);
 
   useEffect(() => {
     const p = parseBookParams(window.location.search);
     setFrom(p.from);
-    if (p.topic) setTopic(p.topic);
+    if (p.topic) {
+      setTopic(p.topic);
+      setTopicPreset(true);
+    }
     const known = loadVisitor()?.contact.state;
     if (known) setState(known);
     track("book_view", { from: p.from ?? "direct" });
@@ -44,6 +50,41 @@ export default function BookFlow({ servedStates, defaultState }: { servedStates:
   const t = bookTopic(topic);
   const digits = firm.phone.replace(/\D/g, "");
   const scheduler = firm.schedulerUrl && /^https:\/\//i.test(firm.schedulerUrl) ? firm.schedulerUrl : null;
+
+  // One question at a time: the topic (unless the sending page set it), then the qualifiers.
+  const questions = [
+    ...(topicPreset ? [] : [{ id: "topic", question: "What would you like to talk about?", options: BOOK_TOPICS.map((o) => ({ id: o.id, label: o.label })), value: topic }]),
+    ...BOOK_QUALIFIERS.map((q) => ({ id: q.id, question: q.question, options: q.options.map((o) => ({ id: o.id, label: o.label })), value: answers[q.id] ?? null })),
+  ];
+  const current = questions[Math.min(step, questions.length - 1)];
+
+  function finish(justAnswered = 0) {
+    setShowTimes(true);
+    track("book_qualify_done", { answered: answered + justAnswered });
+    requestAnimationFrame(() => document.getElementById("book-time")?.scrollIntoView({ behavior: "smooth", block: "start" }));
+  }
+  function advance(justAnswered = 0) {
+    if (step + 1 >= questions.length) finish(justAnswered);
+    else {
+      setStep(step + 1);
+      requestAnimationFrame(() => document.getElementById("book-q")?.focus({ preventScroll: true }));
+    }
+  }
+  function pick(id: string) {
+    if (current.id === "topic") {
+      setTopic(id);
+      track("book_topic", { topic: id });
+      // Someone has died: keep the call-us note on screen instead of moving on at once.
+      if (bookTopic(id)?.urgent) return;
+    } else {
+      const isNew = !answers[current.id];
+      setAnswers((a) => ({ ...a, [current.id]: id }));
+      track("book_qualify", { q: current.id, a: id });
+      advance(isNew ? 1 : 0);
+      return;
+    }
+    advance();
+  }
 
   // No time that fits: a short call-back request keeps the visitor instead of losing them at the calendar.
   const callbackFallback = wantCallback ? (
@@ -97,7 +138,7 @@ export default function BookFlow({ servedStates, defaultState }: { servedStates:
         </p>
       ) : (
       <section aria-labelledby="book-state">
-        <h2 id="book-state">{single ? "Where do you live?" : "1. Where do you live?"}</h2>
+        <h2 id="book-state">Where do you live?</h2>
         <label className="field" style={{ maxWidth: 320 }}>
           State
           <select
@@ -122,79 +163,55 @@ export default function BookFlow({ servedStates, defaultState }: { servedStates:
 
       {served && (
         <>
-          <section aria-labelledby="book-topic">
-            <h2 id="book-topic">{single ? "1" : "2"}. What would you like to talk about? <span className="notice">(optional)</span></h2>
-            <div className="inline-options" role="radiogroup" aria-labelledby="book-topic">
-              {BOOK_TOPICS.map((o) => (
-                <label className="option" key={o.id}>
-                  <input
-                    type="radio"
-                    name="topic"
-                    value={o.id}
-                    checked={topic === o.id}
-                    onChange={() => {
-                      setTopic(o.id);
-                      track("book_topic", { topic: o.id });
-                    }}
-                  />
-                  <span>{o.label}</span>
-                </label>
-              ))}
-            </div>
-            {t?.urgent && (
-              <p className="notice" role="status">
-                We are sorry for your loss. If there is a deadline, a hearing or a home that needs securing, please call{" "}
-                <a href={`tel:${digits}`}>{firm.phone}</a> so we can help sooner. Otherwise, {firm.calcomLink || scheduler ? "pick a time below" : "leave your details below"}.
+          {!showTimes ? (
+            <section aria-labelledby="book-q" className="book-qualify book-stepper">
+              <p className="book-stepper__meta">
+                <span>Question {step + 1} of {questions.length}</span>
+                <span className="notice"> · about 20 seconds, every question is optional</span>
               </p>
-            )}
-          </section>
-
-          <section aria-labelledby="book-qualify" className="book-qualify">
-            <h2 id="book-qualify">{single ? "2" : "3"}. A few quick questions <span className="notice">(about 20 seconds, skip any)</span></h2>
-            <p className="notice">So the 15 minutes go to your questions, not background.</p>
-            {BOOK_QUALIFIERS.map((q) => (
-              <fieldset key={q.id} className="book-qualify__q">
-                <legend>{q.question}</legend>
-                <div className="inline-options">
-                  {q.options.map((o) => (
-                    <label className="option" key={o.id}>
-                      <input
-                        type="radio"
-                        name={`q-${q.id}`}
-                        value={o.id}
-                        checked={answers[q.id] === o.id}
-                        onChange={() => {
-                          setAnswers((a) => ({ ...a, [q.id]: o.id }));
-                          track("book_qualify", { q: q.id, a: o.id });
-                        }}
-                      />
-                      <span>{o.label}</span>
-                    </label>
-                  ))}
-                </div>
-              </fieldset>
-            ))}
-            {!showTimes && (
-              <p className="cta-row">
-                <button
-                  type="button"
-                  className="button"
-                  onClick={() => {
-                    setShowTimes(true);
-                    track("book_qualify_done", { answered });
-                    requestAnimationFrame(() => document.getElementById("book-time")?.scrollIntoView({ behavior: "smooth", block: "start" }));
-                  }}
-                >
-                  {firm.calcomLink || scheduler ? "Next: pick a time" : "Next: where to call you"}
+              <div className="book-stepper__bar" aria-hidden="true"><span style={{ width: `${(step / questions.length) * 100}%` }} /></div>
+              <h2 id="book-q" tabIndex={-1}>{current.question}</h2>
+              <div className="book-stepper__options" role="group" aria-labelledby="book-q">
+                {current.options.map((o) => (
+                  <button
+                    type="button"
+                    key={o.id}
+                    className={`book-stepper__option${current.value === o.id ? " is-picked" : ""}`}
+                    aria-pressed={current.value === o.id}
+                    onClick={() => pick(o.id)}
+                  >
+                    {o.label}
+                  </button>
+                ))}
+              </div>
+              {current.id === "topic" && t?.urgent && (
+                <p className="notice" role="status">
+                  We are sorry for your loss. If there is a deadline, a hearing or a home that needs securing, please call{" "}
+                  <a href={`tel:${digits}`}>{firm.phone}</a> so we can help sooner.
+                </p>
+              )}
+              <p className="book-stepper__nav">
+                {step > 0 && (
+                  <button type="button" className="linklike" onClick={() => setStep((n) => n - 1)}>Back</button>
+                )}
+                <button type="button" className="linklike" onClick={() => advance()}>{current.value ? "Next" : "Skip this one"}</button>
+                <button type="button" className="button secondary" onClick={() => finish()}>
+                  {firm.calcomLink || scheduler ? "Skip to the calendar" : "Skip to call-back details"}
                 </button>
-                {answered === 0 && <span className="notice">You can skip these.</span>}
               </p>
-            )}
-          </section>
+            </section>
+          ) : (
+            <p className="book-stepper__done">
+              {answered > 0 || topic ? "Thanks, that helps us prepare. " : ""}
+              <button type="button" className="linklike" onClick={() => { setShowTimes(false); setStep(0); }}>
+                {answered > 0 || topic ? "Change answers" : "Answer a few quick questions first"}
+              </button>
+            </p>
+          )}
 
           {showTimes && (
           <section aria-labelledby="book-time">
-            <h2 id="book-time">{single ? "3" : "4"}. {firm.calcomLink || scheduler ? "Pick a time" : "Where should we call you?"}</h2>
+            <h2 id="book-time">{firm.calcomLink || scheduler ? "Pick a time" : "Where should we call you?"}</h2>
             {firm.calcomLink ? (
               <>
                 <CalcomEmbed

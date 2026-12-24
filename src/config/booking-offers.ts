@@ -118,7 +118,7 @@ export const BOOKING_OFFERS: readonly BookingOffer[] = [
     body: "Tell us about your family and what worries you. In 15 minutes you will know what kind of plan fits and what the next step is. No cost and no obligation.",
     neutral: {
       title: "Talk it through with an attorney",
-      body: "Pick a time that suits you and we match you with an estate planning attorney in our network. No questionnaire first, and you see the flat fee before anything is signed.",
+      body: "Pick a time that suits you and we match you with an estate planning attorney in our network. A few optional questions, then a time, and you see the flat fee before anything is signed.",
     },
   },
 ];
