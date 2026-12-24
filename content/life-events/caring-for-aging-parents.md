@@ -83,6 +83,6 @@ This is one family's set of choices. Yours may look different.
 
 ## Next step
 
-The [documents to gather before your consult](/checklists/documents-to-gather-before-your-consult) list works well for a parent's papers too. The [medicaid look-back date tool](/tools/medicaid-lookback-date) shows how the look-back period works.
+The [documents to gather before your consult](/checklists/documents-to-gather-before-your-consult) list works well for a parent's papers too. The [medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) shows how the look-back period works.
 
 When you are ready, [book a consult through the plan finder](/plan-finder).

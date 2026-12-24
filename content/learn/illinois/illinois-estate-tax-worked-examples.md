@@ -59,7 +59,7 @@ For roughly the first $1.3 million over the line, the tax runs near 28.6 cents o
 
 You can see this in the table. Going from $4 million to $5 million adds $285,714. Going from $6 million to $7 million adds only about $109,500. So a small overage is expensive per dollar, and trimming it often pays well.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What does a $4.5 million estate look like?
 

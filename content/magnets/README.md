@@ -70,5 +70,5 @@ choosing-a-guardian-worksheet, choosing-an-executor-worksheet, digital-assets-in
 documents-to-gather-before-your-consult, first-30-days-after-a-death, funeral-and-burial-wishes,
 important-contacts-list, letter-of-instruction-outline, trust-funding-checklist
 
-Tools (/tools/...): estate-tax-estimator, probate-cost-estimator, life-insurance-needs, guardian-fund-calculator,
-medicaid-lookback-date, plan-readiness-assessment, executor-workload, plan-review-reminder
+Tools (/tools/...): see TOOLS in src/config/tools.ts
+(retired slugs are listed in src/config/retired-tools.ts)

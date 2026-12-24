@@ -21,7 +21,7 @@ Every file carries `reviewed: false` until the attorney approves it, and the sit
 - Guides: /guides/<slug>     Comparisons: /compare/<slug>     Life events: /life-events/<slug>
 - Checklists: /checklists/<slug>     Glossary: /glossary#<term-slug>     Tools: /tools/<slug>
 - Plan finder (book a consult): /plan-finder
-Tool slugs that exist: estate-tax-estimator, probate-cost-estimator, life-insurance-needs, guardian-fund-calculator, medicaid-lookback-date, plan-readiness-assessment, executor-workload, plan-review-reminder.
+Tool slugs that exist: see TOOLS in src/config/tools.ts (retired slugs are in src/config/retired-tools.ts).
 
 ## Markdown
 - Body is GitHub-flavored markdown. No H1 (the title comes from frontmatter). Use `##` and `###`.

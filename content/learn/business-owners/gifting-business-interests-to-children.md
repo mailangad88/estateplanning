@@ -78,7 +78,7 @@ Most family businesses have more than one class of ownership. You can split voti
 
 Controlling the voting shares is also how you handle fairness among children. One child who runs the company can get the voting stock later, while the others receive non-voting interests or other assets. The fairness question is explored in the article on [passing a family business to your children](/learn/business-owners/passing-a-family-business-to-children).
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What are discounts, and are they safe?
 

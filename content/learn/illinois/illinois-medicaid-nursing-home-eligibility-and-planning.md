@@ -52,9 +52,9 @@ Not every asset counts. Our national page on [what assets are exempt from Medica
 
 ## How far back does the state look?
 
-Sixty months. For applications on or after January 1, 2007, DHS treats transfers made more than 60 months before the application as allowable, and HFS extended the review period from three to five years effective January 1, 2012. A transfer for less than fair market value is presumed to be intentional, though that presumption can be rebutted with objective evidence. Our page on the [Medicaid look-back period](/learn/elder-care/medicaid-look-back-period) explains the idea in general terms, and the [look-back date tool](/tools/medicaid-lookback-date) helps you find the window.
+Sixty months. For applications on or after January 1, 2007, DHS treats transfers made more than 60 months before the application as allowable, and HFS extended the review period from three to five years effective January 1, 2012. A transfer for less than fair market value is presumed to be intentional, though that presumption can be rebutted with objective evidence. Our page on the [Medicaid look-back period](/learn/elder-care/medicaid-look-back-period) explains the idea in general terms, and the [look-back date tool](/tools/medicaid-savings-runway#look-back) helps you find the window.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 When does the penalty start? HFS describes the penalty period for an improper transfer as beginning on the later of the transfer date or the date the person has entered a nursing home and been found Medicaid eligible. That detail changes planning. Giving the house to a child while the parent is still healthy does not start a clock that runs quietly in the background. The clock starts when the person is in care and otherwise qualifies. HFS also states that partial returns of a gift no longer reduce a penalty, so the whole transfer has to be returned to end it.
 

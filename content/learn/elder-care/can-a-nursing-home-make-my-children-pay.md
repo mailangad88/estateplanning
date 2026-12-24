@@ -97,7 +97,7 @@ Almost always, the trouble comes from the way the money is handled, not from a s
 - **Gifting before applying.** Moving money to children can create a [Medicaid penalty period](/learn/elder-care/medicaid-look-back-period) during which no one pays. The facility is then looking for someone to pay, and the children hold the money.
 - **Joint accounts.** Money in a joint account with a child may be treated as the parent's for Medicaid. See [what assets are exempt from Medicaid](/learn/elder-care/what-assets-are-exempt-from-medicaid) for how accounts are counted.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## What if you are being asked to pay right now?
 

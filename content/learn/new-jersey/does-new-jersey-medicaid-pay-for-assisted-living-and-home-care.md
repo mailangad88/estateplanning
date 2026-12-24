@@ -53,7 +53,7 @@ Three tests apply to adults 21 and older.
 | Clinical | Nursing-facility level of care, meaning hands-on help with three or more activities of daily living | Call the Area Agency on Aging for the screening |
 | Financial | Monthly income and total liquid assets under the state limits | Gather five years of statements; see the 2026 figures in our MLTSS article |
 
-The financial test is where families get stuck. As of 2026 a single applicant may own $2,000 in countable resources, measured on the first day of each month, and a monthly income above $2,982 requires a Qualified Income Trust. Dolores, with a pension and Social Security above that line, would need one. The state also reviews five years of transfers. [The MLTSS article](/learn/new-jersey/new-jersey-medicaid-and-nursing-home-planning) has the numbers, the penalty divisor and the married-couple rules, and the [look-back date tool](/tools/medicaid-lookback-date) helps you count back.
+The financial test is where families get stuck. As of 2026 a single applicant may own $2,000 in countable resources, measured on the first day of each month, and a monthly income above $2,982 requires a Qualified Income Trust. Dolores, with a pension and Social Security above that line, would need one. The state also reviews five years of transfers. [The MLTSS article](/learn/new-jersey/new-jersey-medicaid-and-nursing-home-planning) has the numbers, the penalty divisor and the married-couple rules, and the [look-back date tool](/tools/medicaid-savings-runway#look-back) helps you count back.
 
 ## How does the clinical screening work?
 

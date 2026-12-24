@@ -97,7 +97,7 @@ It may be. Illinois taxes estates over $4,000,000 (35 ILCS 405/2), and the Illin
 
 That matters because a couple's assets are often in your name now: the house, your spouse's IRA rolled into yours, life insurance paid to you, and joint accounts. The [Illinois estate tax worksheet](/learn/illinois/will-my-estate-owe-illinois-estate-tax) shows what counts. If your spouse's plan set up a [credit shelter trust](/glossary/credit-shelter-trust), assets in it generally stay out of your estate; [credit shelter trusts and the QTIP election](/learn/illinois/illinois-qtip-election-and-credit-shelter-trusts) explains how. If it did not, a [disclaimer](/glossary/disclaimer) of part of what you inherited may still be possible, but it is irrevocable and is lost if you accept the property first (755 ILCS 5/2-7). See [disclaiming an inheritance in Illinois](/learn/illinois/disclaiming-an-inheritance-in-illinois) before you move or spend inherited assets.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What about your property tax exemptions?
 

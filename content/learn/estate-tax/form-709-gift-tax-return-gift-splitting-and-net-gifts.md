@@ -83,7 +83,7 @@ Suppose Ahmed has $60,000 in an account and gives $38,000 to his son for a car. 
 
 Gift splitting does not change who owns the money, only how the IRS counts the gift. It also has a long reach, because the spouses become jointly liable for tax on the split gifts.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What is a net gift?
 

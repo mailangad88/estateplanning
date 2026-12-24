@@ -143,7 +143,7 @@ Complete one for each policy.
 
 ## Next step
 
-Fill in a map for each policy and [book a consult through the plan finder](/plan-finder). For a quick estimate of whether tax is a concern, try the [estate tax estimator](/tools/estate-tax-estimator).
+Fill in a map for each policy and [book a consult through the plan finder](/plan-finder). For a quick estimate of whether tax is a concern, try the [estate tax estimator](/tools/state-death-tax-checker).
 
 ## Sources
 

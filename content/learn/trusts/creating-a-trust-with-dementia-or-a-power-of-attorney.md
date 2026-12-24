@@ -97,9 +97,9 @@ Keep a calm record of what you did and why. If you are the agent, save receipts 
 
 ## What if the goal is Medicaid planning?
 
-Families often reach for a trust because a nursing home is on the horizon. A revocable trust does nothing for Medicaid eligibility. An irrevocable trust can, but transfers are subject to a five-year look-back in most states, and a person who needs care soon may not benefit. Transfers by an agent, in particular, get close scrutiny. The rules are detailed, so see [Medicaid planning](/learn/elder-care/medicaid-planning) and the [Medicaid look-back date tool](/tools/medicaid-lookback-date) before moving anything.
+Families often reach for a trust because a nursing home is on the horizon. A revocable trust does nothing for Medicaid eligibility. An irrevocable trust can, but transfers are subject to a five-year look-back in most states, and a person who needs care soon may not benefit. Transfers by an agent, in particular, get close scrutiny. The rules are detailed, so see [Medicaid planning](/learn/elder-care/medicaid-planning) and the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) before moving anything.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## What should you do now?
 

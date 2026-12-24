@@ -82,4 +82,4 @@ If you do create a trust, it must be funded. That means retitling the house and 
 
 ## Next step
 
-Read [estate planning when you buy a home](/life-events/buying-a-home), then try the [guardian fund calculator](/tools/guardian-fund-calculator) or take the [plan finder](/plan-finder). To talk, [book a call](/book?from=audience-homeowners-and-growing-families) with an attorney in our network. Starting out as a couple? See [newlyweds and young couples](/estate-planning-for/newlyweds-and-young-couples). Closer to retirement? See [pre-retirees](/estate-planning-for/pre-retirees).
+Read [estate planning when you buy a home](/life-events/buying-a-home), then try the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) or take the [plan finder](/plan-finder). To talk, [book a call](/book?from=audience-homeowners-and-growing-families) with an attorney in our network. Starting out as a couple? See [newlyweds and young couples](/estate-planning-for/newlyweds-and-young-couples). Closer to retirement? See [pre-retirees](/estate-planning-for/pre-retirees).

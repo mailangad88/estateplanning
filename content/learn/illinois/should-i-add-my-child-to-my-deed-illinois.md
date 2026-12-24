@@ -105,7 +105,7 @@ Instead, Linda signs a property power of attorney naming Mark as agent and Dana 
 1. **Write down the goal.** "Avoid probate" and "let Mark pay bills" are different goals with different tools.
 2. **Get a copy of your current deed and mortgage.** The county recorder has the deed. Check the mortgage for transfer terms and ask your title insurer whether a deed to a child affects your policy.
 3. **Ask how a gift would be taxed.** Have a CPA or attorney estimate the gift tax return requirement and your child's likely tax basis.
-4. **Check Medicaid timing.** If a nursing home move is possible in five years, talk to an attorney first. The [Medicaid look-back date tool](/tools/medicaid-lookback-date) can help you plan the timeline.
+4. **Check Medicaid timing.** If a nursing home move is possible in five years, talk to an attorney first. The [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) can help you plan the timeline.
 5. **Talk with every child.** An added name for one child often feels unfair to the others, and a TODI or trust can address that.
 6. **Choose the tool and record what needs recording.**
 

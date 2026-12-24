@@ -87,7 +87,8 @@ export default function BookCta({
     );
   }
 
-  const book = <Link key="book" className={order === "book_first" ? "button" : "button secondary"} href={href}>{label}</Link>;
+  // Without the plan finder the booking button is the only main action, so it always gets the solid style.
+  const book = <Link key="book" className={order === "book_first" || !showPlanFinder ? "button" : "button secondary"} href={href}>{label}</Link>;
   const finder = showPlanFinder ? (
     <Link key="finder" className={order === "book_first" ? "button secondary" : "button"} href="/plan-finder">
       {order === "book_first" ? "Not sure yet? 2-minute plan finder" : "Start the plan finder"}

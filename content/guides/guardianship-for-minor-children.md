@@ -53,7 +53,7 @@ There is no perfect choice. People commonly think through these factors.
 - **Willingness.** Ask them directly, and give them room to say no.
 - **Stability.** Think about marriage, work and housing.
 
-Money is usually less of a factor than people expect, since your estate, life insurance and a trust can cover the children's costs. The [guardian fund calculator](/tools/guardian-fund-calculator) and [life insurance needs](/tools/life-insurance-needs) tools can help you estimate what that support might cost.
+Money is usually less of a factor than people expect, since your estate, life insurance and a trust can cover the children's costs. The [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) and [life insurance needs](/tools/life-insurance-needs) tools can help you estimate what that support might cost.
 
 ## A worked example: the Delgado-Kim family
 

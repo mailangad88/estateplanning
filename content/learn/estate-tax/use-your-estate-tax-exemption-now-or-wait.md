@@ -68,7 +68,7 @@ Take Lena, 72, with stock she bought for $200,000 that is now worth $1 million. 
 
 Now Hal, 66, single, with a $22 million estate and a private company stake he expects to double. A gift moves the stake and its future growth out of the estate. At 40% the estate tax saved on that growth could exceed the capital gains cost the son carries. That is the situation where giving wins.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## Is the "clawback" a concern?
 

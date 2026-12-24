@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import LeadForm from "@/components/LeadForm";
+import { CONSULT_CTA } from "@/config/firm";
 import { READINESS_ITEMS, scoreReadiness, type ReadinessAnswer, type ReadinessResult } from "@/lib/tools/readiness";
 
 const CHOICES: { value: ReadinessAnswer; label: string }[] = [
@@ -40,7 +41,7 @@ export default function Readiness() {
             ))}
             <p>
               We will email you a copy, and someone from our intake team may reach out to see if you have questions. You can also{" "}
-              <Link href="/book?from=readiness">book a consult</Link> or download the <Link href="/free/estate-planning-checklist">full checklist</Link>.
+              <Link href="/book?from=readiness&topic=review">{CONSULT_CTA.toLowerCase()}</Link> or download the <Link href="/free/estate-planning-checklist">full checklist</Link>.
             </p>
           </>
         ) : result.gaps.length > 0 ? (
@@ -53,7 +54,9 @@ export default function Readiness() {
             onBack={() => setResult(null)}
             onSuccess={() => setUnlocked(true)}
           />
-        ) : null}
+        ) : (
+          <p>Nice work. If your documents are more than a few years old, or your family has changed since, <Link href="/book?from=readiness&topic=review">{CONSULT_CTA.toLowerCase()}</Link> to check they still say what you want.</p>
+        )}
         <p className="notice">This score measures how organized your planning is, not whether your documents are legally valid.</p>
       </>
     );

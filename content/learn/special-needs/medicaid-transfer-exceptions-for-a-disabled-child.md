@@ -110,7 +110,7 @@ Doctors' letters, records of appointments, and a log of daily help are how famil
 
 ## How state law changes this
 
-Medicaid is run by states within federal limits. States differ on how they define sole benefit, whether they require payback for a trust funded for a disabled child, how they handle estate recovery, and how they document the caregiver child exception. See your [state guide](/estate-planning/illinois) for local points, and use our [Medicaid look-back date tool](/tools/medicaid-lookback-date) to see your own five-year window.
+Medicaid is run by states within federal limits. States differ on how they define sole benefit, whether they require payback for a trust funded for a disabled child, how they handle estate recovery, and how they document the caregiver child exception. See your [state guide](/estate-planning/illinois) for local points, and use our [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) to see your own five-year window.
 
 ## How we can help
 

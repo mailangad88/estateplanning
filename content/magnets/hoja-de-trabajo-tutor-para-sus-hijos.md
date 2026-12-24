@@ -19,7 +19,7 @@ related:
   - guides/guardianship-for-minor-children
   - life-events/new-baby
   - checklists/choosing-a-guardian-worksheet
-  - tools/guardian-fund-calculator
+  - tools/life-insurance-needs
   - learn/guardianship/leaving-money-to-minors
 reviewed: false
 updated: "2026-10-06"
@@ -109,7 +109,7 @@ Cosas que conviene tratar: su sí o no sincero, cualquier cambio de salud o de v
 
 Un tutor necesita recursos y un niño necesita protección. Un testamento solo puede llevar a un trámite supervisado por un juez, y un joven puede recibir toda la herencia a los 18 o 21 años. Opciones para conversar:
 
-- [ ] **Seguro de vida** para reemplazar los ingresos de ambos padres y pagar el cuidado del niño. Muchos planificadores citan de 10 a 12 veces el ingreso como punto de partida, pero las necesidades cambian según las deudas, el número de hijos y los costos futuros. Es un cálculo aproximado, no una regla. Un asesor con licencia puede ayudar, y también la [calculadora de fondos para el tutor](/tools/guardian-fund-calculator).
+- [ ] **Seguro de vida** para reemplazar los ingresos de ambos padres y pagar el cuidado del niño. Muchos planificadores citan de 10 a 12 veces el ingreso como punto de partida, pero las necesidades cambian según las deudas, el número de hijos y los costos futuros. Es un cálculo aproximado, no una regla. Un asesor con licencia puede ayudar, y también la [calculadora de fondos para el tutor](/tools/life-insurance-needs#guardian-fund).
 - [ ] **Un fideicomiso para los hijos,** creado en su testamento (fideicomiso testamentario) o como fideicomiso en vida. Un fideicomiso le permite fijar edades y fines, como entregar partes a ciertas edades o al cumplir metas, y nombra un fiduciario que maneja el dinero mientras tanto.
 - [ ] **Nombre al fideicomiso, no a los hijos, como beneficiario** del seguro de vida y de las cuentas de jubilación, si un fideicomiso se ajusta a su familia. Por lo general, un menor no puede recibir sumas grandes directamente, y de lo contrario podría hacer falta un conservador nombrado por un juez.
 - [ ] **Un custodio UTMA o UGMA** es una alternativa para sumas más pequeñas, y por lo general termina entre los 18 y los 25 años según el estado.
