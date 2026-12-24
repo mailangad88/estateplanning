@@ -18,7 +18,7 @@ faqs:
   - q: "What counts as proof of undue influence if nobody saw it happen?"
     a: "Courts accept circumstantial proof. Examples are isolation from other family, sudden changes to a long-standing plan, the beneficiary choosing the lawyer, being present at the meeting, and the maker's weakened health. No single fact decides the case."
   - q: "Does a caregiver who gets a gift automatically lose it?"
-    a: "No. A gift to a caregiver is not void by itself. The question is whether the gift came from the maker's free choice. Evidence that the maker was alert, had their own lawyer and had a reason for the gift supports the caregiver."
+    a: "Not automatically. A gift to a family member who gave care is judged on the maker's free choice. A gift over $20,000 to a non-family caregiver in a will, trust or similar document is presumed void if challenged (755 ILCS 5/4a-10), and the caregiver must overcome that. Evidence that the maker was alert, had their own lawyer and had a reason for the gift supports the caregiver."
   - q: "Can undue influence invalidate only part of a will?"
     a: "Yes, a court can set aside only the gifts that came from the influence and leave the rest, if the remainder can stand on its own. Whether that is possible depends on how the will is built."
 related:
@@ -87,6 +87,8 @@ Walt's other children would also look at the power of attorney. If Greg used it 
 ## How can you reduce the risk when you make your own plan?
 
 Meet the lawyer alone, and choose a lawyer who is not tied to the person who benefits. Have the lawyer note why the plan is unequal. Keep medical notes from near the signing. Consider an explanatory letter kept apart from the will. If a person with a power of attorney will benefit, consider naming someone else for that role. The [what-if page on a child who took a parent to change the will](/learn/what-if/what-if-one-child-took-a-parent-to-the-lawyer-to-change-the-will) shows the usual pattern. The [plan readiness assessment](/tools/plan-readiness-assessment) can help you check your own documents.
+
+Gifts to a paid or volunteer helper who is not family follow a separate rule. The guide to [whether a caregiver can inherit in Illinois](/learn/illinois/can-a-caregiver-inherit-in-illinois) explains the presumption and how a caregiver can overcome it.
 
 ## How we can help
 

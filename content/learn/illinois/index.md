@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+If a helper who is not family stands to inherit, [can a caregiver inherit in Illinois](/learn/illinois/can-a-caregiver-inherit-in-illinois) explains the $20,000 presumption and how it can be overcome.
+
+Saving through payroll in the state program? See [what happens to an Illinois Secure Choice account when you die](/learn/illinois/what-happens-to-an-illinois-secure-choice-account-when-you-die) and why the beneficiary form matters.
+
+If you are worried about what happens when you are not there, see [whether you can put a camera in a parent's nursing home room](/learn/illinois/can-you-put-a-camera-in-a-nursing-home-room-in-illinois) and who has to consent.
+
 If a sibling or caregiver is holding a parent's money or belongings, see [how an Illinois citation can get estate property back](/learn/illinois/getting-back-estate-property-from-a-relative-in-illinois).
 
 If you own unused burial spaces, see [whether you can leave cemetery plots in an Illinois will](/learn/illinois/can-you-leave-cemetery-plots-in-a-will-in-illinois) and what happens if you do not name them.

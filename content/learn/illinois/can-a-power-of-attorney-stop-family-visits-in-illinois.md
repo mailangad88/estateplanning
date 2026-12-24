@@ -136,6 +136,8 @@ The free [Illinois power of attorney abuse and removal guide](/free/illinois-pow
 
 Yes, to a degree. A parent who still has capacity can write wishes into the health care form about which children should be able to visit and hear about hospital stays. They can also choose an agent who gets along with the others, or talk through expectations while everyone is in the same room. The [agent duties and record keeping](/learn/illinois/illinois-poa-agent-duties-and-record-keeping) page is worth sharing with whoever is named.
 
+Some families want to see for themselves how a parent is treated between visits. The page on [putting a camera in a nursing home room in Illinois](/learn/illinois/can-you-put-a-camera-in-a-nursing-home-room-in-illinois) explains the consent, roommate and notice rules.
+
 ## How we can help
 
 An Illinois estate planning attorney can read the power of attorney, tell you what it does and does not authorize, and explain whether a letter, an agency contact or a court petition fits. A parent with capacity can also update documents to spell out who stays in touch. You can [book a consultation](/book?from=learn-can-a-power-of-attorney-stop-family-visits-in-illinois&topic=parent) or start with the [plan finder](/plan-finder).
