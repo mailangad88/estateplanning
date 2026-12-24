@@ -27,6 +27,7 @@ import "./polish/tools.css";
 import "./polish/pages.css";
 import "./polish/page-kit.css";
 import "./polish/simplify.css";
+import "./polish/plain.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -51,7 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <Script id="consent-default" strategy="beforeInteractive">{CONSENT_DEFAULT}</Script>
       </head>
-      <body>
+      <body className="plain-page">
         {IS_STAGING && (
           <div className="staging-banner" role="note">Staging preview. Draft content pending attorney review, not a live law firm site. Test submissions only: forms are not sent to the firm.</div>
         )}

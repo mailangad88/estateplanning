@@ -9,6 +9,8 @@ export type MagnetMeta = {
   format: string;
   category: string;
   sequence?: string;
+  benefits?: string[];
+  pages?: number;
 };
 
 const kickers: Record<string, string> = {
@@ -62,7 +64,9 @@ export function coverPropsFromMagnet(meta: MagnetMeta): Omit<ResourceCoverProps,
   const grief = meta.sequence === "G";
   return {
     title: meta.title,
-    subtitle: (meta.promise && shorten(meta.promise)) || undefined,
+    subtitle: (meta.promise && shorten(meta.promise, 200)) || undefined,
+    inside: meta.benefits?.length ? meta.benefits : undefined,
+    pages: meta.pages,
     kicker: kickers[meta.format] ?? "Free resource",
     icon: grief ? (cat.icon === "folder" ? "sprout" : cat.icon) : cat.icon,
     palette: grief ? "sage" : cat.palette,

@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { firm } from "@/config/firm";
-import { site } from "@/config/site";
 
 function formatDate(iso: string): string {
   const d = new Date(`${iso}T12:00:00Z`);
@@ -17,7 +16,8 @@ function formatDate(iso: string): string {
 export default function PageMeta({ updated, words, reviewed = false }: { updated: string; words?: number; reviewed?: boolean }) {
   return (
     <p className="page-meta">
-      <span className="review-badge">{reviewed ? "Attorney reviewed" : site.reviewStatus}</span>{" "}
+      {/* Unreviewed pages carry no badge (2026-12-24): a "pending review" pill on every article read as unfinished. Structured data still says so. */}
+      {reviewed && <><span className="review-badge">Attorney reviewed</span>{" "}</>}
       {reviewed ? (
         <>
           Reviewed by an estate planning attorney in our network
@@ -25,7 +25,7 @@ export default function PageMeta({ updated, words, reviewed = false }: { updated
         </>
       ) : (
         <>
-          Written by our editorial team. Attorney review in progress.
+          Written by our editorial team.
           {updated && <> Updated <time dateTime={updated}>{formatDate(updated)}</time>.</>}
         </>
       )}

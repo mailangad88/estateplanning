@@ -21,6 +21,8 @@ export interface MoneyPageData {
   title: string;
   description: string;
   h1: string;
+  /** Hero sentence for the plain look, when the meta description reads too much like a search snippet. */
+  lead?: string;
   answer: string;
   /** Which button leads. "call" for urgent pages. */
   cta?: "finder" | "call";
@@ -48,6 +50,7 @@ const wills: MoneyPageData = {
   title: "Wills: what they do, what they cannot do, and what they cost",
   description: "A will names who gets your property and who raises your children. How wills work, what they cannot do, and how flat fees for drafting one work.",
   h1: "Wills: what they do and what they cannot do",
+  lead: "A will says who gets what you own and who raises your children if you die. Below: how a will works, what it cannot do, and what having one drafted costs.",
   answer: "A will is a legal document that says who receives your property when you die, who raises your minor children, and who carries out your instructions. It takes effect only at death, and in most cases it goes through probate. A will must be signed and witnessed in the way your state requires to count.",
   serviceType: "Will drafting",
   sections: [
