@@ -5,7 +5,6 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import CtaBox from "@/components/CtaBox";
 import JsonLd from "@/components/JsonLd";
 import { PageHero } from "@/components/page-hero";
-import { illustrationAlt, illustrationSrc, topicFor } from "@/lib/visual-topic";
 import { getClusterArticles, getClusters, getPillar, isClusterServed } from "@/lib/library";
 import { breadcrumbSchema, graph, itemListSchema } from "@/lib/schema";
 
@@ -37,7 +36,6 @@ export default function LearnHub() {
         crumbs={<Breadcrumbs items={crumbs} />}
         kicker="Guides"
         path="/learn"
-        art="HeroWills"
         title="Estate planning guides"
         lead={
           <>
@@ -47,14 +45,21 @@ export default function LearnHub() {
           </>
         }
       />
+      <table className="glance">
+        <caption className="sr-only">Guides by topic</caption>
+        <thead><tr><th scope="col">Topic</th><th scope="col">Guides</th></tr></thead>
+        <tbody>
+          {clusters.map((c) => (
+            <tr key={c.slug}><th scope="row"><a href={`#h-${c.slug}`}>{c.name}</a></th><td>{getClusterArticles(c.slug).length}</td></tr>
+          ))}
+        </tbody>
+      </table>
       <div className="hub-grid">
         {clusters.map((c) => {
           const pillar = getPillar(c.slug)!;
           const articles = getClusterArticles(c.slug);
           return (
             <section key={c.slug} className="card hub-card" aria-labelledby={`h-${c.slug}`}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img className="hub-card__art" src={illustrationSrc(topicFor(c.url, c.name).art)} alt={illustrationAlt(topicFor(c.url, c.name).art, c.name)} loading="lazy" decoding="async" />
               <h2 id={`h-${c.slug}`}><Link href={c.url}>{c.name}</Link></h2>
               <p className="desc">{pillar.description}</p>
               <ul>

@@ -50,7 +50,7 @@ export function PlanningProcess({ caption, bare, step }: DiagramProps) {
         <Text x={last.x + 18} y={last.y + 110} size={18} weight={700}>
           Plan in place
         </Text>
-        <Wrap x={last.x + 18} y={last.y + 136} w={CW - 36} size={15} color="muted" text="Peace of mind that stays current as your life changes." lh={20} />
+        <Wrap x={last.x + 18} y={last.y + 136} w={CW - 36} size={15} color="muted" text="A yearly check, plus a review after any big life change." lh={20} />
       </S>
     </Figure>
   );
