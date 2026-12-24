@@ -85,7 +85,7 @@ States differ on the age of transfer under their UTMA statutes, on the dollar li
 
 ## How to prevent it
 
-A will that creates a [testamentary trust](/glossary/testamentary-trust) for children, or a funded [living trust](/learn/trusts/revocable-living-trust), is the most complete answer. Pair it with beneficiary forms that name the trust. Our article on [trusts for children](/learn/trusts/trusts-for-children) shows how to set the ages, and the [guardian fund calculator](/tools/guardian-fund-calculator) helps estimate how much money a guardian might need.
+A will that creates a [testamentary trust](/glossary/testamentary-trust) for children, or a funded [living trust](/learn/trusts/revocable-living-trust), is the most complete answer. Pair it with beneficiary forms that name the trust. Our article on [trusts for children](/learn/trusts/trusts-for-children) shows how to set the ages, and the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) helps estimate how much money a guardian might need.
 
 Parents often leave this task for last, because it begins with a question no one wants to answer. The documents take a few weeks to complete. See [what happens if no guardian is named](/learn/guardianship/what-if-no-guardian-named) for the companion question.
 

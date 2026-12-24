@@ -104,7 +104,7 @@ For general protection questions, see [does a living trust protect assets from c
 
 A trust is not itself an estate tax solution. The federal basic exclusion is $15,000,000 per person in 2026, so most families never owe federal estate tax with or without a trust. Assets in a revocable trust count toward your estate. Assets in a properly built irrevocable trust do not, but gifts into it may use some of your exclusion and need a gift tax return. Our [federal estate tax exemption](/learn/estate-tax/federal-estate-tax-exemption) page covers the numbers. Special rules apply to trusts for a disabled beneficiary, covered in [how a special needs trust is taxed](/learn/special-needs/how-a-special-needs-trust-is-taxed).
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## A quick example
 

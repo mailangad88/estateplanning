@@ -80,7 +80,7 @@ Dementia can bring unpaid bills, duplicate payments, risky purchases and vulnera
 - [ ] Review long-term care insurance and any rights to benefits.
 - [ ] Tell the family what documents exist and where.
 - [ ] Review driving, firearm and home safety questions with the doctor.
-- [ ] Meet with an attorney about long-term care costs and Medicaid timing, before money is moved. See the [Medicaid look-back date tool](/tools/medicaid-lookback-date).
+- [ ] Meet with an attorney about long-term care costs and Medicaid timing, before money is moved. See the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back).
 - [ ] If the person is a veteran, ask about VA benefits.
 
 ## 91 to 180 days: build the care plan

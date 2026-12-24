@@ -83,9 +83,9 @@ Then do your own powers of attorney. People who care for a parent often skip the
 
 Check beneficiary forms for yourself and for your parent. An ex-spouse, a deceased sibling or no one at all are the common problems, and the form controls the account no matter what the will says. See [how often to review beneficiary designations](/learn/beneficiary-designations/how-often-to-review-beneficiary-designations).
 
-If you have minor children, think about how a guardian would pay for them. A term life insurance policy is the usual answer, and the [life insurance needs tool](/tools/life-insurance-needs) gives a rough size. The [guardian fund calculator](/tools/guardian-fund-calculator) is the companion.
+If you have minor children, think about how a guardian would pay for them. A term life insurance policy is the usual answer, and the [life insurance needs tool](/tools/life-insurance-needs) gives a rough size. The [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) is the companion.
 
-<!-- visual: tool slug=guardian-fund-calculator -->
+<!-- visual: tool slug=life-insurance-needs -->
 
 ## 8 and 9: Caregiving money and long-term care
 

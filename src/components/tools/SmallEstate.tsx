@@ -15,6 +15,7 @@ import {
   type SmallEstateResult,
   type Tri,
 } from "@/lib/tools/smallEstate";
+import { CONSULT_CTA } from "@/config/firm";
 
 const SLUG = "small-estate-checker";
 
@@ -207,7 +208,7 @@ export default function SmallEstate({ initialState }: { initialState?: string })
           />
           <p className="notice">
             Talk it through with an attorney if you would like a person to look at the details.{" "}
-            <Link href="/book?from=small-estate&topic=probate">Book a consult</Link>
+            <Link href="/book?from=small-estate&topic=probate">{CONSULT_CTA}</Link>
           </p>
           <p className="notice">{SMALL_ESTATE_DISCLAIMER}</p>
         </>

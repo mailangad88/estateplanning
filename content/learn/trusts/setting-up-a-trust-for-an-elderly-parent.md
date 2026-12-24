@@ -78,7 +78,7 @@ Only if the trust is created by your parent, is irrevocable, is drafted for Medi
 3. **Control matters.** If your parent can take the principal back, or acts as sole trustee with full power, the trust is probably countable.
 4. **An independent trustee** is usual, often a child or a professional, with defined powers. Your parent may keep the right to income and the right to live in the house.
 
-You can estimate when a transfer would clear the window with our [Medicaid look-back date tool](/tools/medicaid-lookback-date), and the rules are explained in [the Medicaid look-back period](/learn/elder-care/medicaid-look-back-period).
+You can estimate when a transfer would clear the window with our [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back), and the rules are explained in [the Medicaid look-back period](/learn/elder-care/medicaid-look-back-period).
 
 Walter, 74, owns a home worth $320,000 and has $140,000 in savings. His daughter Fran is a nurse and sees what is coming. She urges him to visit an attorney now. He signs an irrevocable trust with Fran as trustee, keeps the right to live in the house and to receive the income, and funds it. If he enters a nursing home after five years, the house is generally not countable. If he enters in year three, a penalty period applies to the value of what was transferred.
 

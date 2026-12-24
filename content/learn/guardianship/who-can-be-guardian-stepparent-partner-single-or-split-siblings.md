@@ -65,7 +65,7 @@ A single guardian can do it, and many do it well. The legal system does not ask 
 
 The practical weight is on one pair of shoulders, so the plan should give that person help. A few things that make single guardians workable:
 
-1. **Money for childcare.** Life insurance or a trust can cover after-school care, a nanny, or a cleaner. Use the [guardian fund calculator](/tools/guardian-fund-calculator) to estimate how much is reasonable.
+1. **Money for childcare.** Life insurance or a trust can cover after-school care, a nanny, or a cleaner. Use the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) to estimate how much is reasonable.
 2. **A named backup.** If the guardian becomes ill, the children should not have to wait for a hearing. Name a second person who has agreed to step in.
 3. **A trustee who is not the guardian.** One person raising the children and a different one managing the money is a good check, and our article on [guardian vs. trustee](/learn/guardianship/guardian-vs-trustee) explains why.
 4. **A trusted adult in the children's lives.** A godparent or an aunt who takes the children every other weekend lightens the load.

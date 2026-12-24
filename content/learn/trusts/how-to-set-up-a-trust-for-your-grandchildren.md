@@ -101,7 +101,7 @@ Only for large gifts. A transfer to a grandchild, or to a trust for a grandchild
 
 ## What to do next
 
-If you are deciding now, list your grandchildren and their ages, decide how much you want in the trust, and choose a trustee and a backup. The [will or trust tool](/tools/will-or-trust) helps with the larger question of whether a living trust fits your whole plan, and the [guardian fund calculator](/tools/guardian-fund-calculator) is useful for estimating what a child will need.
+If you are deciding now, list your grandchildren and their ages, decide how much you want in the trust, and choose a trustee and a backup. The [will or trust tool](/tools/will-or-trust) helps with the larger question of whether a living trust fits your whole plan, and the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) is useful for estimating what a child will need.
 
 ## How we can help
 

@@ -70,9 +70,9 @@ If your estate is well under the exemption, the 3-year rule is usually academic.
 
 When most people say it in an estate planning conversation, they mean the Medicaid look-back. When you apply for Medicaid to pay for a nursing home, the state reviews the previous 60 months of your finances in most states. Gifts or sales below fair value during that window can trigger a penalty period when no benefits are paid. California handles its look-back differently, so check your state.
 
-The penalty is not a flat five years. It is calculated by dividing the amount given away by a state figure for the average monthly cost of a nursing home, and the result is the number of months you are ineligible. A larger gift buys a longer wait. Our full guide to the [Medicaid look-back period](/learn/elder-care/medicaid-look-back-period) walks through the math, and the [Medicaid look-back date tool](/tools/medicaid-lookback-date) will show you the dates for your own case.
+The penalty is not a flat five years. It is calculated by dividing the amount given away by a state figure for the average monthly cost of a nursing home, and the result is the number of months you are ineligible. A larger gift buys a longer wait. Our full guide to the [Medicaid look-back period](/learn/elder-care/medicaid-look-back-period) walks through the math, and the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) will show you the dates for your own case.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 Here is how it plays out. Elena, 79, gives her son $90,000 in January. In the fall she has a stroke and needs a nursing home. She applies in November. The state sees the January gift inside the 60 months and counts it. Had she made the gift six years earlier, it would not have shown on the application at all.
 

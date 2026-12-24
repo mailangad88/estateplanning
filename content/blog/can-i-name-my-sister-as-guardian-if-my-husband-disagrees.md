@@ -71,4 +71,4 @@ If you and your spouse disagree, a short consult can help. An attorney licensed 
 
 ## Next step
 
-Sit down together with the [choosing a guardian worksheet](/checklists/choosing-a-guardian-worksheet) and fill it out for each person you are considering. Then try the [guardian fund calculator](/tools/guardian-fund-calculator) to see what raising your children might cost. If your top choice lives far away, read [naming a guardian who lives in another state](/blog/can-you-name-a-guardian-who-lives-in-another-state). When you are ready, the [plan finder](/plan-finder) can help you take the next step.
+Sit down together with the [choosing a guardian worksheet](/checklists/choosing-a-guardian-worksheet) and fill it out for each person you are considering. Then try the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) to see what raising your children might cost. If your top choice lives far away, read [naming a guardian who lives in another state](/blog/can-you-name-a-guardian-who-lives-in-another-state). When you are ready, the [plan finder](/plan-finder) can help you take the next step.

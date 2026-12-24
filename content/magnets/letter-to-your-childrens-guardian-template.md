@@ -17,7 +17,7 @@ related:
   - guides/guardianship-for-minor-children
   - checklists/choosing-a-guardian-worksheet
   - life-events/new-baby
-  - tools/guardian-fund-calculator
+  - tools/life-insurance-needs
 answers:
   - "What should I put in a guardian letter of instruction?"
   - "Should I write a letter of wishes for my children's guardian?"
@@ -115,7 +115,7 @@ Your will or trust holds the legal money plan. This part explains your intent in
 - **What I hope for the family home:** ______________________
 - **Expenses I hope the guardian will not hesitate to spend on:** ______________________
 
-If your guardian is not the person managing the money, say that clearly, and tell them how to ask for funds. Our [guardian fund calculator](/tools/guardian-fund-calculator) can help you estimate what a guardian might need.
+If your guardian is not the person managing the money, say that clearly, and tell them how to ask for funds. Our [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) can help you estimate what a guardian might need.
 
 ## Part 8: A note to your guardian
 

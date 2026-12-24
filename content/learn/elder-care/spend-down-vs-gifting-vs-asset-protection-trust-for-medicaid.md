@@ -80,7 +80,7 @@ Compared with an outright gift, the trust gives you control over what the childr
 
 The cost is that you cannot change your mind. The money is no longer yours. A trust is also useless if you need care in two years, because the transfer is still inside the look-back. For that reason, most trust clients are people in their 60s and early 70s with good health, a house and savings that they want to leave to their children.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## Which one should Margaret choose?
 

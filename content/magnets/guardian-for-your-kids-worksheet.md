@@ -17,7 +17,7 @@ related:
   - guides/guardianship-for-minor-children
   - life-events/new-baby
   - checklists/choosing-a-guardian-worksheet
-  - tools/guardian-fund-calculator
+  - tools/life-insurance-needs
   - learn/guardianship/leaving-money-to-minors
 diagram: GuardianshipDecision
 answers:
@@ -121,7 +121,7 @@ Things to cover: their honest yes or no, any health or life changes coming, what
 
 A guardian needs resources, and a child needs protection. A will alone can lead to a court-supervised process, and a young adult may receive a full inheritance at 18 or 21. Options to discuss:
 
-- [ ] **Life insurance** to replace both parents' income and fund the child's care. Many planners cite 10 to 12 times income as a starting heuristic, but needs vary with debts, number of children and future costs. It is an estimate, not a rule. A licensed advisor can help, and so can the [guardian fund calculator](/tools/guardian-fund-calculator).
+- [ ] **Life insurance** to replace both parents' income and fund the child's care. Many planners cite 10 to 12 times income as a starting heuristic, but needs vary with debts, number of children and future costs. It is an estimate, not a rule. A licensed advisor can help, and so can the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund).
 - [ ] **A trust for the children,** created in your will (a testamentary trust) or as a living trust. A trust lets you set ages and purposes, such as portions at set ages or at milestones, and names a trustee to manage money meanwhile.
 - [ ] **Name the trust, not the children, as beneficiary** of life insurance and retirement accounts, if a trust fits your family. A minor generally cannot receive large sums directly, and a court-appointed conservator may be needed otherwise.
 - [ ] **A UTMA or UGMA custodian** is an alternative for smaller sums, usually ending between 18 and 25 depending on the state.

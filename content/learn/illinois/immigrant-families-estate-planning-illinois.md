@@ -93,7 +93,7 @@ Lifetime gifts change too. Citizen spouses can give each other unlimited amounts
 
 Most families will never owe federal estate tax, since the federal exclusion is $15 million per person in 2026. Illinois is different. It taxes estates worth more than $4 million, and it does not allow a surviving spouse to carry over the late spouse's unused amount. Read [how the Illinois estate tax works](/learn/illinois/illinois-estate-tax) if your combined assets, counting property abroad, may approach that number. How foreign property counts and whether another country's tax gets a credit are questions for a tax adviser. Our page on [foreign inheritance and U.S. estate tax for non-citizens](/learn/estate-tax/foreign-inheritance-and-us-estate-tax-for-non-citizens) is the place to begin. The [Non-Citizen Spouse Planning Guide](/free/non-citizen-spouse-planning-guide) has a question list for your appointment.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What happens if I die without a will?
 

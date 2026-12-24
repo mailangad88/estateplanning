@@ -116,7 +116,7 @@ Start by learning your parent's wishes:
 
 Then look at the options and costs: home care, assisted living, memory care and nursing homes. Medicare generally does not cover long-term custodial care. Medicaid may help for those who qualify, and the rules differ by state. The [Medicaid and long-term care planning guide](/learn/elder-care/medicaid-planning) explains the basics.
 
-Medicaid looks back at past gifts, commonly for 60 months <!-- verify --> in most states, though California differs. Giving assets away without advice can cause a penalty. The [look-back date tool](/tools/medicaid-lookback-date) can help you understand it.
+Medicaid looks back at past gifts, commonly for 60 months <!-- verify --> in most states, though California differs. Giving assets away without advice can cause a penalty. The [look-back date tool](/tools/medicaid-savings-runway#look-back) can help you understand it.
 
 Also ask about long-term care insurance, veterans benefits and any employer or union benefits.
 

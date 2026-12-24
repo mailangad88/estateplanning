@@ -97,7 +97,7 @@ The trade is a long commitment. The heirs have to keep the land in qualifying us
 
 Families who farm should read this next to our piece on [farm succession planning](/learn/business-owners/farm-succession-planning), because the estate tax elections work only if the operating plan holds together afterward. [How a business is valued for estate tax](/learn/business-owners/how-a-business-is-valued-for-estate-tax) explains the appraisal side.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## Which election fits which estate?
 
@@ -127,7 +127,7 @@ The mistakes are rarely in the legal test. They are usually about timing and doc
 
 Most of this work belongs in the owner's lifetime. A farmer who wants to use section 2032A should be able to show five years of active participation. A business owner who wants section 6166 available should know whether the business will clear the percentage tests, and should keep investment assets from creeping into the company. A will or trust should also say who bears the interest cost of a deferral, because without direction it can become a dispute among the children.
 
-If you are the executor and the estate is near the exclusion, ask for a valuation of the main assets before anything is sold. The way [assets are valued for estate tax](/learn/estate-tax/how-assets-are-valued-for-estate-tax) determines nearly everything else on the return. If you are still gathering information, the [estate tax estimator](/tools/estate-tax-estimator) will show you whether the estate is anywhere near taxable territory, and our attorneys can help you decide whether any election is worth the paperwork.
+If you are the executor and the estate is near the exclusion, ask for a valuation of the main assets before anything is sold. The way [assets are valued for estate tax](/learn/estate-tax/how-assets-are-valued-for-estate-tax) determines nearly everything else on the return. If you are still gathering information, the [estate tax estimator](/tools/state-death-tax-checker) will show you whether the estate is anywhere near taxable territory, and our attorneys can help you decide whether any election is worth the paperwork.
 
 ## How we can help
 

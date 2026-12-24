@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import ProbateVsTrustAnimation from "@/components/ProbateVsTrustAnimation";
-import { firm, packages } from "@/config/firm";
+import { CONSULT_CTA, CONSULT_PHRASE, CONSULT_WITH, consult, firm, packages } from "@/config/firm";
 import { TOOLS } from "@/config/tools";
 import { videos } from "@/components/visuals/video/videos";
 import { getChecklists, getFaqs, getGuides, getLifeEvents, getPosts } from "@/lib/content";
@@ -54,12 +54,13 @@ export default function Home() {
               Wills, living trusts and powers of attorney at flat fees, explained plainly. We match Illinois families with an estate planning attorney in our network.
             </p>
             <p className="cta-row">
-              <Link className="button large" href="/plan-finder">Find my plan in 2 minutes</Link>
-              <Link className="button secondary large" href="/tools/plan-readiness-assessment">Get my readiness score</Link>
+              <Link className="button large" href="/book?from=home-hero">{CONSULT_CTA}</Link>
+              <Link className="button secondary large" href="/plan-finder">Find my plan in 2 minutes</Link>
             </p>
+            <p className="consult-note">Start with {CONSULT_PHRASE}. Tell us what is going on and leave knowing what your family needs. No cost, no obligation.</p>
             <TrustRow
               items={[
-                { icon: "Receipt", text: "Flat fee, quoted before you sign" },
+                { icon: "Phone", text: `Free ${consult.minutes}-minute first call` },
                 { icon: "BadgeCheck", text: "Prepared by an estate planning attorney" },
                 { icon: "Lock", text: "Your answers stay confidential" },
               ]}
@@ -130,9 +131,9 @@ export default function Home() {
             <Steps
               vertical
               steps={[
-                { title: "Answer a few questions", text: "About two minutes, online." },
-                { title: "Talk to our team", text: `We call you ${firm.responseTime} to book your consult.` },
-                { title: "Meet your attorney", text: "Get a recommendation and a flat-fee quote." },
+                { title: `Book a free ${consult.minutes}-minute call`, text: "Pick a time and answer a few quick questions." },
+                { title: `Talk it through ${CONSULT_WITH}`, text: "Tell us about your family and what worries you. We work out what you need." },
+                { title: "Get a recommendation", text: "If you want help, you get a flat-fee quote. No obligation." },
                 { title: "Sign and you're done", text: "We guide the signing and the follow-through." },
               ]}
             />
@@ -163,9 +164,9 @@ export default function Home() {
 
       <Band tone="sand" label="Pricing">
         <SectionHead
-          kicker="Flat fees"
-          title="Know the price before you start"
-          lead={<>Fees depend on your situation, and the final fee is in your engagement agreement before you pay anything. <Link href="/pricing">See our flat fees</Link>.</>}
+          kicker="Start with a conversation"
+          title="Every family is different, so we start by listening"
+          lead={<>A {consult.free ? "free " : ""}{consult.minutes}-minute consultation {CONSULT_WITH} works out which plan fits you. If you want help, the flat fee is in writing before you pay anything. <Link href="/pricing">Fees are listed here</Link> if you want to see them first.</>}
         />
         <div className="tier-grid">
           {packages.map((p) => (
@@ -175,10 +176,13 @@ export default function Home() {
               <ul>
                 {p.includes.slice(0, 4).map((i) => <li key={i}>{i}</li>)}
               </ul>
-              <Link className={`button${p.name === "Complete" ? "" : " secondary"}`} href="/pricing">See what is included</Link>
+              <Link className="arrow-link" href="/pricing">See what is included</Link>
             </div>
           ))}
         </div>
+        <p className="cta-row" style={{ marginTop: 28, justifyContent: "center" }}>
+          <Link className="button large" href="/book?from=home-plans">{CONSULT_CTA}</Link>
+        </p>
       </Band>
 
       <Band label="Probate or a trust">

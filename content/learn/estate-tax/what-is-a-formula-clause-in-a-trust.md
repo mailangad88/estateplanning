@@ -58,7 +58,7 @@ The federal exemption is $15,000,000, which is more than the entire estate. So b
 
 That is the trap. A formula written to save federal tax produces a state tax bill that nobody planned for.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What are the common ways to fix it?
 
@@ -108,4 +108,4 @@ Illinois families can read how the state calculates tax on our [Illinois estate 
 
 ## How we can help
 
-Our attorneys read the funding language in your trust, run the numbers for a first death today, and tell you in plain terms whether the formula needs to change. Use the [estate tax estimator](/tools/estate-tax-estimator) for a first look, or book a consultation so we can review the actual document.
+Our attorneys read the funding language in your trust, run the numbers for a first death today, and tell you in plain terms whether the formula needs to change. Use the [estate tax estimator](/tools/state-death-tax-checker) for a first look, or book a consultation so we can review the actual document.

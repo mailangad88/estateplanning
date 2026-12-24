@@ -93,9 +93,9 @@ The successor trustee will also need a [certification of trust](/learn/trusts/wh
 
 National forms are written around the federal estate tax, with its $15 million per person exclusion in 2026. Illinois has its own estate tax for estates over $4 million, and it does not allow portability, so a spouse's unused $4 million is lost unless the plan uses it. Our [Illinois estate tax](/learn/illinois/illinois-estate-tax) page explains how that works. A living trust does not reduce the tax by itself.
 
-Kit language usually leaves everything to the surviving spouse outright. For a couple near $4 million combined, that pushes the whole amount into the survivor's estate. The usual fix is a credit shelter trust at the first death, described in [credit shelter trusts and the Illinois QTIP election](/learn/illinois/illinois-qtip-election-and-credit-shelter-trusts). For how joint trusts work in general, see [a joint living trust for married couples](/learn/trusts/joint-living-trust-for-married-couples). You can get a rough figure from the [estate tax estimator](/tools/estate-tax-estimator).
+Kit language usually leaves everything to the surviving spouse outright. For a couple near $4 million combined, that pushes the whole amount into the survivor's estate. The usual fix is a credit shelter trust at the first death, described in [credit shelter trusts and the Illinois QTIP election](/learn/illinois/illinois-qtip-election-and-credit-shelter-trusts). For how joint trusts work in general, see [a joint living trust for married couples](/learn/trusts/joint-living-trust-for-married-couples). You can get a rough figure from the [estate tax estimator](/tools/state-death-tax-checker).
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 Married owners also face a title question. Illinois lets spouses keep their homestead as tenants by the entirety inside a revocable trust when the married settlors are the primary beneficiaries and the deed says so (765 ILCS 1005/1c). A generic deed form will not include that wording. See [joint tenancy and tenancy by the entirety in Illinois](/learn/illinois/illinois-joint-tenancy-and-tenancy-by-the-entirety).
 

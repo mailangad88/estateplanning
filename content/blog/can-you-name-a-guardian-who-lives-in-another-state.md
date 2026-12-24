@@ -71,4 +71,4 @@ An attorney licensed in your state can tell you what extra steps, if any, apply 
 
 ## Next step
 
-Use the [choosing a guardian worksheet](/checklists/choosing-a-guardian-worksheet) to compare your top picks, including where each one lives. The [guardian fund calculator](/tools/guardian-fund-calculator) can help you estimate what a move and new home might add. When you are ready to make it official, start with the [plan finder](/plan-finder).
+Use the [choosing a guardian worksheet](/checklists/choosing-a-guardian-worksheet) to compare your top picks, including where each one lives. The [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) can help you estimate what a move and new home might add. When you are ready to make it official, start with the [plan finder](/plan-finder).

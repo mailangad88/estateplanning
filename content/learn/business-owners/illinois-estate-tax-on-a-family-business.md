@@ -106,7 +106,7 @@ Your will or trust should also say who bears the tax. Without that sentence, the
 ## What should a business owner do now?
 
 1. **Add up the Illinois estate.** Count the business, the home, retirement accounts, insurance you own and any revocable trust.
-2. **Compare the total with $4,000,000.** If you are near or over, estimate the tax with the [estate tax estimator](/tools/estate-tax-estimator) or the Attorney General's calculator.
+2. **Compare the total with $4,000,000.** If you are near or over, estimate the tax with the [estate tax estimator](/tools/state-death-tax-checker) or the Attorney General's calculator.
 3. **Order a valuation.** One that is current and written is worth far more than an estimate on the back of an envelope.
 4. **Match insurance to the bill.** Size a policy to the tax figure, not to a round number.
 5. **Update the paper.** Check your operating or shareholder agreement against your will, since the [operating agreement may control who takes your interest](/learn/business-owners/does-an-operating-agreement-override-your-will). Our [LLC ownership at death](/learn/business-owners/llc-ownership-at-death) guide covers how membership interests pass.

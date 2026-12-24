@@ -302,7 +302,7 @@ export const SOCIAL_TIPS: readonly SocialTip[] = [
         {
           label: "Care needed within a year or two",
           result: "Do not move the house or give money away yet. Some transfers are allowed (for example to a spouse), and others delay coverage.",
-          next: { href: "/tools/medicaid-lookback-date", label: "Find your look-back date" },
+          next: { href: "/tools/medicaid-savings-runway#look-back", label: "Find your look-back date" },
         },
         {
           label: "Already on Medicaid",
@@ -321,10 +321,10 @@ export const SOCIAL_TIPS: readonly SocialTip[] = [
       { q: "Does a living trust protect the house from Medicaid?", a: "A revocable living trust does not protect assets for Medicaid eligibility. Some irrevocable trusts can, if set up well before care is needed." },
     ],
     magnet: "illinois-medicaid-estate-recovery-guide",
-    tool: "medicaid-lookback-date",
+    tool: "medicaid-savings-runway",
     related: [
       { href: "/learn/illinois/illinois-medicaid-estate-recovery", label: "Illinois Medicaid estate recovery" },
-      { href: "/tools/medicaid-savings-runway", label: "How long savings last in a nursing home" },
+      { href: "/learn/elder-care/medicaid-planning", label: "Medicaid and long-term care planning" },
       { href: "/free/illinois-medicaid-long-term-care-guide", label: "Illinois Medicaid long-term care guide" },
     ],
     bookTopic: "parent",
@@ -377,7 +377,7 @@ export const SOCIAL_TIPS: readonly SocialTip[] = [
     tool: "guardian-picker",
     related: [
       { href: "/learn/illinois/illinois-standby-and-short-term-guardians-for-children", label: "Short-term and standby guardians in Illinois" },
-      { href: "/tools/guardian-fund-calculator", label: "How much money a guardian needs" },
+      { href: "/tools/life-insurance-needs#guardian-fund", label: "How much money a guardian needs" },
       { href: "/free/illinois-guardianship-for-minors-guide", label: "Illinois guardianship for minors guide" },
     ],
     bookTopic: "kids",
@@ -403,7 +403,7 @@ export const SOCIAL_TIPS: readonly SocialTip[] = [
         {
           label: "Under $3 million",
           result: "Illinois estate tax is unlikely to apply today, but growth in the house and retirement accounts can change that. Recheck every few years.",
-          next: { href: "/tools/estate-tax-estimator", label: "Estimate your estate tax" },
+          next: { href: "/tools/state-death-tax-checker", label: "Estimate your estate tax" },
         },
         {
           label: "$3 to $5 million",
@@ -427,10 +427,10 @@ export const SOCIAL_TIPS: readonly SocialTip[] = [
       { q: "Do we pay it, or do our kids?", a: "The estate pays it before the heirs receive their shares, so it comes out of what your children inherit." },
     ],
     magnet: "illinois-estate-tax-guide",
-    tool: "estate-tax-estimator",
+    tool: "state-death-tax-checker",
     related: [
       { href: "/learn/illinois/illinois-estate-tax", label: "Illinois estate tax explained" },
-      { href: "/tools/state-death-tax-checker", label: "State death tax checker" },
+      { href: "/learn/estate-tax/bypass-trust-vs-portability", label: "Bypass trust or portability?" },
       { href: "/free/estate-tax-planning-worksheet", label: "Estate tax planning worksheet" },
     ],
     bookTopic: "trust",

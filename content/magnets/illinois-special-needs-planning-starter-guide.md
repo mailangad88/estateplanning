@@ -76,7 +76,7 @@ Illinois offers home and community services through Medicaid waivers. The state 
 
 ## Medicaid look-back and transfers
 
-Medicaid reviews transfers made within 60 months before applying for long-term care. <!-- verify: Illinois look-back period for this program --> Transfers to a trust for the sole benefit of a disabled person under age 65 are often exempt from the penalty, but strict rules apply. Moving a house or savings to a disabled child can fall under similar exceptions. Do not move assets before asking. See /tools/medicaid-lookback-date.
+Medicaid reviews transfers made within 60 months before applying for long-term care. <!-- verify: Illinois look-back period for this program --> Transfers to a trust for the sole benefit of a disabled person under age 65 are often exempt from the penalty, but strict rules apply. Moving a house or savings to a disabled child can fall under similar exceptions. Do not move assets before asking. See /tools/medicaid-savings-runway#look-back.
 
 ## What the work costs
 

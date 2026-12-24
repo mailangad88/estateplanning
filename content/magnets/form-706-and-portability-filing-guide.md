@@ -16,7 +16,6 @@ sequence: B
 diagram: EstateTaxThresholds
 related:
   - guides/estate-and-inheritance-taxes
-  - tools/estate-tax-estimator
   - tools/state-death-tax-checker
   - guides/settling-an-estate-step-by-step
 reviewed: false
@@ -140,4 +139,4 @@ Keep these for as long as the return could be examined and as long as heirs hold
 
 ## Next step
 
-Estimate your numbers with the [estate tax estimator](/tools/estate-tax-estimator), or check state rules with the [state death tax checker](/tools/state-death-tax-checker). You can also start at [our plan finder](/plan-finder).
+Estimate your numbers with the [estate tax estimator](/tools/state-death-tax-checker), or check state rules with the [state death tax checker](/tools/state-death-tax-checker). You can also start at [our plan finder](/plan-finder).
