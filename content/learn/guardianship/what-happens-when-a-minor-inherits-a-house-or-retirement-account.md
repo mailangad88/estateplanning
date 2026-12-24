@@ -92,6 +92,6 @@ For cash and other accounts, see [what happens if a minor inherits money with no
 
 ## How we can help
 
-If you have children, the cleanest fix is a plan that names a trustee and a guardian before anything is inherited. Our attorneys can draft a trust to hold a house or retirement account for a child and make sure the beneficiary forms match. Start with the [plan finder](/plan-finder), or try the [guardian fund calculator](/tools/guardian-fund-calculator) to see how much a plan should protect.
+If you have children, the cleanest fix is a plan that names a trustee and a guardian before anything is inherited. Our attorneys can draft a trust to hold a house or retirement account for a child and make sure the beneficiary forms match. Start with the [plan finder](/plan-finder), or try the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) to see how much a plan should protect.
 
-<!-- visual: tool slug=guardian-fund-calculator -->
+<!-- visual: tool slug=life-insurance-needs -->

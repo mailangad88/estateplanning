@@ -78,6 +78,6 @@ This is one couple's set of choices. Yours may look different.
 
 ## Next step
 
-Start with the [beneficiary designation audit](/checklists/beneficiary-designation-audit) to check every account. The [medicaid look-back date tool](/tools/medicaid-lookback-date) shows how the look-back period works. The guide to [Medicaid and long-term care planning](/learn/elder-care/medicaid-planning) explains the basics.
+Start with the [beneficiary designation audit](/checklists/beneficiary-designation-audit) to check every account. The [medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) shows how the look-back period works. The guide to [Medicaid and long-term care planning](/learn/elder-care/medicaid-planning) explains the basics.
 
 When you are ready, [book a consult through the plan finder](/plan-finder).

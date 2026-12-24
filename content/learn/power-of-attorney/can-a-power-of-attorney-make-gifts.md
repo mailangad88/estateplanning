@@ -103,9 +103,9 @@ Not in the way people hope. When someone applies for nursing home Medicaid, the 
 | Is a gift to a disabled child or a spouse special? | Often not taxable | Some transfers to a spouse or disabled child are exempt |
 | How far back is the review? | Not applicable | 60 months in most states |
 
-Some transfers are exempt, such as certain transfers to a spouse or to a disabled child, and some trusts are built for this purpose. An agent can carry out a Medicaid plan only if the power of attorney allows it, the plan is in the principal's interest, and the numbers have been checked against state rules. A parent with a clear plan from an attorney is a very different case from an adult child who decides to "get ahead of it" by moving money. The second one risks a penalty period for the parent and a fight with the siblings. See [gifting to children before Medicaid](/learn/elder-care/gifting-to-children-before-medicaid) and the [look-back date tool](/tools/medicaid-lookback-date) for how the five-year window is counted.
+Some transfers are exempt, such as certain transfers to a spouse or to a disabled child, and some trusts are built for this purpose. An agent can carry out a Medicaid plan only if the power of attorney allows it, the plan is in the principal's interest, and the numbers have been checked against state rules. A parent with a clear plan from an attorney is a very different case from an adult child who decides to "get ahead of it" by moving money. The second one risks a penalty period for the parent and a fight with the siblings. See [gifting to children before Medicaid](/learn/elder-care/gifting-to-children-before-medicaid) and the [look-back date tool](/tools/medicaid-savings-runway#look-back) for how the five-year window is counted.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## What if the document is silent on gifts?
 

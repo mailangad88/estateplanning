@@ -167,7 +167,7 @@ export default function GuardianPicker() {
           </div>
           <div className="card">
             <strong>Guardian and money are separate decisions</strong>
-            <p>The person who raises your children and the person who manages their money don&apos;t have to be the same. Many parents split these roles so there is a check and balance. This is usually done with a trust or custodian provisions. Ask an attorney. Related: <Link href="/tools/will-or-trust">will or trust?</Link> and <Link href="/tools/guardian-fund-calculator">how much money might a guardian need?</Link></p>
+            <p>The person who raises your children and the person who manages their money don&apos;t have to be the same. Many parents split these roles so there is a check and balance. This is usually done with a trust or custodian provisions. Ask an attorney. Related: <Link href="/tools/will-or-trust">will or trust?</Link> and <Link href="/tools/life-insurance-needs#guardian-fund">how much money might a guardian need?</Link></p>
           </div>
           <div className="card">
             <strong>What the law generally says</strong>

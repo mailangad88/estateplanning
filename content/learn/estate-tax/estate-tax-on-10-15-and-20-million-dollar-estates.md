@@ -100,9 +100,9 @@ They use up the same exclusion. The credit is unified, so a $3 million taxable g
 5. Multiply anything left by 40%.
 6. Look up your state's threshold separately.
 
-The [estate tax estimator](/tools/estate-tax-estimator) does steps 1 through 5 with your own numbers.
+The [estate tax estimator](/tools/state-death-tax-checker) does steps 1 through 5 with your own numbers.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What about my state?
 

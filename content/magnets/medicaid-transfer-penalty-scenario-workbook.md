@@ -16,7 +16,6 @@ tag: medicaid_transfer_scenarios
 sequence: B
 related:
   - learn/elder-care/medicaid-planning
-  - tools/medicaid-lookback-date
   - tools/medicaid-savings-runway
   - guides/estate-and-inheritance-taxes
 answers:
@@ -129,4 +128,4 @@ Failing any one item can lose the exemption.
 
 ## Next step
 
-Find your window with the [Medicaid look-back date tool](/tools/medicaid-lookback-date), then see the [Medicaid and long-term care planning guide](/learn/elder-care/medicaid-planning).
+Find your window with the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back), then see the [Medicaid and long-term care planning guide](/learn/elder-care/medicaid-planning).

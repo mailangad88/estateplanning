@@ -19,7 +19,7 @@ related:
   - guides/guardianship-for-minor-children
   - learn/guardianship/leaving-money-to-minors
   - life-events/new-baby
-  - tools/guardian-fund-calculator
+  - tools/life-insurance-needs
 reviewed: false
 updated: "2026-10-06"
 ---
@@ -100,7 +100,7 @@ Su reparto será distinto. Lo importante es que las funciones estén separadas y
 - **Lo que el dinero debería cubrir primero (vivienda, salud, escuela):** ______________________
 - **Monto aproximado que un tutor podría necesitar por año:** ______________________
 
-La [calculadora de fondos para el tutor](/tools/guardian-fund-calculator) le da una cifra aproximada para empezar.
+La [calculadora de fondos para el tutor](/tools/life-insurance-needs#guardian-fund) le da una cifra aproximada para empezar.
 
 ## Parte 3: Hoja de emergencia para niñeras
 
@@ -154,4 +154,4 @@ Una carta de deseos por lo general no obliga legalmente, pero le da al tutor una
 
 ## Siguiente paso
 
-Lea [la tutela de hijos menores](/guides/guardianship-for-minor-children) para saber cómo deciden los tribunales y luego use la [calculadora de fondos para el tutor](/tools/guardian-fund-calculator). Si está listo para conversar sus opciones con un abogado, empiece en [/plan-finder](/plan-finder).
+Lea [la tutela de hijos menores](/guides/guardianship-for-minor-children) para saber cómo deciden los tribunales y luego use la [calculadora de fondos para el tutor](/tools/life-insurance-needs#guardian-fund). Si está listo para conversar sus opciones con un abogado, empiece en [/plan-finder](/plan-finder).

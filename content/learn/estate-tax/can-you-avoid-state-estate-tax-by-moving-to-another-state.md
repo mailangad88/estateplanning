@@ -102,4 +102,4 @@ Many people do not want to leave their grandchildren. In that case the planning 
 
 ## How we can help
 
-Our attorneys can estimate your state estate tax at today's values, compare it with a move or a trust-based plan, and tell you honestly when moving does not change the answer. Start with the [estate tax estimator](/tools/estate-tax-estimator) or the [plan finder](/plan-finder), then book a consultation if the numbers justify one.
+Our attorneys can estimate your state estate tax at today's values, compare it with a move or a trust-based plan, and tell you honestly when moving does not change the answer. Start with the [estate tax estimator](/tools/state-death-tax-checker) or the [plan finder](/plan-finder), then book a consultation if the numbers justify one.

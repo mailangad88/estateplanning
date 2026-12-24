@@ -73,7 +73,7 @@ The price is real.
 
 **How it works.** You transfer assets and name a trustee. You generally can receive limited income, but you cannot use the principal. Federal law uses a five-year look-back for transfers before applying for nursing home Medicaid, with state rules shaping the details.
 
-**Watch out for.** Transfers made inside the look-back window can cause a penalty period. Some states treat trusts differently, so the plan must match your state. Use the [Medicaid look-back date tool](/tools/medicaid-lookback-date) to see where you stand.
+**Watch out for.** Transfers made inside the look-back window can cause a penalty period. Some states treat trusts differently, so the plan must match your state. Use the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) to see where you stand.
 
 **Who it fits.** Someone who is healthy now and planning years ahead for care costs. It is rarely the right move after a crisis begins.
 

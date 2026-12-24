@@ -102,7 +102,7 @@ That example is not meant to alarm anyone. Most households are nowhere near thes
 4. Before another large gift, ask whether the asset will grow, and whether the step-up matters.
 5. Tell your executor where the records are.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## How state law changes this
 

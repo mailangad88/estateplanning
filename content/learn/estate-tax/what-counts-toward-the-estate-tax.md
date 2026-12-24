@@ -64,7 +64,7 @@ The short answer is almost all of them. This table covers the ones people ask ab
 | Personal property, vehicles, art | Yes | Appraisals needed for valuable items |
 | Assets in a completed gift to an irrevocable trust | Generally no | Gift tax rules still apply |
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ### Your house
 

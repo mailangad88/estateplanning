@@ -18,7 +18,6 @@ related:
   - learn/guardianship/leaving-money-to-minors
   - life-events/new-baby
   - tools/life-insurance-needs
-  - tools/guardian-fund-calculator
 answers:
   - "What does an estate plan look like for a single parent?"
   - "Do single parents need a different plan for guardianship?"
@@ -97,7 +96,7 @@ Life insurance is often the main source of money for children when one parent ra
 4. Add funeral costs, debts and the guardian's transition costs, such as a bigger car or a bedroom added.
 5. Subtract what you already have, such as savings, survivor benefits and employer coverage.
 
-Try the [life insurance needs tool](/tools/life-insurance-needs) and the [guardian fund calculator](/tools/guardian-fund-calculator). Social Security may pay survivor benefits to children of a deceased worker, but amounts depend on work history, so check ssa.gov.
+Try the [life insurance needs tool](/tools/life-insurance-needs) and the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund). Social Security may pay survivor benefits to children of a deceased worker, but amounts depend on work history, so check ssa.gov.
 
 - **Estimated annual cost of raising my children:** ______________________
 - **Years until independence:** ______________________

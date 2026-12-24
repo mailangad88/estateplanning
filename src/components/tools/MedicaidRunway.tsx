@@ -230,7 +230,7 @@ export default function MedicaidRunway({ initialState }: { initialState?: string
 
             <p>
               What can legally be protected is a question for an elder law attorney. Giving money or property away in the look-back window can create a penalty period during which Medicaid won&apos;t pay. There are lawful strategies; there are also mistakes that can&apos;t be undone.
-              See the <Link href="/tools/medicaid-lookback-date">look-back date tool</Link>.
+              Find your look-back start date <a href="#look-back">below</a>.
             </p>
 
             <p className="notice">

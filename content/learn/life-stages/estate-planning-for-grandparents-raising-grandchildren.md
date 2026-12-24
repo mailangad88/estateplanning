@@ -94,7 +94,7 @@ Take Dolores, 66, who has raised her grandson Mateo, 7, since her daughter enter
 
 Do not leave it to the child outright. A minor cannot manage property, and a court may need to appoint a guardian of the estate. Better options include a trust, a custodial account under the Uniform Transfers to Minors Act, or life insurance payable to a trust. Our articles on [leaving money to minors](/learn/guardianship/leaving-money-to-minors) and on [leaving an inheritance to grandchildren](/learn/life-stages/leaving-an-inheritance-to-grandchildren) compare them.
 
-If the child receives benefits because of a disability, a direct inheritance can end them, and a [special needs trust](/learn/special-needs/special-needs-trust) may be needed. Pick a trustee who is not you, if you can, so the person who raises the child does not have to ask a court for each expense. Our [guardian fund calculator](/tools/guardian-fund-calculator) can help you estimate what the child may need until adulthood.
+If the child receives benefits because of a disability, a direct inheritance can end them, and a [special needs trust](/learn/special-needs/special-needs-trust) may be needed. Pick a trustee who is not you, if you can, so the person who raises the child does not have to ask a court for each expense. Our [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) can help you estimate what the child may need until adulthood.
 
 <!-- visual: whatif id=no-guardian-named -->
 

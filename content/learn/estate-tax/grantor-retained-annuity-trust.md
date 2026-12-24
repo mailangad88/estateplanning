@@ -69,7 +69,7 @@ Now change the story. The stock falls in year two and never recovers. The annuit
 | You die during the term | Much of the trust comes back into your taxable estate |
 | Assets fall sharply | The trust may run out; no tax benefit, modest setup cost |
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What are the risks and limits of a GRAT?
 

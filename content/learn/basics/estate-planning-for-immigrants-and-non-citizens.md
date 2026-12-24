@@ -83,7 +83,7 @@ Even below the exemption, a non-citizen spouse changes a few everyday things.
 
 Then you are in different territory. A U.S. citizen or someone domiciled here gets the $15,000,000 per person exclusion in 2026. A nonresident who is not a citizen is generally taxed on U.S. property only, and the exemption on that property is far smaller, historically $60,000, unless a tax treaty between your country and the U.S. says something different.
 
-U.S. real estate, shares of U.S. companies and certain other assets count. Bank deposits and life insurance on your own life are treated more kindly. People who hold a vacation home or investment property here, while living abroad, should get advice before the first death. Our article on [foreign inheritance and U.S. estate tax for non-citizens](/learn/estate-tax/foreign-inheritance-and-us-estate-tax-for-non-citizens) goes through the tests. The [estate tax estimator](/tools/estate-tax-estimator) gives a rough starting number for citizens and residents.
+U.S. real estate, shares of U.S. companies and certain other assets count. Bank deposits and life insurance on your own life are treated more kindly. People who hold a vacation home or investment property here, while living abroad, should get advice before the first death. Our article on [foreign inheritance and U.S. estate tax for non-citizens](/learn/estate-tax/foreign-inheritance-and-us-estate-tax-for-non-citizens) goes through the tests. The [estate tax estimator](/tools/state-death-tax-checker) gives a rough starting number for citizens and residents.
 
 ## Should you have a separate will abroad?
 

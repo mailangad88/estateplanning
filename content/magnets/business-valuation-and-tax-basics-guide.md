@@ -29,7 +29,6 @@ answers:
 related:
   - guides/estate-and-inheritance-taxes
   - learn/business-owners/business-succession-planning
-  - tools/estate-tax-estimator
   - tools/state-death-tax-checker
 reviewed: false
 updated: "2026-10-06"
@@ -117,4 +116,4 @@ Giving LLC interests or shares to children is a gift. If the value is above the 
 
 ## Next step
 
-Run the [estate tax estimator](/tools/estate-tax-estimator) for a rough number, then read [estate and inheritance taxes](/guides/estate-and-inheritance-taxes). To talk it through, start at [our plan finder](/plan-finder).
+Run the [estate tax estimator](/tools/state-death-tax-checker) for a rough number, then read [estate and inheritance taxes](/guides/estate-and-inheritance-taxes). To talk it through, start at [our plan finder](/plan-finder).

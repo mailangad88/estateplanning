@@ -63,7 +63,7 @@ Many people are surprised by item four. A $2 million policy that is yours counts
 | Three quarters to the limit | Model the future; consider insurance trusts, charitable plans |
 | At or over the limit | Active planning with an attorney and a tax adviser |
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## Why does growth matter so much?
 

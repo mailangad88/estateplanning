@@ -66,7 +66,7 @@ Two tests apply, and a person must pass both.
 
 Married applicants get the spousal protections as well, though a few details differ for home care. See [how Medicaid works for a married couple](/learn/elder-care/medicaid-for-married-couples).
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## Does the look-back apply to home care?
 

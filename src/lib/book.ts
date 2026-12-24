@@ -160,11 +160,8 @@ export function fromForPath(path: string): string {
 export const TOOL_BOOKING: Record<string, { topic: string; title: string }> = {
   "plan-readiness-assessment": { topic: "review", title: "Have your score? Go over the gaps with an attorney" },
   "will-or-trust": { topic: "will-or-trust", title: "Still torn between a will and a trust?" },
-  "estate-tax-estimator": { topic: "trust", title: "Want to talk through what the estimate means for you?" },
   "probate-cost-estimator": { topic: "trust", title: "Want to keep your family out of probate?" },
   "life-insurance-needs": { topic: "kids", title: "Make sure the money reaches the people you meant it for" },
-  "guardian-fund-calculator": { topic: "kids", title: "Ready to name a guardian and set the money aside?" },
-  "medicaid-lookback-date": { topic: "parent", title: "Planning around the look-back for a parent?" },
   "executor-workload": { topic: "probate", title: "Want help with the executor's list?" },
   "plan-review-reminder": { topic: "review", title: "Time for an update? Have an attorney look it over" },
   "state-death-tax-checker": { topic: "trust", title: "Want to talk through the tax picture?" },
@@ -174,5 +171,6 @@ export const TOOL_BOOKING: Record<string, { topic: string; title: string }> = {
   "guardian-picker": { topic: "kids", title: "Picked your guardian? Put it in writing" },
   "who-inherits": { topic: "will", title: "Not happy with who would inherit? A will changes it" },
   "probate-asset-sorter": { topic: "trust", title: "Want fewer assets going through probate?" },
+  "illinois-todi-checker": { topic: "trust", title: "Want your home to skip probate? Check it with an attorney" },
   "inheritance-timeline": { topic: "probate", title: "Waiting on an estate? Ask what can speed it up" },
 };

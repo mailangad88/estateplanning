@@ -55,7 +55,7 @@ The moment you receive it, it is yours, and it is counted in your estate when yo
 
 For a married couple, the federal exclusion is $15 million each and unused exclusion can carry to the survivor through portability. Illinois does not carry over the exclusion between spouses, so couples there often use a trust. A parent living in another state may have property that is taxed under that state's rules, so ask what applies where your parent lives.
 
-Karen's case: at $5.4 million, she has no federal exposure, but she does have exposure under Illinois law, because her estate would exceed $4 million. See [the Illinois estate tax](/learn/illinois/illinois-estate-tax) for how the tax is figured. Your numbers will differ, and the [estate tax estimator](/tools/estate-tax-estimator) can give you a quick read.
+Karen's case: at $5.4 million, she has no federal exposure, but she does have exposure under Illinois law, because her estate would exceed $4 million. See [the Illinois estate tax](/learn/illinois/illinois-estate-tax) for how the tax is figured. Your numbers will differ, and the [estate tax estimator](/tools/state-death-tax-checker) can give you a quick read.
 
 ## Can I refuse the inheritance? How does a disclaimer work?
 

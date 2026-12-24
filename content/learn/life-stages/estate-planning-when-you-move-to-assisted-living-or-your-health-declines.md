@@ -80,7 +80,7 @@ Decide with a calm head and a plan for care costs, not under pressure from a fac
 | Place it in a trust | Control and probate avoidance | An irrevocable trust must be set up well before it is needed |
 | Leave it vacant | No action | Insurance often limits coverage on empty homes |
 
-Medicaid reviews transfers made in the 60 months before an application in most states, and a gift can create a period when benefits are denied. Use the [Medicaid look-back date tool](/tools/medicaid-lookback-date) to see what your timeline looks like, and read our page on the [look-back period](/learn/elder-care/medicaid-look-back-period). Our guide on [protecting your home from nursing home costs](/learn/elder-care/protecting-your-home-from-nursing-home-costs) goes further.
+Medicaid reviews transfers made in the 60 months before an application in most states, and a gift can create a period when benefits are denied. Use the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) to see what your timeline looks like, and read our page on the [look-back period](/learn/elder-care/medicaid-look-back-period). Our guide on [protecting your home from nursing home costs](/learn/elder-care/protecting-your-home-from-nursing-home-costs) goes further.
 
 Henry, 82, moved into assisted living in March. His daughter Ines suggested he deed the house to her so it would be protected. A call to an elder law attorney changed the plan. The deed would have started a penalty period if Henry later needed Medicaid, and Ines would have lost the step-up in basis on the house. Henry kept title, named Ines as agent under an updated power of attorney, and met with the attorney again to plan for care costs.
 

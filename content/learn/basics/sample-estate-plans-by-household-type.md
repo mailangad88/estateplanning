@@ -79,7 +79,7 @@ They each sign a will leaving everything to the other, then to a nephew and a lo
 
 Priya and Marcus have a four-year-old and a baby. The first draft of their plan looks like Raymond and Elaine's, plus three things.
 
-First, a guardian. Each will names the same guardian and a backup, so a court does not choose for them if both parents die. Second, a children's trust, either inside the wills or as a living trust, so the money is managed by a trustee and not handed over at 18. Third, a life insurance check. Many young families own less coverage than they would need to raise two children without a second income. The [guardian fund calculator](/tools/guardian-fund-calculator) is a quick way to estimate it. Our guide to [choosing a guardian](/learn/guardianship/how-to-choose-a-guardian) covers the hardest decision on the list.
+First, a guardian. Each will names the same guardian and a backup, so a court does not choose for them if both parents die. Second, a children's trust, either inside the wills or as a living trust, so the money is managed by a trustee and not handed over at 18. Third, a life insurance check. Many young families own less coverage than they would need to raise two children without a second income. The [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) is a quick way to estimate it. Our guide to [choosing a guardian](/learn/guardianship/how-to-choose-a-guardian) covers the hardest decision on the list.
 
 ### A single parent
 

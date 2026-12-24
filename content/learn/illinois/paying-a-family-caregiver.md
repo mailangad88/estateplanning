@@ -43,7 +43,7 @@ Because Medicaid cannot tell the difference between pay and a gift unless the pa
 
 A parent who pays a child $1,000 a month with nothing in writing leaves an investigator with two stories. One is wages. The other is a gift to a child, with a convenient label attached. The first story needs evidence, and you need to create it as you go, not afterwards.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## What makes a care payment look like pay?
 

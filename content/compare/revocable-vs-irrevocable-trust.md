@@ -82,4 +82,4 @@ The two trusts do different jobs. Keeping them clearly separate, with the right 
 
 ## Next step
 
-If estate taxes are part of your question, try the [estate tax estimator](/tools/estate-tax-estimator). If long-term care is the concern, the [Medicaid look-back date tool](/tools/medicaid-lookback-date) can help you see timing. When you are ready to talk it through, book a consult through the [plan finder](/plan-finder).
+If estate taxes are part of your question, try the [estate tax estimator](/tools/state-death-tax-checker). If long-term care is the concern, the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) can help you see timing. When you are ready to talk it through, book a consult through the [plan finder](/plan-finder).
