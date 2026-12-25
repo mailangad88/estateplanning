@@ -97,6 +97,8 @@ Our attorneys see the same few stumbles.
 - **Ignoring other heirs.** One sibling taking the car for "the family" without writing it down is a classic setup for a fight over the rest of the estate. Our page on [what to do when someone dies](/learn/after-a-death/what-to-do-when-someone-dies-checklist) lists what else is open at the same time.
 - **Treating a trust as automatic.** If the dead person put the car in a living trust, the successor trustee transfers it, not the heirs. Confirm what the title actually says.
 
+An owner can also plan ahead so the car skips probate. The page on [naming a beneficiary on a car title in Illinois](/learn/illinois/can-you-name-a-beneficiary-on-a-car-title-in-illinois) covers who can use it and what the beneficiary files.
+
 ## How we can help
 
 If the car is the only loose end, the steps above are often enough. If there is also a house, a lien, a disagreement among heirs, or a lost title, our attorneys can sort out who has authority and prepare the affidavit or the court filing. Try the [plan finder](/plan-finder) or the [small estate checker](/tools/small-estate-checker), or book a consultation.
