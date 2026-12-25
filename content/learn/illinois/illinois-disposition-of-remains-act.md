@@ -111,6 +111,8 @@ Our guide to [Illinois health care powers of attorney](/learn/illinois/illinois-
 If you are thinking of paying for your own funeral ahead of time, [prepaying your funeral in Illinois](/learn/illinois/prepaying-your-funeral-in-illinois) explains how pre-need contracts are funded and what a refund looks like.
 
 
+Moving a loved one after burial follows its own permit and notice steps. The page on [moving a body to another cemetery in Illinois](/learn/illinois/can-you-move-a-body-to-another-cemetery-in-illinois) explains who signs and when a court order is needed.
+
 ## How we can help
 
 If you want a partner, a friend or one particular child to make these calls, our attorneys can prepare the notarized agent form and make sure your will and health care power of attorney say the same thing. Use the [plan finder](/plan-finder) to see where your documents stand, or book a consultation.
