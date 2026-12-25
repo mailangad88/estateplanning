@@ -114,7 +114,7 @@ Keep it short. A page is enough. Sign and date it. Store it with your will and t
 
 ## Next step
 
-Take the answers above to a consult. [Book through the plan finder](/plan-finder). If gifts are your main interest, try the [estate tax estimator](/tools/estate-tax-estimator) to see whether tax is even a concern.
+Take the answers above to a consult. [Book through the plan finder](/plan-finder). If gifts are your main interest, try the [estate tax estimator](/tools/state-death-tax-checker) to see whether tax is even a concern.
 
 ## Sources
 

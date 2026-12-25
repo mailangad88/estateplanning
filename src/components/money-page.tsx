@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { Check, Info, X } from "lucide-react";
 import { PageHero } from "@/components/page-hero";
@@ -6,10 +7,11 @@ import { topicFor } from "@/lib/visual-topic";
 import { CallbackForm, EmailCapture } from "@/components/capture";
 import { bookHref, topicForPath } from "@/lib/book";
 import { Breadcrumbs, CardGrid, Cta, ReviewNote } from "@/components/ui";
-import { firm } from "@/config/firm";
+import { CONSULT_CTA, CONSULT_PHRASE, firm } from "@/config/firm";
 import type { MoneyPageData, Block } from "@/content/money-pages";
 import { serviceBoardFor } from "@/config/life-game";
 import { LifeGame } from "@/components/life-game";
+import BookCta from "@/components/BookCta";
 import { abs, ATTORNEY_ID, breadcrumbLd, howToLd, JsonLd, SITE_URL } from "@/lib/seo";
 
 const TOKEN = /\[([^\]]+)\]\((\/[^)\s]*)\)|\*\*([^*]+)\*\*|(\[(?:Attorney|Flat fee|Firm|Company|Office|Bar number)[^\]]*\])/g;
@@ -85,22 +87,26 @@ function BlockView({ b, negative }: { b: Block; negative?: boolean }) {
   );
 }
 
-function SectionView({ s }: { s: MoneyPageData["sections"][number] }) {
+function SectionView({ s, plain }: { s: MoneyPageData["sections"][number]; plain?: boolean }) {
   const t = topicFor(s.h);
   const Icon = ICON_MAP[t.icon] ?? ICON_MAP.FileText;
   const negative = /\b(not|cannot|can't|don't|doesn't|without|mistakes?)\b/i.test(s.h);
   return (
     <section id={s.id} className="mp-section">
-      <h2 className="h-icon">
+      {plain ? <h2>{s.h}</h2> : <h2 className="h-icon">
         <span className={`icon-badge icon-badge--${t.tone}`} aria-hidden="true"><Icon size={22} /></span>
         {s.h}
-      </h2>
+      </h2>}
       {s.blocks.map((b, i) => <BlockView key={i} b={b} negative={negative} />)}
     </section>
   );
 }
 
-export function MoneyPage({ page }: { page: MoneyPageData }) {
+/**
+ * `plain` is the calmer look from 2026-12-24 (Angad: make the site look less AI-made): no hero illustration,
+ * no icon badges on headings, one main button. On for every service page (Angad approved the rollout 2026-12-24).
+ */
+export function MoneyPage({ page, plain = true }: { page: MoneyPageData; plain?: boolean }) {
   const digits = firm.phone.replace(/\D/g, "");
   const callFirst = page.cta === "call";
   const crumbs = [{ name: "Home", path: "/" }, { name: page.crumb, path: page.path }];
@@ -132,42 +138,47 @@ export function MoneyPage({ page }: { page: MoneyPageData }) {
   const primary = callFirst ? (
     <a className="button" href={`tel:${digits}`}>Call {firm.phone}</a>
   ) : (
-    <Link className="button" href={bookHref("service-page", topicForPath(page.path))}>Book a consult</Link>
+    <Link className="button" href={bookHref("service-page", topicForPath(page.path))}>{CONSULT_CTA}</Link>
   );
-  const secondary = callFirst ? (
-    <Link className="button secondary" href={bookHref("service-page", topicForPath(page.path))}>Book a consult</Link>
+  const secondary = plain ? (
+    callFirst ? (
+      <Link className="plain-link" href={bookHref("service-page", topicForPath(page.path))}>or book {CONSULT_PHRASE}</Link>
+    ) : (
+      <a className="plain-link" href={`tel:${digits}`}>or call {firm.phone}</a>
+    )
+  ) : callFirst ? (
+    <Link className="button secondary" href={bookHref("service-page", topicForPath(page.path))}>{CONSULT_CTA}</Link>
   ) : (
-    <Link className="button secondary" href="/pricing">See our flat fees</Link>
+    <Link className="button secondary" href="/plan-finder">Find my plan in 2 minutes</Link>
   );
 
   return (
-    <article>
+    <article className={plain ? "plain-page" : undefined}>
       <PageHero
+        plain={plain}
         path={page.path}
         kicker={page.crumb}
         title={page.h1}
         lead={
           callFirst
             ? "If someone you love has just died, there is no rush to decide everything today. The steps are explained in order below, and you can talk it through with an attorney whenever you are ready."
-            : page.description
+            : plain ? (page.lead ?? page.description) : page.description
         }
         crumbs={<Breadcrumbs items={[{ href: "/", label: "Home" }, { label: page.crumb }]} />}
       >
         <p className="cta-row no-print">{primary}{secondary}</p>
+        {!callFirst && !plain && <p className="consult-note no-print">Start with {CONSULT_PHRASE}. Tell us what is going on and leave knowing what your family needs.</p>}
       </PageHero>
-      <ReviewNote reviewed={false} updated="October 2026" />
+      {plain ? (
+        // Says who wrote it without announcing an unfinished review next to the booking ask. Swap for ReviewNote reviewed once the attorney signs off.
+        <p className="meta">Written by our editorial team · Updated October 2026 · <Link href="/editorial-policy">How we write and review</Link></p>
+      ) : (
+        <ReviewNote reviewed={false} updated="October 2026" />
+      )}
       <div className="answer">
         <strong>In short</strong>
         <Rich text={page.answer} />
       </div>
-      {board && (
-        <section className="lgame-section" aria-labelledby="what-if-game">
-          <p className="kicker">The what-if game</p>
-          <h2 id="what-if-game">What happens if this waits?</h2>
-          <p>Move along the board. At each what-if, plan for it or put it off, and see what usually happens.</p>
-          <LifeGame squares={board} bookHref="/book?from=life-game" phone={firm.phone} senior={callFirst} id="game-service" />
-        </section>
-      )}
       {page.jump && (
         <p className="no-print">{page.jump.map((j, i) => <span key={j.id}>{i > 0 && " · "}<a href={`#${j.id}`}>{j.label}</a></span>)}</p>
       )}
@@ -176,9 +187,21 @@ export function MoneyPage({ page }: { page: MoneyPageData }) {
           <strong>{page.urgent.title}</strong> <Rich text={page.urgent.body} /> <a href={`tel:${digits}`}>Call {firm.phone}</a>
         </aside>
       )}
-      {page.sections.map((s) => (
-        <SectionView key={s.h} s={s} />
+      {page.sections.map((s, i) => (
+        <Fragment key={s.h}>
+          <SectionView s={s} plain={plain} />
+          {/* Half-way prompt, so a reader convinced by the first sections does not have to scroll to the end. */}
+          {i === 1 && page.sections.length > 3 && <BookCta layout="inline" from="service-page-mid" topic={topicForPath(page.path)} />}
+        </Fragment>
       ))}
+      {board && (
+        <section className="lgame-section" aria-labelledby="what-if-game">
+          <p className="kicker">The what-if game</p>
+          <h2 id="what-if-game">What happens if this waits?</h2>
+          <p>Move along the board. At each what-if, plan for it or put it off, and see what usually happens.</p>
+          <LifeGame squares={board} bookHref="/book?from=life-game" phone={firm.phone} senior={callFirst} id="game-service" />
+        </section>
+      )}
       {page.callbackForm && (
         <section id="call-back">
           <h2>Talk to us about this</h2>

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { fees, firm, packages as PACKAGES, SERVED_AND, SERVED_OR } from "@/config/firm";
+import { CONSULT_CTA, CONSULT_PHRASE, CONSULT_WITH, consult, fees, firm, packages as PACKAGES, SERVED_AND, SERVED_OR } from "@/config/firm";
 import { Rich, RichFaqList } from "@/components/money-page";
 import { Breadcrumbs, Cta } from "@/components/ui";
 import { PageHero } from "@/components/page-hero";
@@ -30,7 +30,7 @@ const ADDONS = ["Additional real estate deed", "Pet trust", "Digital assets prov
 
 const FAQS = [
   { q: "Why flat fees instead of hourly?", a: "You know the full cost before you commit, and you can call with questions without watching the clock. Hourly billing suits uncertain or disputed matters, and the attorney says so in advance when something is billed that way." },
-  { q: "Does the first consultation cost anything?", a: "Ask when you book. Your first call is with an estate planning attorney in our network, who explains how it works and the next steps before anything is charged." },
+  { q: "Does the first consultation cost anything?", a: `No. The first call is ${CONSULT_PHRASE}. It is there to understand what your family needs, and nothing is charged unless you later sign an engagement agreement.` },
   { q: "Why is a trust more expensive than a will?", a: "It is more documents and more work: the trust, a pour-over will, a deed and funding instructions. Whether it is worth it depends on probate costs in your state, the property you own and your family. See [will vs trust](/learn/trusts/will-vs-trust)." },
   { q: "What is not included?", a: "Probate, trust administration, litigation and will contests, tax return preparation, Medicaid applications, deeds for property outside the state, and work needed because your situation turns out to be more complex than described. The attorney tells you before doing extra work and quotes the difference in writing." },
   { q: "Are there other costs?", a: `Recording a deed costs a county recording fee, which differs by county in ${SERVED_AND}. Notary or witness fees may apply, and extra complexity may add cost. The engagement agreement lists them.` },
@@ -50,13 +50,16 @@ export default function Pricing() {
         title="What estate planning costs"
       >
         <p className="cta-row no-print">
-          <Link className="button" href="/plan-finder">Start the plan finder</Link>
-          <Link className="button secondary" href="/how-it-works">See what happens on the call</Link>
+          <Link className="button" href="/book?from=pricing-hero">{CONSULT_CTA}</Link>
+          <Link className="button secondary" href="/plan-finder">Start the plan finder</Link>
+        </p>
+        <p className="consult-note no-print">
+          Not sure which plan you need? Start with {CONSULT_PHRASE}. We listen first, then tell you which package fits, if any.
         </p>
       </PageHero>
       <div className="answer">
         <strong>In short</strong>
-        Attorneys in our network charge flat fees for estate planning, quoted in writing before you pay. A will-based plan is a flat{" "}
+        The first step is {CONSULT_PHRASE}, so we understand your family before talking price. Attorneys in our network charge flat fees for estate planning, quoted in writing before you pay. A will-based plan is a flat{" "}
         {fees.essentials} and a plan with a living trust is a flat {fees.complete}, for one person or a couple, each with one round of revisions. Complex situations such as blended families, business interests or property in more than one
         state are quoted after a short consult. Everything included and excluded is listed below.
       </div>
@@ -69,13 +72,12 @@ export default function Pricing() {
             <h3>{p.name}</h3>
             <p className="notice">{p.for}</p>
             <ul className="price-tier__list">{p.includes.map((i) => <li key={i}>{i}</li>)}</ul>
-            <Link className="button" href="/plan-finder">Get my flat-fee quote</Link>
+            <Link className="button" href={`/book?from=pricing-${p.id}`}>{CONSULT_CTA}</Link>
           </li>
         ))}
       </ul>
       <p className="notice price-tiers__note">
-        Start with a few short questions, then talk with an attorney in our network. You see the fee in writing before you sign
-        anything.
+        Start with a free {consult.minutes}-minute call {CONSULT_WITH}. You see the fee in writing before you sign anything.
       </p>
 
       <h2>Compare the packages</h2>
@@ -96,36 +98,44 @@ export default function Pricing() {
       </div>
       <p>Complete is the usual fit for families with a home and children. It is not the right package for everyone, and if Essentials fits you, the attorney should say so.</p>
 
-      <h2>What is not included</h2>
-      <p>Probate or trust administration (see below), litigation or will contests, tax return preparation, Medicaid applications, deeds for property outside your state, and work needed because your situation turns out to be more complex than described. If that happens, the attorney tells you before doing the extra work and quotes the difference in writing.</p>
-
-      <h2>Add-ons</h2>
-      <p>Each add-on is quoted by the attorney before any work starts.</p>
-      <ul>{ADDONS.map((a) => <li key={a}>{a}</li>)}</ul>
-
-      <h2>Probate and trust administration</h2>
-      <p>Ask on your first call about probate help and how it is billed. The attorney gives a written estimate before any work starts. Trustee help, whether a single consult, guided administration or full administration, is also quoted by the attorney before any work starts. Court costs, appraisals and publication fees are paid separately. See <Link href="/probate">probate</Link> and <Link href="/trust-administration">trust administration</Link>.</p>
-
-      <h2>What changes the price</h2>
-      <ul>
-        <li>A second or third property, or property in another state</li>
-        <li>A blended family or children from earlier relationships</li>
-        <li>A beneficiary with special needs</li>
-        <li>A business, rental properties or large retirement accounts</li>
-        <li>Tax planning for estates near the federal exemption (see <Link href="/guides/estate-and-inheritance-taxes">estate and inheritance taxes</Link>)</li>
-        <li>Documents that need to be fixed after a divorce, death or move</li>
-      </ul>
-      <p>The <Link href="/tools/probate-cost-estimator">probate cost estimator</Link> and the <Link href="/tools/will-or-trust">will or trust comparison</Link> help you see which way your situation points before you call.</p>
-
-      <h2>How you pay</h2>
-      <p>Ask on your first call about payment plans. Before you sign, the attorney explains the deposit, when the balance is due, which payment methods they accept, and how advance fees are held under {SERVED_OR} rules. You get a receipt.</p>
-
-      <h2>Fee disclaimer</h2>
-      <p>Fees depend on the facts of your situation. The fee shown is a starting point and is not an offer. The final fee is stated in your written engagement agreement. Fees do not include court costs, recording fees or third-party charges.</p>
-      <p>Prices belong on this page so you do not have to book a call to find out. If your situation needs a different price, you hear it before you pay anything.</p>
+      <h2>The fine print</h2>
+      <p>Tap any line to open it. Nothing here is hidden from the written quote you get before you pay.</p>
+      <div className="fine-print">
+        <details>
+          <summary><h3>What is not included</h3></summary>
+          <p>Probate or trust administration (see below), litigation or will contests, tax return preparation, Medicaid applications, deeds for property outside your state, and work needed because your situation turns out to be more complex than described. If that happens, the attorney tells you before doing the extra work and quotes the difference in writing.</p>
+        </details>
+        <details>
+          <summary><h3>Add-ons</h3></summary>
+          <p>Each add-on is quoted by the attorney before any work starts.</p>
+          <ul>{ADDONS.map((a) => <li key={a}>{a}</li>)}</ul>
+        </details>
+        <details>
+          <summary><h3>Probate and trust administration</h3></summary>
+          <p>Ask on your first call about probate help and how it is billed. The attorney gives a written estimate before any work starts. Trustee help, whether a single consult, guided administration or full administration, is also quoted by the attorney before any work starts. Court costs, appraisals and publication fees are paid separately. See <Link href="/probate">probate</Link> and <Link href="/trust-administration">trust administration</Link>.</p>
+        </details>
+        <details open>
+          <summary><h3>What changes the price</h3></summary>
+          <ul>
+            <li>A second or third property, or property in another state</li>
+            <li>A blended family or children from earlier relationships</li>
+            <li>A beneficiary with special needs</li>
+            <li>A business, rental properties or large retirement accounts</li>
+            <li>Tax planning for estates near the federal exemption (see <Link href="/guides/estate-and-inheritance-taxes">estate and inheritance taxes</Link>)</li>
+            <li>Documents that need to be fixed after a divorce, death or move</li>
+          </ul>
+          <p>The <Link href="/tools/probate-cost-estimator">probate cost estimator</Link> and the <Link href="/tools/will-or-trust">will or trust comparison</Link> help you see which way your situation points before you call.</p>
+        </details>
+        <details>
+          <summary><h3>How you pay</h3></summary>
+          <p>Ask on your first call about payment plans. Before you sign, the attorney explains the deposit, when the balance is due, which payment methods they accept, and how advance fees are held under {SERVED_OR} rules. You get a receipt.</p>
+        </details>
+      </div>
+      <p className="notice"><strong>Fee disclaimer.</strong> Fees depend on the facts of your situation. The fee shown is a starting point and is not an offer. The final fee is stated in your written engagement agreement. Fees do not include court costs, recording fees or third-party charges.</p>
+      <p className="notice">Prices belong on this page so you do not have to book a call to find out. If your situation needs a different price, you hear it before you pay anything.</p>
 
       <p className="cta-row no-print">
-        <Link className="button" href="/book?from=pricing">Book a consult</Link>
+        <Link className="button" href="/book?from=pricing">{CONSULT_CTA}</Link>
         <Link className="button secondary" href="/wills">Wills</Link>
         <Link className="button secondary" href="/living-trusts">Living trusts</Link>
       </p>

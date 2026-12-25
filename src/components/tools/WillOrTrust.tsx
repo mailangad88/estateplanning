@@ -5,6 +5,7 @@ import { useState } from "react";
 import LeadForm, { type LeadResponse } from "@/components/LeadForm";
 import ProbateVsTrustAnimation from "@/components/ProbateVsTrustAnimation";
 import { WILL_VS_TRUST_QUESTIONS, weighWillVsTrust, type WillVsTrustResult } from "@/lib/tools/willVsTrust";
+import { CONSULT_CTA } from "@/config/firm";
 
 const GUIDE = "probate-vs-trust-guide";
 
@@ -40,7 +41,7 @@ export default function WillOrTrust() {
             </div>
             <p>
               {done.guideUrl && <>Your guide is ready: <Link href={done.guideUrl}>open the probate vs. trust guide</Link>. </>}
-              Want to talk it through? <Link href="/book?from=will-or-trust&topic=will-or-trust">Book a consult</Link>.
+              Want to talk it through? <Link href="/book?from=will-or-trust&topic=will-or-trust">{CONSULT_CTA}</Link>.
             </p>
           </>
         ) : (

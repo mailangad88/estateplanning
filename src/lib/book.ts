@@ -1,7 +1,7 @@
 /**
  * Direct booking (/book). Every "Book a consult" link on the site goes here, carrying where the
- * visitor came from and, when known, what they want to talk about. The page shows the calendar
- * right away, with no questionnaire in front of it.
+ * visitor came from and, when known, what they want to talk about. A few one-tap, skippable questions sit
+ * in front of the calendar so the free 15-minute consult starts with context.
  */
 
 export interface BookTopic {
@@ -52,10 +52,75 @@ export function parseBookParams(search: string): { from: string | null; topic: s
   };
 }
 
+/**
+ * Quick qualifying questions on /book (Angad, 2026-12-15: the free 15-minute consult comes "with some qualifying
+ * questions"). One tap each, every one skippable. The answers go into the booking notes so the attorney knows the
+ * family before the call. No free text, so nothing sensitive is collected here.
+ */
+export interface BookQualifier {
+  id: string;
+  question: string;
+  options: readonly { id: string; label: string; note: string }[];
+}
+
+export const BOOK_QUALIFIERS: readonly BookQualifier[] = [
+  {
+    id: "who",
+    question: "Who is the plan for?",
+    options: [
+      { id: "me", label: "Just me", note: "Plan for one person" },
+      { id: "couple", label: "Me and my spouse or partner", note: "Plan for a couple" },
+      { id: "relative", label: "A parent or relative", note: "Plan for a parent or relative" },
+    ],
+  },
+  {
+    id: "kids",
+    question: "Any children under 18?",
+    options: [
+      { id: "yes", label: "Yes", note: "Has children under 18" },
+      { id: "no", label: "No", note: "No minor children" },
+    ],
+  },
+  {
+    id: "home",
+    question: "Do you own a home?",
+    options: [
+      { id: "one", label: "Yes, one", note: "Owns one home" },
+      { id: "more", label: "More than one property", note: "Owns more than one property" },
+      { id: "no", label: "No", note: "Does not own a home" },
+    ],
+  },
+  {
+    id: "docs",
+    question: "Do you have a will or trust now?",
+    options: [
+      { id: "none", label: "No, nothing yet", note: "No will or trust yet" },
+      { id: "old", label: "Yes, but it is old", note: "Has older documents" },
+      { id: "recent", label: "Yes, fairly recent", note: "Has recent documents" },
+    ],
+  },
+  {
+    id: "when",
+    question: "When would you like this done?",
+    options: [
+      { id: "month", label: "Within a month", note: "Wants it done within a month" },
+      { id: "quarter", label: "In the next few months", note: "Wants it done in the next few months" },
+      { id: "exploring", label: "Just exploring", note: "Just exploring" },
+    ],
+  },
+];
+
+export type QualifierAnswers = Record<string, string>;
+
+/** Answer lines for the booking notes, in question order, skipping unknown ids. */
+export function qualifierNotes(answers: QualifierAnswers): string[] {
+  return BOOK_QUALIFIERS.map((q) => q.options.find((o) => o.id === answers[q.id])?.note).filter((n): n is string => Boolean(n));
+}
+
 /** Notes prefilled into the booking form so the attorney sees context before the call. */
-export function bookingNotes(topic: string | null, from: string | null): string {
+export function bookingNotes(topic: string | null, from: string | null, answers: QualifierAnswers = {}): string {
   const t = bookTopic(topic);
-  const parts = [t ? t.note : null, from ? `Booked from: ${from}` : null].filter(Boolean);
+  const parts = [t ? t.note : null, ...qualifierNotes(answers), from ? `Booked from: ${from}` : null].filter(Boolean);
   return parts.join(". ");
 }
 
@@ -95,11 +160,8 @@ export function fromForPath(path: string): string {
 export const TOOL_BOOKING: Record<string, { topic: string; title: string }> = {
   "plan-readiness-assessment": { topic: "review", title: "Have your score? Go over the gaps with an attorney" },
   "will-or-trust": { topic: "will-or-trust", title: "Still torn between a will and a trust?" },
-  "estate-tax-estimator": { topic: "trust", title: "Want to talk through what the estimate means for you?" },
   "probate-cost-estimator": { topic: "trust", title: "Want to keep your family out of probate?" },
   "life-insurance-needs": { topic: "kids", title: "Make sure the money reaches the people you meant it for" },
-  "guardian-fund-calculator": { topic: "kids", title: "Ready to name a guardian and set the money aside?" },
-  "medicaid-lookback-date": { topic: "parent", title: "Planning around the look-back for a parent?" },
   "executor-workload": { topic: "probate", title: "Want help with the executor's list?" },
   "plan-review-reminder": { topic: "review", title: "Time for an update? Have an attorney look it over" },
   "state-death-tax-checker": { topic: "trust", title: "Want to talk through the tax picture?" },
@@ -109,5 +171,6 @@ export const TOOL_BOOKING: Record<string, { topic: string; title: string }> = {
   "guardian-picker": { topic: "kids", title: "Picked your guardian? Put it in writing" },
   "who-inherits": { topic: "will", title: "Not happy with who would inherit? A will changes it" },
   "probate-asset-sorter": { topic: "trust", title: "Want fewer assets going through probate?" },
+  "illinois-todi-checker": { topic: "trust", title: "Want your home to skip probate? Check it with an attorney" },
   "inheritance-timeline": { topic: "probate", title: "Waiting on an estate? Ask what can speed it up" },
 };

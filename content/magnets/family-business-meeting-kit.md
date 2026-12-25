@@ -17,7 +17,7 @@ related:
   - learn/business-owners/business-succession-planning
   - life-events/starting-a-business
   - guides/estate-planning-for-blended-families
-  - tools/estate-tax-estimator
+  - tools/state-death-tax-checker
 diagram: BusinessSuccession
 answers:
   - "How do I transfer my business to my children?"
@@ -126,7 +126,7 @@ Here are some lines that help.
 
 - [ ] Write a short thank-you and a summary within a week.
 - [ ] Arrange a valuation if none exists.
-- [ ] Ask an attorney to review how the ideas fit the law and tax rules. The federal estate exemption for 2026 is $15,000,000 per person, but some states tax estates at lower levels. See the [Estate Tax Estimator](/tools/estate-tax-estimator).
+- [ ] Ask an attorney to review how the ideas fit the law and tax rules. The federal estate exemption for 2026 is $15,000,000 per person, but some states tax estates at lower levels. See the [Estate Tax Estimator](/tools/state-death-tax-checker).
 - [ ] Hold a second meeting for decisions.
 - [ ] Update wills, trusts and beneficiary forms.
 

@@ -16,7 +16,7 @@ sequence: B
 related:
   - life-events/caring-for-aging-parents
   - learn/elder-care/medicaid-planning
-  - tools/medicaid-lookback-date
+  - tools/medicaid-savings-runway
   - guides/powers-of-attorney
 answers:
   - "Should I pay for a parent's care and then be reimbursed?"
@@ -131,7 +131,7 @@ Good records help in several ways, and the details vary by state and program:
 - **Doctors and nurses.** A log shows patterns that a visit does not.
 - **Siblings.** When everyone sees the same record, there are fewer arguments about who did what.
 - **Paid caregivers and agencies.** Notes help them take over smoothly.
-- **Medicaid and other benefits.** Medicaid applications for long-term care usually ask for several years of financial records, including payments and transfers. Receipts and a record of what was spent on the parent, and for what, can help show that money went to care rather than to gifts. Federal law has a look-back period for transfers made for less than fair value, and states handle the details differently. Use the [Medicaid look-back date tool](/tools/medicaid-lookback-date) for a rough date, and talk to an attorney before making large payments.
+- **Medicaid and other benefits.** Medicaid applications for long-term care usually ask for several years of financial records, including payments and transfers. Receipts and a record of what was spent on the parent, and for what, can help show that money went to care rather than to gifts. Federal law has a look-back period for transfers made for less than fair value, and states handle the details differently. Use the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) for a rough date, and talk to an attorney before making large payments.
 - **Taxes.** Medical expenses may be deductible in some cases, and a caregiver who is paid may be a household employee. Ask a tax professional.
 - **Estate administration.** If your parent has a power of attorney in place, an agent must keep records and account for the parent's money in many states. The log and receipts show proper use.
 

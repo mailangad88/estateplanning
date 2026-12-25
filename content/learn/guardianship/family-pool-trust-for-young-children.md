@@ -102,9 +102,9 @@ A 529 plan is useful for the education piece, and the trust can cover everything
 
 ## How do I set one up?
 
-Start by deciding who raises the children, who manages the money, and how much you can leave. Then an attorney drafts the trust, either inside a will or in a living trust, and you coordinate your beneficiary forms so the assets reach it. Use the [guardian fund calculator](/tools/guardian-fund-calculator) to estimate what the pool should hold, and the [plan finder](/plan-finder) to see which documents your family needs.
+Start by deciding who raises the children, who manages the money, and how much you can leave. Then an attorney drafts the trust, either inside a will or in a living trust, and you coordinate your beneficiary forms so the assets reach it. Use the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) to estimate what the pool should hold, and the [plan finder](/plan-finder) to see which documents your family needs.
 
-<!-- visual: tool slug=guardian-fund-calculator -->
+<!-- visual: tool slug=life-insurance-needs -->
 
 ## How we can help
 

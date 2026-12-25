@@ -114,7 +114,7 @@ An agent or family member needs the insured's signed authorization to speak with
 
 If the policy fails, the family may need Medicaid sooner than planned, and the five-year look-back (60 months in most states) applies to transfers made in the meantime. A common error is to move money to a child while a claim is still being fought. Wait. A successful appeal may pay the bills outright, and the transfer will have created a penalty for nothing. When Medicaid is a real prospect, read [Medicaid planning](/learn/elder-care/medicaid-planning) and our look-back tool.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 Medicare is not the fallback people expect, because it pays only for limited skilled care after a hospital stay. See [what Medicare covers for long-term care](/learn/elder-care/what-medicare-covers-for-long-term-care).
 

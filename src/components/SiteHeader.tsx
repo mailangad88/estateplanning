@@ -4,18 +4,18 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import {
-  ArrowRight, Baby, BookOpen, Briefcase, Calculator, ChevronDown, CircleHelp, ClipboardCheck, ClipboardList, Download,
-  FileText, GraduationCap, HandHeart, Heart, House, Landmark, Library, ListChecks, MapPin, Menu, Newspaper, Phone,
-  Scale, ScrollText, Search, ShieldCheck, Stethoscope, Sun, Users, Video, X, type LucideIcon,
+  ArrowRight, BookOpen, Calculator, CalendarCheck, ChevronDown, CircleHelp, ClipboardList, Download,
+  FileText, Landmark, Library, MapPin, Menu, Phone,
+  Scale, ScrollText, Search, ShieldCheck, Stethoscope, Users, X, type LucideIcon,
 } from "lucide-react";
 import { NAV } from "@/config/navigation";
+import { CONSULT_SHORT } from "@/config/firm";
 import { useTrackingNumber } from "@/components/TrackedPhone";
 import { telHref } from "@/lib/tracking-number";
 
 const ICONS: Record<string, LucideIcon> = {
-  Baby, BookOpen, Briefcase, Calculator, CircleHelp, ClipboardCheck, ClipboardList, Download, FileText, GraduationCap,
-  HandHeart, Heart, House, Landmark, Library, ListChecks, MapPin, Newspaper, Scale, ScrollText, ShieldCheck, Stethoscope,
-  Sun, Users, Video,
+  BookOpen, Calculator, CalendarCheck, CircleHelp, ClipboardList, Download, FileText, Landmark, Library, MapPin, Scale,
+  ScrollText, ShieldCheck, Stethoscope, Users,
 };
 
 /** Brand mark: a rounded house roof sheltering a leaf, drawn in the palette. */
@@ -180,7 +180,7 @@ export default function SiteHeader({ brandName, phone: fallback }: { brandName: 
               <Phone size={16} aria-hidden="true" />
               <span>{phone}</span>
             </a>
-            <Link href="/book?from=header" className="button">Book a consult</Link>
+            <Link href="/book?from=header" className="button">{CONSULT_SHORT}</Link>
           </div>
         </nav>
         <div className="site-header__mobile">

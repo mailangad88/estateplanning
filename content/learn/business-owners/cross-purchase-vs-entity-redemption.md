@@ -74,7 +74,7 @@ The practical result: with a redemption plan, the company's value, and so the de
 
 If your agreement was written before 2024 and uses company-owned insurance, ask your attorney whether it should be revisited. Our page on [how a business is valued for estate tax](/learn/business-owners/how-a-business-is-valued-for-estate-tax) explains how the numbers get built.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## Is the insurance premium deductible, and are the proceeds taxable?
 

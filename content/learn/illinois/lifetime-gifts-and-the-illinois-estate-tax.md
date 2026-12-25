@@ -67,7 +67,7 @@ The annual exclusion plan is the clear winner per dollar. It removes $380,000 fr
 
 Where does the lump gift help? In growth. If the $1 million asset grows to $1.6 million by Ruth's death and she had kept it, her estate would be $5.6 million with a tax near $413,000. Given away, the growth belongs to her son and never comes back. That is the real benefit of a large lifetime gift. These are rounded estimates, so run the Attorney General's calculator for real figures.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What is the catch with large gifts?
 

@@ -74,7 +74,7 @@ That is the main problem with the default route. Take this example, with invente
 
 A UTMA custodian under the Illinois Act hands over at 21 for gifts and for transfers under a will or trust, as our page on [Illinois UTMA accounts](/learn/illinois/illinois-utma-accounts-and-gifts-to-minors) sets out. A trust can go further, with staggered ages and a trustee who may pay for school or medical costs without paying out cash. Our page on a [testamentary trust for minor children](/learn/guardianship/testamentary-trust-for-minor-children) explains how a will can create one.
 
-<!-- visual: tool slug=guardian-fund-calculator -->
+<!-- visual: tool slug=life-insurance-needs -->
 
 Timing is the other thing parents underestimate. A guardianship petition needs notice, a hearing date and sometimes a bond before the executor or insurer will release a dollar, so a family that waits until the check is ready may wait weeks more. Start the petition as soon as you know the child will receive money, and ask the executor whether the payment can be held in the meantime.
 
@@ -94,4 +94,4 @@ The fix is cheap. Name a trust or a UTMA custodian as the beneficiary, or at lea
 
 ## How we can help
 
-Our attorneys draft wills and trusts that keep a child's inheritance out of court and out of reach until the age you pick. If a child has already inherited and you are facing a guardianship petition, we can walk you through it. Start with the [plan finder](/plan-finder), or try the [guardian fund calculator](/tools/guardian-fund-calculator) to see how much a child might need.
+Our attorneys draft wills and trusts that keep a child's inheritance out of court and out of reach until the age you pick. If a child has already inherited and you are facing a guardianship petition, we can walk you through it. Start with the [plan finder](/plan-finder), or try the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) to see how much a child might need.

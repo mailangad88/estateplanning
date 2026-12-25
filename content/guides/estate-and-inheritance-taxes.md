@@ -125,4 +125,4 @@ Each has tradeoffs, including loss of control and setup costs. Compare options i
 
 ## Next step
 
-For a rough sense of where you stand, try the [estate tax estimator](/tools/estate-tax-estimator). Then gather account statements using the [asset and account inventory](/checklists/asset-and-account-inventory). When you want tailored advice, [book a consult through the plan finder](/plan-finder).
+For a rough sense of where you stand, try the [estate tax estimator](/tools/state-death-tax-checker). Then gather account statements using the [asset and account inventory](/checklists/asset-and-account-inventory). When you want tailored advice, [book a consult through the plan finder](/plan-finder).

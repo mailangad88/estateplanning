@@ -108,7 +108,7 @@ They can, but it is often better if they do not. A guardian of the person raises
 
 Many parents use a trust created in the will for the children. The trustee pays for the child's needs and the guardian asks for funds. That gives a check on spending and keeps a court out of the money. The [testamentary trust for minor children](/learn/guardianship/testamentary-trust-for-minor-children) article describes how it works.
 
-Also think about whether your guardian could afford to take in your children. Life insurance is often the tool parents use here, and the [guardian fund calculator](/tools/guardian-fund-calculator) gives a starting figure.
+Also think about whether your guardian could afford to take in your children. Life insurance is often the tool parents use here, and the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) gives a starting figure.
 
 ## What about the time before you die?
 

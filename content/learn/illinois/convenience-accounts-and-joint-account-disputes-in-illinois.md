@@ -97,6 +97,8 @@ Court is a last step, not a first one. Consider it when the amount is large, the
 
 Weigh the costs before filing. A dispute over an $86,400 account can use up a large part of that money in fees, and it can break a family. Mediation is often cheaper and faster, and a neutral person can help siblings see the other side. If the survivor offers to share part of the balance, a written settlement that releases all claims can end the matter. Whichever path you choose, keep the bank records, ask for them early, and avoid accusing anyone of theft before you have read every statement. Our article on [how to report elder financial abuse in Illinois](/learn/illinois/how-to-report-elder-financial-abuse-in-illinois) applies when a living owner was exploited, which is a different problem from a dispute after death.
 
+When a relative has already moved the money or taken belongings, the estate may need a court order. The guide to [getting estate property back from a relative in Illinois](/learn/illinois/getting-back-estate-property-from-a-relative-in-illinois) walks through the citation process.
+
 ## How we can help
 
 Our attorneys can read the bank records with you and say whether your side of the dispute is strong. If you are still planning, they can set up the right kind of access. Use the [plan finder](/plan-finder) or [book a consultation](/book?from=learn).

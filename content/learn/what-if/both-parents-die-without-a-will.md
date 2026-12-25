@@ -63,7 +63,7 @@ Meanwhile the estates open. The house has a mortgage, and nobody is living in it
 1. **Name a guardian in a will.** Both parents should sign matching wills. Name a first choice and a backup. See [how to choose a guardian](/learn/guardianship/how-to-choose-a-guardian).
 2. **Put the money in a trust.** A trust in the will, or a living trust, lets you pick the manager and the ages. See [leaving money to minors](/learn/guardianship/leaving-money-to-minors).
 3. **Fix beneficiary forms.** Name each other first, then the trust as contingent beneficiary. Do not leave the contingent line empty.
-4. **Estimate what the guardian will need.** The [guardian fund calculator](/tools/guardian-fund-calculator) turns years of childcare, school and housing into a number, which helps you size term life insurance.
+4. **Estimate what the guardian will need.** The [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) turns years of childcare, school and housing into a number, which helps you size term life insurance.
 5. **Tell the people you picked.** A guardian who first learns of the role at a funeral is a poor plan.
 6. **Write a letter.** See the [letter of intent for your children's guardian](/learn/guardianship/letter-of-intent-for-your-childrens-guardian).
 

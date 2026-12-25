@@ -15,7 +15,7 @@ tag: non_citizen_spouse_guide
 sequence: B
 related:
   - guides/estate-and-inheritance-taxes
-  - tools/estate-tax-estimator
+  - tools/state-death-tax-checker
   - guides/guardianship-for-minor-children
   - guides/how-to-make-a-will
   - life-events/getting-married
@@ -46,7 +46,7 @@ A green card holder is generally treated differently from a person on a temporar
 
 ## The marital deduction and the exemption
 
-Every person has a federal estate tax exemption, set at $15 million per person for 2026 <!-- verify --> and indexed for inflation afterward. For many families, that exemption is high enough that no federal estate tax is owed. Still, the rules can matter for larger estates, and state estate or inheritance taxes may apply at lower amounts. See [estate and inheritance taxes](/guides/estate-and-inheritance-taxes) and the [estate tax estimator](/tools/estate-tax-estimator).
+Every person has a federal estate tax exemption, set at $15 million per person for 2026 <!-- verify --> and indexed for inflation afterward. For many families, that exemption is high enough that no federal estate tax is owed. Still, the rules can matter for larger estates, and state estate or inheritance taxes may apply at lower amounts. See [estate and inheritance taxes](/guides/estate-and-inheritance-taxes) and the [estate tax estimator](/tools/state-death-tax-checker).
 
 A few points to discuss:
 

@@ -110,9 +110,9 @@ Some common tools exist, and the right one depends on the family. None of them w
 - **Lifetime gifts.** Gifts can move value out of the estate, but taxable gifts are added back in the Illinois test.
 - **Life insurance in a trust.** An irrevocable trust can keep policy proceeds out of the taxable estate if set up correctly.
 
-A living trust alone does not reduce the tax. See our article on [Illinois living trusts](/learn/illinois/illinois-living-trusts) for why. If you want a rough idea of where you stand, try our [state death tax checker](/tools/state-death-tax-checker) or the [estate tax estimator](/tools/estate-tax-estimator). The federal side is covered in our guide to the [federal estate tax exemption](/learn/estate-tax/federal-estate-tax-exemption).
+A living trust alone does not reduce the tax. See our article on [Illinois living trusts](/learn/illinois/illinois-living-trusts) for why. If you want a rough idea of where you stand, try our [state death tax checker](/tools/state-death-tax-checker) or the [estate tax estimator](/tools/state-death-tax-checker). The federal side is covered in our guide to the [federal estate tax exemption](/learn/estate-tax/federal-estate-tax-exemption).
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## Will the $4 million figure change?
 

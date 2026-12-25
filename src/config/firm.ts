@@ -30,7 +30,14 @@ export const firm = {
   /** What the site promises about response time. Keep it true. */
   responseTime: "the same day during office hours", // Angad, 2026-11-08
   /** Profile URLs (state bar, Google Business Profile and similar) that identify the firm. Empty omits sameAs from structured data. */
-  sameAs: [] as string[],
+  sameAs: [
+    // Free profiles that name this site, added 2026-12-13. Add Bing Places, Yelp, BBB, Facebook,
+    // LinkedIn and Apple once each listing is verified and has a public URL. Keep NAP identical.
+    "https://www.youtube.com/@familyfutureplanning",
+    "https://nextdoor.com/page/family-future-planning-st-charles-il/",
+    "https://www.crunchbase.com/organization/family-future-planning",
+    "https://www.bbb.org/us/il/saint-charles/profile/estate-planning-attorney/family-future-planning-0654-1000155917",
+  ] as string[],
   /**
    * Booking page embedded after a consult request (Calendly, Cal.com, Lawmatics or Clio Grow).
    * Must be an https URL the scheduler allows in an iframe. Null keeps the "our team will reach out"
@@ -61,6 +68,26 @@ export const firm = {
     // Add real call-tracking lines here when they exist, e.g. "google/cpc": "(312) 555-0100".
   } as Record<string, string>,
 };
+
+/**
+ * The first call the site leads with (Angad, 2026-12-15, paraphrased: offer a free 15-minute consult with Sargun to
+ * understand their needs, rather than leading with prices). Every booking button, the home hero, service pages, /pricing
+ * and /book read these, so the length, the price or the name changes in one place.
+ * `withName` is the only place the site shows the attorney's name in page copy; null goes back to unnamed.
+ */
+export const consult = {
+  minutes: 15,
+  free: true,
+  withName: "Sargun Singh" as string | null,
+};
+/** "with Sargun Singh" or "with an estate planning attorney". */
+export const CONSULT_WITH = consult.withName ? `with ${consult.withName}` : "with an estate planning attorney";
+/** Short button label: "Free 15-min consult". */
+export const CONSULT_SHORT = `${consult.free ? "Free " : ""}${consult.minutes}-min consult`;
+/** Main button label: "Book a free 15-minute consult". */
+export const CONSULT_CTA = `Book a ${consult.free ? "free " : ""}${consult.minutes}-minute consult`;
+/** Sentence form: "a free 15-minute consultation with Sargun Singh". */
+export const CONSULT_PHRASE = `a ${consult.free ? "free " : ""}${consult.minutes}-minute consultation ${CONSULT_WITH}`;
 
 export interface Package {
   /** Stable id used on engagements: essentials (good), complete (better), legacy (best) */

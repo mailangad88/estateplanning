@@ -103,7 +103,7 @@ Illinois does not change the basis rule, which is federal.
 
 Yes, and for families facing nursing home costs it can outweigh tax. A gift made inside the 60-month look-back in most states triggers a penalty period, and a taxable gift is not required for that penalty. The half-a-loaf and caregiver child rules are in the article on [gifting to children before Medicaid](/learn/elder-care/gifting-to-children-before-medicaid). If you may need care within five years, ask before moving any asset.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## A short decision checklist
 
@@ -115,4 +115,4 @@ Yes, and for families facing nursing home costs it can outweigh tax. A gift made
 
 ## How we can help
 
-The gift or inheritance question comes down to basis, the size of the estate and your health, and it is easy to get wrong with a deed signed in a hurry. Our attorneys can run your numbers both ways and recommend a plan. Start with the [plan finder](/plan-finder) or the [estate tax estimator](/tools/estate-tax-estimator), or book a consultation.
+The gift or inheritance question comes down to basis, the size of the estate and your health, and it is easy to get wrong with a deed signed in a hurry. Our attorneys can run your numbers both ways and recommend a plan. Start with the [plan finder](/plan-finder) or the [estate tax estimator](/tools/state-death-tax-checker), or book a consultation.

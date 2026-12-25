@@ -103,6 +103,8 @@ Keep a folder with certified copies of the order and letters. Order several copi
 
 A valid power of attorney can limit the need for a court estate guardian, because the agent already manages money. A court can still appoint a guardian, and the guardian's authority can affect the agent's. Disputes over this are covered in [power of attorney versus guardianship](/learn/power-of-attorney/power-of-attorney-vs-guardianship). If the agent is doing a good job, tell the court so it can leave the money role out.
 
+A guardian's powers can reach a ward's marriage, but only with court approval. The page on [whether a guardian can file for divorce in Illinois](/learn/illinois/can-a-guardian-file-for-divorce-in-illinois) explains the standard a judge applies.
+
 ## How we can help
 
 Our attorneys can help you decide which role to ask for, explain what each guardian must file and talk through bonds and fees. You can use the [plan finder](/plan-finder) first or [book a consultation](/book?from=learn). We will keep the plan as narrow as the person's needs allow. For the wider picture, start with our [Illinois estate planning guide](/learn/illinois).

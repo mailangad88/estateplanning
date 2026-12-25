@@ -58,7 +58,7 @@ Moving a policy is a paperwork process, but order matters. Do it in this sequenc
 6. **Send Crummey notices.** Every time you add money, the trustee sends each beneficiary a letter stating that they can withdraw their share for a short window, typically 30 days. That right makes the gift qualify for the annual exclusion. Keep copies.
 7. **Update the file.** Tell your agent, your attorney and your executor where the policy and trust records are.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What is the three-year rule?
 

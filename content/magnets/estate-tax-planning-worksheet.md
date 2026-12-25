@@ -14,9 +14,8 @@ pages: 5
 tag: estate_tax_worksheet
 sequence: B
 related:
-  - tools/estate-tax-estimator
-  - guides/estate-and-inheritance-taxes
   - tools/state-death-tax-checker
+  - guides/estate-and-inheritance-taxes
   - learn/basics/when-to-update-your-estate-plan
 diagram: EstateTaxThresholds
 answers:
@@ -40,7 +39,7 @@ updated: "2026-10-06"
 
 ## How to use this worksheet
 
-This worksheet gives you a rough estimate, not a tax return. Work in round numbers. Use today's values, then repeat the exercise at a higher value to see how growth could change the answer. For a quick calculation you can also use the [estate tax estimator](/tools/estate-tax-estimator).
+This worksheet gives you a rough estimate, not a tax return. Work in round numbers. Use today's values, then repeat the exercise at a higher value to see how growth could change the answer. For a quick calculation you can also use the [estate tax estimator](/tools/state-death-tax-checker).
 
 ## Step 1: Know the two taxes
 

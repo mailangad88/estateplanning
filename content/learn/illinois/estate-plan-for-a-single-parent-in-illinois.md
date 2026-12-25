@@ -60,7 +60,7 @@ Use this table as a checklist.
 
 1. Choose a guardian and a backup. Ask both. Pick a home where your child will be stable and loved. Our [guardian picker tool](/tools/guardian-picker) can help you compare options.
 2. Choose a trustee for the money. It can be the guardian or a different person. Some parents split the roles so each checks the other.
-3. Count what your child would need. Use the [life insurance needs tool](/tools/life-insurance-needs) and the [guardian fund calculator](/tools/guardian-fund-calculator).
+3. Count what your child would need. Use the [life insurance needs tool](/tools/life-insurance-needs) and the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund).
 4. Sign a will that names the guardian, the executor and a trust for the child.
 5. Change the beneficiary on your life insurance and retirement accounts to the trust. Never name a minor child directly.
 6. Sign a short-term guardian paper for emergencies, with two adult witnesses (755 ILCS 5/11-5.4).

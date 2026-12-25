@@ -201,6 +201,80 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+If a family wants to relocate a grave, see [whether you can move a body to another cemetery in Illinois](/learn/illinois/can-you-move-a-body-to-another-cemetery-in-illinois), including the permit, the notices and the court's role.
+
+If you own a paid-off car in your name alone, see whether [you can name a beneficiary on an Illinois car title](/learn/illinois/can-you-name-a-beneficiary-on-a-car-title-in-illinois) so it passes without probate.
+
+If a parent under guardianship is in a marriage that has broken down, see [whether a guardian can file for divorce in Illinois](/learn/illinois/can-a-guardian-file-for-divorce-in-illinois).
+
+If a helper who is not family stands to inherit, [can a caregiver inherit in Illinois](/learn/illinois/can-a-caregiver-inherit-in-illinois) explains the $20,000 presumption and how it can be overcome.
+
+Saving through payroll in the state program? See [what happens to an Illinois Secure Choice account when you die](/learn/illinois/what-happens-to-an-illinois-secure-choice-account-when-you-die) and why the beneficiary form matters.
+
+If you are worried about what happens when you are not there, see [whether you can put a camera in a parent's nursing home room](/learn/illinois/can-you-put-a-camera-in-a-nursing-home-room-in-illinois) and who has to consent.
+
+If a sibling or caregiver is holding a parent's money or belongings, see [how an Illinois citation can get estate property back](/learn/illinois/getting-back-estate-property-from-a-relative-in-illinois).
+
+If you own unused burial spaces, see [whether you can leave cemetery plots in an Illinois will](/learn/illinois/can-you-leave-cemetery-plots-in-a-will-in-illinois) and what happens if you do not name them.
+
+If a sibling says their power of attorney lets them keep you away, see [who can limit visits to a parent](/learn/illinois/can-a-power-of-attorney-stop-family-visits-in-illinois), including the nursing home rule and the court options.
+
+If the person running an open estate dies, [what happens if the executor dies in the middle of an Illinois probate](/learn/illinois/what-happens-if-the-executor-dies-during-an-illinois-probate) explains who can be appointed as successor and what the family can safely do while the estate waits.
+
+Thinking of paying for a funeral ahead of time? [Is it safe to prepay your funeral in Illinois](/learn/illinois/prepaying-your-funeral-in-illinois) explains how the Comptroller's pre-need rules hold the money, what a refund looks like and what a funeral contract leaves out.
+
+Families in Greenville and the rest of Bond County can read [how probate works in Bond County, Illinois](/learn/illinois/how-probate-works-in-bond-county-illinois), which explains the clerk, the 3rd Judicial Circuit, the surety bond and a house plus a CD with a helper's name on it.
+
+Jersey County, Illinois families can read [how probate works in Jersey County, Illinois](/learn/illinois/how-probate-works-in-jersey-county-illinois) for the Jerseyville courthouse, the 7th Circuit and what happens when a 401(k) still names an ex-spouse.
+
+Handling an estate in the Carrollton courthouse area? [How probate works in Greene County, Illinois](/learn/illinois/how-probate-works-in-greene-county-illinois) covers the 7th Circuit courthouse and what happens when the named executor lives elsewhere and declines.
+
+Settling a farm estate in western Illinois: [how probate works in Mercer County, Illinois](/learn/illinois/how-probate-works-in-mercer-county-illinois) covers the Aledo courthouse, stored grain and equipment loans.
+
+Handling an estate in Oquawka? [How probate works in Henderson County, Illinois](/learn/illinois/how-probate-works-in-henderson-county-illinois) covers the courthouse, Zoom hearings and how a niece who is the only heir becomes administrator.
+
+If the person who died lived in Monmouth or elsewhere in Warren County, [how probate works in Warren County, Illinois](/learn/illinois/how-probate-works-in-warren-county-illinois) covers the courthouse, the will filing and why bills are paid before a house or bank accounts are split.
+
+Handling an estate in Macomb or elsewhere in McDonough County? Read [how probate works in McDonough County, Illinois](/learn/illinois/how-probate-works-in-mcdonough-county-illinois) for the courthouse, the Circuit Clerk and what happens to a rental duplex, its tenants and their deposits.
+
+Family in Nauvoo, Warsaw or Carthage? See [how probate works in Hancock County, Illinois](/learn/illinois/how-probate-works-in-hancock-county-illinois), including the Carthage courthouse and what happens to a lot co-owned with a friend.
+
+A widow in Winchester or elsewhere in the county can see how the courthouse and 7th Circuit fit in, and what to do when her husband's name is still on the deed and car title, in [how probate works in Scott County, Illinois](/learn/illinois/how-probate-works-in-scott-county-illinois).
+
+Calhoun County families can read [how probate works in Calhoun County, Illinois](/learn/illinois/how-probate-works-in-calhoun-county-illinois) for the Hardin courthouse and what happens to land two siblings owned together.
+
+If a parent lived in Pittsfield, Barry or Griggsville, see [how probate works in Pike County, Illinois](/learn/illinois/how-probate-works-in-pike-county-illinois) for the courthouse, the Circuit Clerk and how a will's guns, quilts and coins are divided.
+
+Brown County families can read [how probate works in Brown County, Illinois](/learn/illinois/how-probate-works-in-brown-county-illinois), which covers the Mount Sterling courthouse and who may act for a late parent's animals and equipment.
+
+[How probate works in Schuyler County, Illinois](/learn/illinois/how-probate-works-in-schuyler-county-illinois) covers the Rushville courthouse and Circuit Clerk, and what a Medicaid estate recovery claim can mean for a parent's house.
+
+Cass County families can read [how probate works in Cass County, Illinois](/learn/illinois/how-probate-works-in-cass-county-illinois) for the Virginia courthouse, the Circuit Clerk, and a no-will example with a house, a pickup and a pay-on-death account.
+
+Petersburg families can read [how probate works in Menard County, Illinois](/learn/illinois/how-probate-works-in-menard-county-illinois), including the courthouse, the clerks and how to protect an adult child's benefits.
+
+Living near Havana or the Illinois River? See [how probate works in Mason County, Illinois](/learn/illinois/how-probate-works-in-mason-county-illinois), from the courthouse and clerk to a river cabin shared by a stepfamily.
+
+Handling an estate for someone from Toulon or Wyoming? Read [how probate works in Stark County, Illinois](/learn/illinois/how-probate-works-in-stark-county-illinois), including the Toulon courthouse, e-filing and what happens to a farm with a cash-rent tenant.
+
+Families in Hennepin or Granville can read [how probate works in Putnam County, Illinois](/learn/illinois/how-probate-works-in-putnam-county-illinois), which covers the clerk, Zoom hearings and a sibling dispute over the family home.
+
+Settling an estate in Lacon or elsewhere in Marshall County? See [how probate works in Marshall County, Illinois](/learn/illinois/how-probate-works-in-marshall-county-illinois), including the courthouse, the original will and how a boat and trailer pass.
+
+Families in Eureka, Metamora and Roanoke can read [how probate works in Woodford County, Illinois](/learn/illinois/how-probate-works-in-woodford-county-illinois), including the courthouse, the clerk and beneficiary forms that override a will.
+
+Ford County families in Paxton and nearby towns can see the courthouse, clerk, e-filing, remote hearing and case lookup details, plus what a spouse left out of a will can do, in [how probate works in Ford County, Illinois](/learn/illinois/how-probate-works-in-ford-county-illinois).
+
+For a Monticello family, [how probate works in Piatt County, Illinois](/learn/illinois/how-probate-works-in-piatt-county-illinois) covers the courthouse, the Circuit Clerk, filing a will and what happens when a parent's trust was never funded.
+
+Moultrie County families can read how probate works in [Moultrie County, Illinois](/learn/illinois/how-probate-works-in-moultrie-county-illinois), including the Sullivan courthouse, the Circuit Clerk and which county opens the estate when a parent died in a care facility elsewhere.
+
+Families in Toledo, Greenup and Neoga can read [how probate works in Cumberland County, Illinois](/learn/illinois/how-probate-works-in-cumberland-county-illinois), including what an unsigned typed will draft means.
+
+Families in Louisville, Flora and Clay City can read [how probate works in Clay County, Illinois](/learn/illinois/how-probate-works-in-clay-county-illinois) for the courthouse, the Circuit Clerk and what to do with a parent's car and belongings.
+
+Families in Newton and the rest of Jasper County can read [how probate works in Jasper County, Illinois](/learn/illinois/how-probate-works-in-jasper-county-illinois) for the courthouse, the Circuit Clerk and a joint bank account that one child holds.
+
 Handling an estate in Vandalia or elsewhere in Fayette County? See [how probate works in Fayette County, Illinois](/learn/illinois/how-probate-works-in-fayette-county-illinois), including what happens when the executor named in a will died first.
 
 Someone from the far southern tip of the state can read [how probate works in Alexander County, Illinois](/learn/illinois/how-probate-works-in-alexander-county-illinois) for the Cairo courthouse, the Circuit Clerk, and what to do about a house with a loan and back property taxes.

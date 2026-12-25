@@ -21,6 +21,8 @@ export interface MoneyPageData {
   title: string;
   description: string;
   h1: string;
+  /** Hero sentence for the plain look, when the meta description reads too much like a search snippet. */
+  lead?: string;
   answer: string;
   /** Which button leads. "call" for urgent pages. */
   cta?: "finder" | "call";
@@ -48,6 +50,7 @@ const wills: MoneyPageData = {
   title: "Wills: what they do, what they cannot do, and what they cost",
   description: "A will names who gets your property and who raises your children. How wills work, what they cannot do, and how flat fees for drafting one work.",
   h1: "Wills: what they do and what they cannot do",
+  lead: "A will says who gets what you own and who raises your children if you die. Below: how a will works, what it cannot do, and what having one drafted costs.",
   answer: "A will is a legal document that says who receives your property when you die, who raises your minor children, and who carries out your instructions. It takes effect only at death, and in most cases it goes through probate. A will must be signed and witnessed in the way your state requires to count.",
   serviceType: "Will drafting",
   sections: [
@@ -263,7 +266,7 @@ const livingTrusts: MoneyPageData = {
   ],
   faqs: [
     { q: "What is the difference between a will and a living trust?", a: "A will takes effect at death and goes through probate. A living trust takes effect when you sign it and lets assets inside it pass without probate. A will is where guardians for children are named. See the table above and [will vs trust](/learn/trusts/will-vs-trust)." },
-    { q: "Does a living trust avoid estate tax?", a: "No. A revocable trust is counted in your estate for tax purposes. Federal estate tax applies only above a high exemption, and some states have their own estate or inheritance tax. See [estate and inheritance taxes](/guides/estate-and-inheritance-taxes) and the [estate tax estimator](/tools/estate-tax-estimator)." },
+    { q: "Does a living trust avoid estate tax?", a: "No. A revocable trust is counted in your estate for tax purposes. Federal estate tax applies only above a high exemption, and some states have their own estate or inheritance tax. See [estate and inheritance taxes](/guides/estate-and-inheritance-taxes) and the [estate tax estimator](/tools/state-death-tax-checker)." },
     { q: "Do I lose control of my property?", a: "No. As trustee of a revocable trust you buy, sell and use property as you do now. You can change or cancel the trust whenever you have capacity." },
     { q: "Who should be my successor trustee?", a: "Someone trustworthy and organized who can handle paperwork and difficult family conversations. Many people name a child plus a backup, or a professional if no one fits. See [choosing a trustee](/learn/trusts/choosing-a-trustee) and [executor vs trustee](/compare/executor-vs-trustee)." },
     { q: "Do I have to put everything in the trust?", a: "No. Retirement accounts and life insurance usually stay out and pass by beneficiary form. Vehicles and small accounts often stay out too. The attorney tells you which assets people usually move." },
@@ -675,7 +678,7 @@ const parents: MoneyPageData = {
       id: "young-children",
       blocks: [
         { p: "**The first thing to settle is a guardian.** If both parents die without a named guardian, a judge picks, and the family may have to fight it out in court. Naming a guardian in your will is the step many young parents put first. See [guardianship for minor children](/guides/guardianship-for-minor-children), the [guardian worksheet](/checklists/choosing-a-guardian-worksheet), and [can you name a guardian who lives in another state?](/blog/can-you-name-a-guardian-who-lives-in-another-state)" },
-        { p: "**The second is who manages the money.** A minor cannot own much property outright. Without a plan, a court may supervise an account until the child turns 18, and the child then receives all of it at once. A trust lets you pick a manager and release money at ages you choose. See [leaving money to minors](/learn/guardianship/leaving-money-to-minors) and the [guardian fund calculator](/tools/guardian-fund-calculator)." },
+        { p: "**The second is who manages the money.** A minor cannot own much property outright. Without a plan, a court may supervise an account until the child turns 18, and the child then receives all of it at once. A trust lets you pick a manager and release money at ages you choose. See [leaving money to minors](/learn/guardianship/leaving-money-to-minors) and the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund)." },
         { p: "A common minimum plan for parents of minors:" },
         {
           ol: [
@@ -705,7 +708,7 @@ const parents: MoneyPageData = {
           ],
         },
         { p: "**If your parent has already lost capacity.** A power of attorney cannot be signed after capacity is gone. A guardianship or conservatorship may be the only option. See [power of attorney vs guardianship](/learn/power-of-attorney/power-of-attorney-vs-guardianship)." },
-        { p: `**Long-term care costs.** Some families plan years ahead for nursing home costs. Medicaid has a look-back period for gifts (${FIGURES.medicaidLookbackMonths} months in most states, California differs), and moving a house without advice can cause a penalty. Ask the attorney you are matched with whether they advise on Medicaid planning. See [Medicaid and long-term care planning](/learn/elder-care/medicaid-planning) and the [Medicaid look-back date tool](/tools/medicaid-lookback-date).` },
+        { p: `**Long-term care costs.** Some families plan years ahead for nursing home costs. Medicaid has a look-back period for gifts (${FIGURES.medicaidLookbackMonths} months in most states, California differs), and moving a house without advice can cause a penalty. Ask the attorney you are matched with whether they advise on Medicaid planning. See [Medicaid and long-term care planning](/learn/elder-care/medicaid-planning) and the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back).` },
         { p: "**Do not put your name on your parent's deed as a shortcut.** It can cause gift tax, capital gains tax, creditor exposure and loss of the stepped-up basis. Ask first. See [caring for aging parents](/life-events/caring-for-aging-parents)." },
       ],
     },

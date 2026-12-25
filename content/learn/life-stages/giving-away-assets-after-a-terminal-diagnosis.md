@@ -68,7 +68,7 @@ Gifts above the annual exclusion, $19,000 per recipient in 2026, require a gift 
 
 If you might need long-term care, gifts made within the look-back period, 60 months in most states, can trigger a penalty period. A terminal diagnosis does not mean care is short. See [the Medicaid look-back period](/learn/elder-care/medicaid-look-back-period) before you move large sums.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## What works better than a gift?
 
