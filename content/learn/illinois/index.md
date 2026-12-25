@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+If a family wants to relocate a grave, see [whether you can move a body to another cemetery in Illinois](/learn/illinois/can-you-move-a-body-to-another-cemetery-in-illinois), including the permit, the notices and the court's role.
+
+If you own a paid-off car in your name alone, see whether [you can name a beneficiary on an Illinois car title](/learn/illinois/can-you-name-a-beneficiary-on-a-car-title-in-illinois) so it passes without probate.
+
+If a parent under guardianship is in a marriage that has broken down, see [whether a guardian can file for divorce in Illinois](/learn/illinois/can-a-guardian-file-for-divorce-in-illinois).
+
 If a helper who is not family stands to inherit, [can a caregiver inherit in Illinois](/learn/illinois/can-a-caregiver-inherit-in-illinois) explains the $20,000 presumption and how it can be overcome.
 
 Saving through payroll in the state program? See [what happens to an Illinois Secure Choice account when you die](/learn/illinois/what-happens-to-an-illinois-secure-choice-account-when-you-die) and why the beneficiary form matters.
