@@ -40,7 +40,7 @@ This page covers the filing step in Illinois. It does not repeat the full case, 
 
 Under Article XIa of the Probate Act (755 ILCS 5/11a), a petition may be filed by a reputable person, and the person who may need a guardian can file for themselves. In practice, filers are usually a spouse, an adult child, a sibling, a close friend, a social worker or a care facility. You do not need a blood tie. You need to know the facts well enough to swear to them.
 
-The statute does not rank relatives. A daughter does not outrank a son just because she filed first. The court decides who serves as guardian based on the person's interestss, and it may choose someone other than the filer. The text of the petition statute is on [ilga.gov](https://www.ilga.gov), and we suggest confirming the current wording there.
+The statute does not rank relatives. A daughter does not outrank a son just because she filed first. The court decides who serves as guardian based on the person's interests, and it may choose someone other than the filer. The text of the petition statute is on [ilga.gov](https://www.ilga.gov), and we suggest confirming the current wording there.
 
 One age rule is firm: the person must be 18 or older. A court cannot appoint an adult guardian for a 17-year-old. Families of teens with disabilities often prepare early and file soon after the birthday. See [turning 18 with a disability in Illinois](/learn/illinois/turning-18-with-a-disability).
 
