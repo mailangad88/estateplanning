@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+If the person you have a claim against has died, see [whether you can still sue someone who has died in Illinois](/learn/illinois/can-you-sue-someone-who-has-died-in-illinois), who gets named and which deadlines move.
+
+Farm owners can read [whether a transfer on death instrument works for farmland](/learn/illinois/can-you-use-a-transfer-on-death-instrument-for-farmland-in-illinois), including title problems and shared ownership among children.
+
+If a parent under a court guardianship is moving here, see [how to register or transfer an adult guardianship to Illinois](/learn/illinois/can-you-transfer-an-adult-guardianship-to-illinois).
+
 If a family wants to relocate a grave, see [whether you can move a body to another cemetery in Illinois](/learn/illinois/can-you-move-a-body-to-another-cemetery-in-illinois), including the permit, the notices and the court's role.
 
 If you own a paid-off car in your name alone, see whether [you can name a beneficiary on an Illinois car title](/learn/illinois/can-you-name-a-beneficiary-on-a-car-title-in-illinois) so it passes without probate.
