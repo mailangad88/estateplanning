@@ -107,6 +107,8 @@ When the executor finally pays the last share, the heir typically signs a receip
 
 For your own family, the fix is to keep most assets out of probate. Beneficiary forms, a funded living trust, and joint ownership where it fits can let money reach people within weeks instead of months. Our guide to [how to avoid probate](/learn/probate/how-to-avoid-probate) compares the tools. A trust has its own timeline, but no court clock.
 
+Some heirs are offered cash by companies that buy or lend against an inheritance. For Illinois estates, the page on [selling your inheritance before probate ends in Illinois](/learn/illinois/can-you-sell-your-inheritance-before-probate-ends-in-illinois) covers what those contracts can cost and the rights they can give up.
+
 ## How we can help
 
 If you are an executor deciding how much to pay out, or an heir trying to understand why you have not been paid, one of our attorneys can look at the estate's numbers and tell you what a safe reserve looks like. You can start with our [plan finder](/plan-finder) if you are planning for your own family, or book a consultation to talk through an open estate.

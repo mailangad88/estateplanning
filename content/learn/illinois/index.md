@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Offered cash for your share of an open estate? Read [whether you can sell your inheritance before probate ends in Illinois](/learn/illinois/can-you-sell-your-inheritance-before-probate-ends-in-illinois) before you sign.
+
+Boat papers run through a different agency than car titles, so see [whether you can name a beneficiary on a boat title in Illinois](/learn/illinois/can-you-name-a-beneficiary-on-a-boat-title-in-illinois) and what to use instead.
+
+If a parent's memory is failing and there are firearms in the house, see [whether a parent with dementia can keep a gun and FOID card](/learn/illinois/can-a-parent-with-dementia-keep-a-gun-in-illinois).
+
 If the person you have a claim against has died, see [whether you can still sue someone who has died in Illinois](/learn/illinois/can-you-sue-someone-who-has-died-in-illinois), who gets named and which deadlines move.
 
 Farm owners can read [whether a transfer on death instrument works for farmland](/learn/illinois/can-you-use-a-transfer-on-death-instrument-for-farmland-in-illinois), including title problems and shared ownership among children.
