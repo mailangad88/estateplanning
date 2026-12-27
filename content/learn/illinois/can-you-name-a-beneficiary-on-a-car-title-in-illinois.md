@@ -135,6 +135,8 @@ Two years later Teodor buys a newer truck with a loan. The old title, with Ilsab
 
 The lesson is that a beneficiary belongs to one title, not to "my vehicle." Check it each time you buy, sell, refinance or trade.
 
+Boats are titled by a different state agency under different rules. The page on [naming a beneficiary on a boat title in Illinois](/learn/illinois/can-you-name-a-beneficiary-on-a-boat-title-in-illinois) explains what the watercraft forms allow.
+
 ## How we can help
 
 An Illinois estate planning attorney can look at your titles, deeds and beneficiary forms together and tell you whether they match what you intend. The attorney can also say when a will or trust should handle a vehicle instead. You can [book a consultation](/book?from=learn-can-you-name-a-beneficiary-on-a-car-title-in-illinois&topic=will) or start with the [plan finder](/plan-finder).

@@ -146,6 +146,8 @@ Ray meets with an Illinois estate planning attorney and changes the plan:
 
 When Ray dies, Tom knows where the safe is, which gun goes where and what to sell, and no one receives a gun they cannot lawfully hold.
 
+Memory loss raises a harder version of this question while the owner is still living. The page on [whether a parent with dementia can keep a gun in Illinois](/learn/illinois/can-a-parent-with-dementia-keep-a-gun-in-illinois) covers the FOID card rules, restraining orders and what family members can do.
+
 ## How we can help
 
 Bring your gun inventory and a list of the people you have in mind. An Illinois estate planning attorney can check that each gift has a backup, write the sale authority your executor will need, and decide with you whether a will, a living trust or a gun trust fits. You can start with the [plan finder](/plan-finder), see [how to make a will in Illinois](/learn/illinois/how-to-make-a-will-in-illinois), or [book a consultation](/book?from=learn-estate-planning-for-gun-owners-in-illinois&topic=will).
