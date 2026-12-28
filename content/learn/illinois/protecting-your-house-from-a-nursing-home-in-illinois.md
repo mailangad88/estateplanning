@@ -130,6 +130,8 @@ Nina suggests Dorothy deed the house to both children now. Inside two years, tha
 
 The free [Illinois Medicaid nursing home guide](/free/illinois-medicaid-long-term-care-guide) has a documents checklist for the application.
 
+Property tax breaks can change when a parent moves into care. The page on [keeping the senior exemption in a nursing home in Illinois](/learn/illinois/can-you-keep-the-senior-exemption-in-a-nursing-home-in-illinois) explains which exemptions continue and what to tell the assessor.
+
 ## How we can help
 
 An Illinois estate planning attorney can look at the deed, the people living in the house and the care timeline, and tell you which of these moves fits and which would backfire. You can [book a consultation about a parent's house](/book?from=learn-protecting-your-house-from-a-nursing-home-in-illinois&topic=parent), or start with the [plan finder](/plan-finder). The [estate planning for retirees in Illinois](/learn/illinois/estate-planning-for-retirees-in-illinois) page covers the rest of a retirement-age plan.

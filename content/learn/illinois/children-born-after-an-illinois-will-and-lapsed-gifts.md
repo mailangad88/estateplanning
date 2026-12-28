@@ -99,6 +99,8 @@ A will is allowed to override the defaults, and a good one does. Practical steps
 
 Gifts outside the will need the same care. A beneficiary form that names only one person fails the same way, and the fix there is a contingent beneficiary on the form. See the [beneficiary audit](/learn/beneficiary-designations) for how to check each account.
 
+A child conceived after the parent's death follows a separate set of rules. The page on [whether a child conceived after your death can inherit in Illinois](/learn/illinois/can-a-child-conceived-after-your-death-inherit-in-illinois) covers the consent, notice and 36-month conditions.
+
 ## How we can help
 
 If your will predates a new child or a death in the family, our attorneys can read it with you and show how Sections 4-10 and 4-11 would apply today. Use the [plan finder](/plan-finder) to see which documents fit your situation, or book a consultation to update the will.
