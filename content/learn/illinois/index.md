@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+[Can an absent parent inherit from a child in Illinois?](/learn/illinois/can-an-absent-parent-inherit-from-a-child-in-illinois): How 755 ILCS 5/2-6.5 can bar a parent who deserted or failed to support a minor or dependent child, and the 6-month petition deadline.
+
+If you have stored sperm, eggs or embryos, see [whether a child conceived after your death can inherit in Illinois](/learn/illinois/can-a-child-conceived-after-your-death-inherit-in-illinois).
+
+If a parent has moved into care and the house is still on the tax roll, read [whether the senior property tax exemption continues in a nursing home](/learn/illinois/can-you-keep-the-senior-exemption-in-a-nursing-home-in-illinois).
+
 Offered cash for your share of an open estate? Read [whether you can sell your inheritance before probate ends in Illinois](/learn/illinois/can-you-sell-your-inheritance-before-probate-ends-in-illinois) before you sign.
 
 Boat papers run through a different agency than car titles, so see [whether you can name a beneficiary on a boat title in Illinois](/learn/illinois/can-you-name-a-beneficiary-on-a-boat-title-in-illinois) and what to use instead.

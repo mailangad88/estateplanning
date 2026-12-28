@@ -122,6 +122,8 @@ If a parent died without a will and the house is still in their name, [what to d
 
 Related: [who inherits if you have no spouse and no children](/learn/illinois/no-spouse-no-children), [unmarried partners and inheritance](/learn/illinois/unmarried-partners) and [when siblings disagree over an inherited house](/learn/illinois/siblings-disagree-inherited-house).
 
+A parent who abandoned or failed to support a child can lose the right to inherit from that child. The page on [whether an absent parent can inherit from a child in Illinois](/learn/illinois/can-an-absent-parent-inherit-from-a-child-in-illinois) explains the rule and its 6-month filing deadline.
+
 ## How we can help
 
 If you are not sure what your family would receive today, we can walk through it with you. Our attorneys can compare the Illinois default rules with what you want, and then prepare a will or trust that fits your family. Start with our [plan finder](/plan-finder), or visit our [Illinois estate planning page](/estate-planning/illinois) to book a consultation.
