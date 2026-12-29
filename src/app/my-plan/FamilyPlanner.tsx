@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 import LeadForm from "@/components/LeadForm";
 import { track } from "@/components/capture";
-import { US_STATES } from "@/config/firm";
+import { US_STATES, CONSULT_CTA } from "@/config/firm";
 import { PLAN_DOCS } from "@/config/what-if-scenarios";
 import {
   ASSET_TYPE_LABELS,
@@ -702,7 +702,7 @@ function ConsultCta({ body, summary, signedIn, linked, phone, onLinked }: {
       {linked && <p className="notice">Your plan is already linked to your request with us.</p>}
       {!open ? (
         <p className="cta-row">
-          <button type="button" className="button" onClick={() => { setOpen(true); track("cta_book", { from: "family_plan" }); }}>Book a consult</button>
+          <button type="button" className="button" onClick={() => { setOpen(true); track("cta_book", { from: "family_plan" }); }}>{CONSULT_CTA}</button>
           <a className="button ghost-light" href={`tel:${phone.replace(/\D/g, "")}`}>Call {phone}</a>
         </p>
       ) : (

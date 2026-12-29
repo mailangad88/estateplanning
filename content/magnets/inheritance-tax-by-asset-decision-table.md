@@ -16,7 +16,6 @@ sequence: G
 related:
   - guides/estate-and-inheritance-taxes
   - tools/state-death-tax-checker
-  - tools/estate-tax-estimator
   - life-events/death-of-a-parent
 reviewed: false
 updated: "2026-11-26"

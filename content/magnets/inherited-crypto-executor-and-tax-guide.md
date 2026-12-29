@@ -33,7 +33,7 @@ related:
   - learn/digital-assets/digital-assets-in-your-estate-plan
   - guides/settling-an-estate-step-by-step
   - checklists/first-30-days-after-a-death
-  - tools/estate-tax-estimator
+  - tools/state-death-tax-checker
 reviewed: false
 updated: "2026-10-06"
 ---

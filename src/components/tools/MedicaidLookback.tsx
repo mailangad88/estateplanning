@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { FIGURES } from "@/config/figures";
-import { EmailCapture } from "@/components/capture";
 
 export function lookbackStart(applicationDate: string, months = FIGURES.medicaidLookbackMonths): string {
   const [y, m, d] = applicationDate.split("-").map(Number);
@@ -31,7 +30,6 @@ export default function MedicaidLookback() {
           </div>
         )}
       </div>
-      <EmailCapture kind="report" interest="tool:medicaid-lookback-date" title="Planning care for a parent?" body="We'll email a short guide to long-term care planning and what to do before an application." askPhone details={{ applicationDate: date }} />
     </>
   );
 }

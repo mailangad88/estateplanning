@@ -1,11 +1,10 @@
 import type { ReactNode } from "react";
 import { firm } from "@/config/firm";
 import { Figure } from "../Figure";
-import { Icon } from "../icons/Icon";
-import { Blob, Pill, Text } from "../primitives";
+import { Text } from "../primitives";
 import { c, lineProps, type ColorName } from "../tokens";
 import { fillOf } from "../illustrations/kit";
-import { CalmMotifs, SideMotifs, type CoverFormat } from "./motifs";
+import type { CoverFormat } from "./motifs";
 
 export type CoverPalette = "accent" | "sage" | "clay" | "gold";
 
@@ -21,6 +20,9 @@ export type ResourceCoverProps = {
   calm?: boolean;
   /** Composition variant: decides the motif beside the icon. */
   format?: CoverFormat;
+  /** What the resource contains, listed on the plain cover (first lines that fit). */
+  inside?: string[];
+  pages?: number;
   bare?: boolean;
   caption?: ReactNode;
 };
@@ -64,7 +66,7 @@ export function balancedWrap(text: string, maxChars: number): string[] {
  * Book or report style cover, portrait 600 x 800. Used for lead magnet
  * landing pages, emails and PDF cover pages.
  */
-export function ResourceCover({ title, subtitle, kicker, icon, palette, calm, format = "default", bare, caption }: ResourceCoverProps) {
+export function ResourceCover({ title, subtitle, kicker, palette, inside, pages, bare, caption }: ResourceCoverProps) {
   const p = palettes[palette];
   // Pick the largest title size that fits in four lines.
   let size = 52;
@@ -76,13 +78,21 @@ export function ResourceCover({ title, subtitle, kicker, icon, palette, calm, fo
   const lh = size * 1.14;
   const titleTop = kicker ? 150 : 110;
   const titleBottom = titleTop + size + (lines.length - 1) * lh;
-  // Subtitle lines must end above the art panel (y 430).
-  const maxSub = Math.max(0, Math.min(3, Math.floor((404 - (titleBottom + 44)) / 29) + 1));
-  const subWrapped = subtitle ? wrapText(subtitle, 34) : [];
-  // Never cut a subtitle mid-phrase: if it does not fit above the panel, leave it out.
-  const subLines = subWrapped.length <= Math.min(3, maxSub) ? subWrapped : [];
-  const cx = 300;
-  const cy = format === "email-course" ? 540 : 570;
+  // Plain document cover (2026-12-24, less AI-made look): title, subtitle and type in text only, no art panel.
+  const subWrapped = subtitle ? wrapText(subtitle, 36) : [];
+  const maxSub = Math.max(0, Math.floor((690 - (titleBottom + 48)) / 30) + 1);
+  // Never cut a subtitle mid-phrase: if it does not fit, leave it out.
+  const subLines = subWrapped.length <= Math.min(4, maxSub) ? subWrapped : [];
+  // "Inside" list under the subtitle: whole items only, each at most two lines, stopping above the footer rule.
+  const insideTop = (subLines.length ? titleBottom + 48 + (subLines.length - 1) * 30 : titleBottom) + 64;
+  const insideRows: { text: string; y: number; first: boolean }[] = [];
+  let y = insideTop + 34;
+  for (const item of inside ?? []) {
+    const w = wrapText(item, 44);
+    if (w.length > 2 || y + (w.length - 1) * 24 > 700) break;
+    w.forEach((t, i) => insideRows.push({ text: t, y: y + i * 24, first: i === 0 }));
+    y += w.length * 24 + 14;
+  }
   return (
     <Figure
       width={600}
@@ -90,43 +100,50 @@ export function ResourceCover({ title, subtitle, kicker, icon, palette, calm, fo
       bare={bare}
       caption={caption}
       title={`${title}${kicker ? ` (${kicker})` : ""}`}
-      desc={`Cover of a ${firm.brandName} resource titled "${title}"${subtitle ? `, ${subtitle}` : ""}. A ${palette} coloured cover with a ${icon} icon.`}
+      desc={`Cover of a ${firm.brandName} resource titled "${title}"${subtitle ? `, ${subtitle}` : ""}. Plain text on a paper-coloured page.`}
     >
       <rect width={600} height={800} style={fillOf("paper")} />
-      <rect width={26} height={800} style={fillOf(p.main)} />
-      <rect x={26} width={4} height={800} style={fillOf(p.tint)} />
-      {kicker ? <Pill x={64} y={72} text={kicker.toUpperCase()} fill={p.tint} ink={palette === "accent" ? "accentDeep" : "ink"} size={14} /> : null}
+      <rect width={12} height={800} style={fillOf(p.main)} />
+      {kicker ? (
+        <Text x={64} y={92} size={15} weight={700} color="muted">
+          {kicker.toUpperCase()}
+        </Text>
+      ) : null}
+      <line x1={64} x2={536} y1={titleTop - 22} y2={titleTop - 22} style={{ stroke: c.ink }} strokeWidth={2} {...lineProps} />
       {lines.map((l, i) => (
         <Text key={i} x={64} y={titleTop + size + i * lh} size={size} weight={700} color="ink">
           {l}
         </Text>
       ))}
       {subLines.map((l, i) => (
-        <Text key={i} x={64} y={titleBottom + 44 + i * 29} size={21} color="muted">
+        <Text key={i} x={64} y={titleBottom + 48 + i * 30} size={22} color="muted">
           {l}
         </Text>
       ))}
-      <rect x={64} y={430} width={472} height={281} rx={28} style={fillOf(p.tint)} />
-      {calm ? (
+      {insideRows.length > 0 && (
         <g>
-          <circle cx={cx} cy={cy} r={86} style={fillOf("surface")} opacity={0.65} />
-          <circle cx={cx} cy={cy} r={62} style={fillOf("surface")} />
-          <Icon name={icon} size={64} x={cx - 32} y={cy - 32} color={p.deep} tint={p.tint} strokeWidth={1.8} />
-          <CalmMotifs format={format} t={p} />
-        </g>
-      ) : (
-        <g>
-          <Blob cx={cx} cy={cy} r={118} color="surface" seed={palette.length} />
-          <circle cx={cx} cy={cy} r={72} style={fillOf("surface")} />
-          <circle cx={cx} cy={cy} r={72} style={{ fill: "none", stroke: c[p.main] }} strokeWidth={2} />
-          <Icon name={icon} size={78} x={cx - 39} y={cy - 39} color={p.deep} tint={p.tint} />
-          <SideMotifs format={format} t={p} />
+          <Text x={64} y={insideTop} size={14} weight={700} color="muted">
+            INSIDE
+          </Text>
+          {insideRows.map((r, i) => (
+            <g key={i}>
+              {r.first && <rect x={64} y={r.y - 7} width={8} height={2} style={fillOf(p.main)} />}
+              <Text x={84} y={r.y} size={18} color="ink">
+                {r.text}
+              </Text>
+            </g>
+          ))}
         </g>
       )}
       <line x1={64} x2={536} y1={738} y2={738} style={{ stroke: c.line }} strokeWidth={2} {...lineProps} />
       <Text x={64} y={772} size={18} weight={700} color="muted">
         {firm.brandName}
       </Text>
+      {pages ? (
+        <Text x={536} y={772} size={16} color="muted" anchor="end">
+          {`${pages} printable pages`}
+        </Text>
+      ) : null}
     </Figure>
   );
 }

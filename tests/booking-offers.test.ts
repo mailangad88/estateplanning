@@ -37,7 +37,11 @@ describe("booking offers", () => {
 
   it("reads approvals from a comma list", () => {
     expect([...approvedOffers(" fit-call, plan-check ,")]).toEqual(["fit-call", "plan-check"]);
-    expect(approvedOffers(undefined).size).toBe(0);
+    expect([...approvedOffers(undefined)]).toEqual(["fit-call"]);
+  });
+
+  it("leads with the free 15-minute consult by default (Angad, 2026-12-15)", () => {
+    expect(offerForPath("/learn/basics/what-is-a-will").title).toMatch(/free 15-minute consultation/i);
   });
 
   it("leaves out the Spanish-language call until a Spanish-speaking attorney is confirmed", () => {

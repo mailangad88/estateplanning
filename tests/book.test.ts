@@ -24,6 +24,10 @@ describe("parseBookParams", () => {
 describe("bookingNotes", () => {
   it("names the topic and the source", () => expect(bookingNotes("trust", "header")).toBe("Wants to talk about a living trust. Booked from: header"));
   it("is empty with nothing known", () => expect(bookingNotes(null, null)).toBe(""));
+  it("adds qualifying answers in question order and drops unknown ids", () =>
+    expect(bookingNotes("trust", "home-hero", { when: "month", who: "couple", kids: "nope" })).toBe(
+      "Wants to talk about a living trust. Plan for a couple. Wants it done within a month. Booked from: home-hero",
+    ));
 });
 
 function files(dir: string): string[] {

@@ -15,7 +15,6 @@ tag: medicare_medicaid_basics
 sequence: B
 related:
   - learn/elder-care/medicaid-planning
-  - tools/medicaid-lookback-date
   - tools/medicaid-savings-runway
   - life-events/caring-for-aging-parents
 answers:
@@ -75,7 +74,7 @@ The rules for married couples include protections for the spouse who stays at ho
 
 When someone applies for Medicaid long-term care, the state reviews asset transfers. Federal law sets a look-back period of 60 months for transfers for less than fair market value. A gift or sale below value inside that window can cause a penalty period during which Medicaid will not pay for long-term care.
 
-This is why a family should not hand over a house or move savings in a hurry. Some transfers are exempt, such as certain transfers to a spouse or to a disabled child. Some may be safe, and some may be costly. Use the [Medicaid look-back date tool](/tools/medicaid-lookback-date) for a rough date, then ask an attorney.
+This is why a family should not hand over a house or move savings in a hurry. Some transfers are exempt, such as certain transfers to a spouse or to a disabled child. Some may be safe, and some may be costly. Use the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) for a rough date, then ask an attorney.
 
 ## Federal home equity limit
 

@@ -79,7 +79,7 @@ You need a date-of-death value for every asset, because both the filing test and
 6. Pay the tax by check to the Illinois State Treasurer, as the form directs, by the nine-month date.
 7. Keep a copy of everything, including proof of mailing, and ask the Attorney General's office for written confirmation that the account is closed.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What is different from the federal return?
 

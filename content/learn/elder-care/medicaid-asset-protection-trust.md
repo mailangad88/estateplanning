@@ -84,10 +84,10 @@ Many people end up with both. A revocable trust or a will for the assets they ke
 2. **Choose a trustee and successor.** Someone you trust but who is not you. Discuss it with them first.
 3. **Draft the trust.** It should say who gets the income, who gets the principal, what powers you keep, and how a sale or replacement home works. It should address taxes on purpose.
 4. **Sign and fund it.** For a house, that means a new deed recorded in the county. For accounts, retitling. An unsigned or unfunded trust protects nothing. See [how to fund a trust](/learn/trusts/how-to-fund-a-trust) for the mechanics.
-5. **Start the clock.** The look-back runs from the date of each transfer. Keep records of dates and values. The [Medicaid look-back date tool](/tools/medicaid-lookback-date) can help you find a date to plan from.
+5. **Start the clock.** The look-back runs from the date of each transfer. Keep records of dates and values. The [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) can help you find a date to plan from.
 6. **Update the rest of the plan.** Powers of attorney, health directives and the will should match.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## What are the tradeoffs?
 

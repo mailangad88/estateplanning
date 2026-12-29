@@ -6,6 +6,7 @@ import { track } from "@/components/capture";
 import type { MagnetSummary } from "@/components/MagnetOptIn";
 import { assignedVariants, useVariant } from "@/lib/experiments";
 import FormDisclaimer from "@/components/FormDisclaimer";
+import { CONSULT_CTA } from "@/config/firm";
 
 interface Option {
   label: string;
@@ -206,7 +207,7 @@ export default function QuizRunner({
               <Link className="button" href={`/free/${magnet.slug}/view`}>Open your free {magnet.formatLabel.toLowerCase()}</Link>
             </p>
           )}
-          {magnet?.sequence !== "G" && <p>Want to talk through your results? <Link href="/book?from=quiz">Book a consult</Link>.</p>}
+          {magnet?.sequence !== "G" && <p>Want to talk through your results? <Link href="/book?from=quiz">{CONSULT_CTA}</Link>.</p>}
         </>
       )}
       <p>

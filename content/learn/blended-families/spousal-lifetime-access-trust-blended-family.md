@@ -59,7 +59,7 @@ The IRS allows this because the spouse is a separate person. You cannot be a ben
 5. **Live with it.** The trustee manages the assets. Income is often taxed to the donor as a grantor trust, which lets the trust grow without its own tax bill, though you pay the tax.
 6. **At the spouse's death,** the trust continues for, or pays out to, the remainder beneficiaries you chose.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## Why would a blended family use a SLAT?
 

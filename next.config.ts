@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import { MERGED_PAGES } from "./src/config/merged-pages";
+import { RETIRED_QUIZZES, RETIRED_TOOLS } from "./src/config/retired-tools";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
@@ -36,6 +37,9 @@ const nextConfig: NextConfig = {
       { source: "/tools/readiness", destination: "/tools/plan-readiness-assessment", permanent: true },
       // Duplicate guides, comparisons and posts folded into their library article.
       ...MERGED_PAGES.map(([source, destination]) => ({ source, destination, permanent: true })),
+      // Tools and quizzes folded into a stronger one (2026-12-24 tools audit).
+      ...RETIRED_TOOLS.map(([slug, destination]) => ({ source: `/tools/${slug}`, destination, permanent: true })),
+      ...RETIRED_QUIZZES.map(([slug, destination]) => ({ source: `/quizzes/${slug}`, destination, permanent: true })),
     ];
   },
 };

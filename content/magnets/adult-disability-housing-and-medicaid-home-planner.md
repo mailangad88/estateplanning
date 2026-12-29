@@ -17,7 +17,7 @@ related:
   - guides/special-needs-trusts
   - learn/elder-care/medicaid-planning
   - learn/beneficiary-designations/payable-on-death-and-transfer-on-death-accounts
-  - tools/medicaid-lookback-date
+  - tools/medicaid-savings-runway
 answers:
   - "How do I plan for my adult child's housing after I die?"
   - "What housing options exist for adults with disabilities?"
@@ -74,7 +74,7 @@ A special needs trust can own a house. Many trustees prefer that route because i
 
 Medicaid generally penalizes gifts made within the look-back period when someone applies for long-term care. <!-- verify: look-back period 60 months --> Federal law lists exceptions, including some transfers of a home to a disabled child and to a **caregiver child** who lived in the home and gave care for at least two years that delayed the parent's institutional care. <!-- verify: caregiver child exemption details --> The disabled child exception also covers transfers to a trust for the sole benefit of a disabled person under 65.
 
-These are narrow rules. Do not deed the house on a hunch. See /tools/medicaid-lookback-date.
+These are narrow rules. Do not deed the house on a hunch. See /tools/medicaid-savings-runway#look-back.
 
 ## Estate recovery
 

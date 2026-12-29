@@ -1,10 +1,12 @@
 "use client";
 
 import Link from "next/link";
+import { bookHref, topicForPath } from "@/lib/book";
 import { useEffect, useState } from "react";
 import { track } from "@/components/capture";
 import { assignedVariants } from "@/lib/experiments";
 import FormDisclaimer from "@/components/FormDisclaimer";
+import { CONSULT_CTA } from "@/config/firm";
 
 const PROFILE_KEY = "efp-profile";
 const UNLOCKED_KEY = "efp-unlocked";
@@ -153,11 +155,14 @@ export default function MagnetOptIn({ magnet, compact = false, heading }: { magn
         <Link className="button" href={viewHref} onClick={() => track("magnet_open", { interest: magnet.slug })}>
           {isCourse ? "Read the lessons" : `Open the ${magnet.formatLabel.toLowerCase()}`}
         </Link>
-        {magnet.sequence === "B" && (
-          <p className="notice" style={{ marginTop: 12 }}>
-            Want help putting it into practice? <Link href="/book?from=free-resource">Book a consult</Link>.
-          </p>
-        )}
+        {/* Right after a download is when a reader is most likely to want a person: offer the free call on every resource. */}
+        <p className="optin__next" style={{ marginTop: 14 }}>
+          Want help putting it into practice?{" "}
+          <Link href={bookHref("free-resource", topicForPath(`/free/${magnet.slug}`))} onClick={() => track("cta_book", { from: "free-resource-done" })}>
+            {CONSULT_CTA}
+          </Link>
+          . Tell us what is going on and leave knowing the next step.
+        </p>
       </div>
     );
   }

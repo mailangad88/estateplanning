@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { EmailCapture } from "@/components/capture";
 import { Money, Num, usd } from "./shared";
 
 interface Child { age: number }
@@ -37,7 +36,6 @@ export default function GuardianFund() {
           <p className="notice">{r.perChild.map((v, i) => `Child ${i + 1}: ${usd(v)}`).join(" · ")}. Families usually fund this through life insurance and a trust for the children, so a guardian is not paying out of pocket.</p>
         </div>
       </div>
-      <EmailCapture kind="report" interest="tool:guardian-fund-calculator" title="Email me the guardian worksheet" body="Our worksheet for choosing a guardian, plus your numbers." details={{ total: r.total, children: kids.length }} />
     </>
   );
 }

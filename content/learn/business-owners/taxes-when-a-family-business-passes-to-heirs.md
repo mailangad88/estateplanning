@@ -54,7 +54,7 @@ Receiving an inheritance is not income, so the heirs owe no federal income tax o
 
 Our pages on the [federal estate tax exemption](/learn/estate-tax/federal-estate-tax-exemption) and [state estate and inheritance taxes](/learn/estate-tax/state-estate-and-inheritance-taxes) cover the thresholds. The business is added to the rest of the estate at fair market value, together with the house, retirement accounts, life insurance owned by the decedent and everything else. A $3 million company inside a $4 million estate is nowhere near the line, while a $20 million company inside a $22 million estate is well past it.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## How does the step-up in basis work for a business?
 

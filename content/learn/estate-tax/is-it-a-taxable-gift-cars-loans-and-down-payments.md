@@ -103,7 +103,7 @@ Forgiving a loan is a gift of the forgiven balance on the date you forgive it. I
 
 Forgiveness in a will works differently. The unpaid balance stays an asset of the estate until death, and the will cancels the debt then. That avoids the gift tax filing, but a family should state it clearly in the will, so brothers and sisters do not argue later about who owed what. The same unpaid note, if never mentioned, is something the executor will try to collect.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What gifts never count at all?
 

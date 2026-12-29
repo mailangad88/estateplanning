@@ -65,7 +65,7 @@ The third line is the point. Walter's $4 million exclusion is used by the shelte
 
 The dollar figures come from our own arithmetic. The Attorney General's calculator gives the official answer.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## How is the plan carried out after the first death?
 

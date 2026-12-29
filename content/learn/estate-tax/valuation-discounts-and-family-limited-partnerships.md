@@ -116,7 +116,7 @@ More than most people expect, and the cost does not stop at formation. There are
 5. File Form 709 with enough detail to count as adequate disclosure. See [Form 709 and gift splitting](/learn/estate-tax/form-709-gift-tax-return-gift-splitting-and-net-gifts).
 6. Review the plan when the law, the family or the assets change.
 
-You can test where your estate falls with the [estate tax estimator](/tools/estate-tax-estimator).
+You can test where your estate falls with the [estate tax estimator](/tools/state-death-tax-checker).
 
 ## How we can help
 

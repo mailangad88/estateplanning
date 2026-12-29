@@ -66,9 +66,9 @@ Collect these before you file, because the clock matters and caseworkers rarely 
 6. **Legal documents.** Power of attorney, trust documents, any recent will, and a marriage certificate if there is a spouse.
 7. **Medical documentation.** The doctor's statement of need or the state's functional assessment, which shows your parent needs nursing home level of care.
 
-The look-back review is the part that takes time. Most states review five years, or 60 months, of statements, and a few handle it differently. You can read how this works in our guide to the [Medicaid look-back period](/learn/elder-care/medicaid-look-back-period), and our [look-back date tool](/tools/medicaid-lookback-date) will count back from the date you plan to apply.
+The look-back review is the part that takes time. Most states review five years, or 60 months, of statements, and a few handle it differently. You can read how this works in our guide to the [Medicaid look-back period](/learn/elder-care/medicaid-look-back-period), and our [look-back date tool](/tools/medicaid-savings-runway#look-back) will count back from the date you plan to apply.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## How do you actually submit the application?
 

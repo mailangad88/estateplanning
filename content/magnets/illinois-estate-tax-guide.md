@@ -16,7 +16,6 @@ sequence: B
 related:
   - guides/estate-and-inheritance-taxes
   - tools/state-death-tax-checker
-  - tools/estate-tax-estimator
   - learn/trusts/revocable-living-trust
 diagram: EstateTaxThresholds
 answers:

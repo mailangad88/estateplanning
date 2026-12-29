@@ -65,7 +65,7 @@ Two other taxes catch smaller estates by surprise.
 
 Larger estates have real tools: lifetime gifts, certain irrevocable trusts, charitable giving. Those are deliberate strategies with trade-offs, not features that come with a will. Our guide on [whether a trust avoids taxes](/learn/trusts/does-a-trust-avoid-taxes) goes into the detail.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## Does an estate plan protect assets from creditors?
 

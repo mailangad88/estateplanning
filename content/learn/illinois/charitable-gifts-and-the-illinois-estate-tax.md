@@ -58,7 +58,7 @@ Take Helen, 79, a widow in Peoria with a $5 million estate and three children. W
 
 The $1 million gift costs Helen's children about $714,000. The state would have taken $285,714 of that anyway. The $2 million row shows the limit: once the estate is at the line, extra giving costs the family dollar for dollar. The figures are our arithmetic, so run the Attorney General's calculator before deciding.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## Which kinds of gifts work?
 
@@ -92,7 +92,7 @@ Married couples add a layer. Gifts to a spouse can qualify for the marital deduc
 
 The percentages change. For an estate of $7 million, the Illinois tax is about $565,600, and the next dollar is taxed at about 11 cents or so, not 28.6 cents. A $1 million charitable gift still reduces the tax by roughly $110,000, but the gift now costs the family about $890,000 after tax. That may still be a good choice if the family wants to give, but it is no longer a bargain.
 
-The most useful moment for charity as a tax tool is an estate between $4 million and about $5.3 million. Above that, giving is mainly about values, not savings. Below $4 million, there is no Illinois estate tax to reduce. Run the numbers for your own size using the [estate tax estimator](/tools/estate-tax-estimator), and compare with the worked cases in [Illinois estate tax worked examples](/learn/illinois/illinois-estate-tax-worked-examples).
+The most useful moment for charity as a tax tool is an estate between $4 million and about $5.3 million. Above that, giving is mainly about values, not savings. Below $4 million, there is no Illinois estate tax to reduce. Run the numbers for your own size using the [estate tax estimator](/tools/state-death-tax-checker), and compare with the worked cases in [Illinois estate tax worked examples](/learn/illinois/illinois-estate-tax-worked-examples).
 
 ## How we can help
 

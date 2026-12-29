@@ -1,6 +1,8 @@
 ---
 term: "Revocable trust"
 short: "A revocable trust is a trust you can change, amend, or cancel at any time while you are alive and have capacity."
+seoTitle: "What is a revocable trust? Meaning, how it works, an example"
+seoDescription: "A revocable trust is one you can change or cancel any time while you are alive and able. See how it works, why people use one, and a short example."
 also: ["Revocable living trust", "Grantor trust"]
 seeAlso: ["living-trust", "irrevocable-trust", "funding"]
 related: ["trusts/revocable-living-trust", "trusts/does-a-trust-avoid-taxes", "trusts/will-vs-trust"]

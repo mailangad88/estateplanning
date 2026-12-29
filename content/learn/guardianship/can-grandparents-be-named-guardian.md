@@ -85,7 +85,7 @@ The guardian is responsible for the child's care. The money is a separate questi
 | Monthly stipend in the trust | Pays a set amount to the guardian for the child's costs |
 | Savings or a 529 plan | Covers college and education costs |
 
-Parents often pick a different person as trustee, such as a sibling or a bank, so the grandparent does not have to ask the court for money or justify every purchase. We explain the split in [guardian vs. trustee](/learn/guardianship/guardian-vs-trustee), and the trust options in [trusts for children](/learn/trusts/trusts-for-children). The [guardian fund calculator](/tools/guardian-fund-calculator) can help you estimate how much coverage the children might need.
+Parents often pick a different person as trustee, such as a sibling or a bank, so the grandparent does not have to ask the court for money or justify every purchase. We explain the split in [guardian vs. trustee](/learn/guardianship/guardian-vs-trustee), and the trust options in [trusts for children](/learn/trusts/trusts-for-children). The [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) can help you estimate how much coverage the children might need.
 
 ## How do you name a grandparent?
 

@@ -70,7 +70,7 @@ Medicare does not pay for most long-term custodial care. Families pay from savin
 | Hybrid life or annuity with LTC rider | Death benefit if care is not used | What does it cost versus separate policies? |
 | Medicaid | Needs-based, with look-back rules | Are there transfers we should not make? |
 
-Use the [Medicaid look-back date tool](/tools/medicaid-lookback-date) before giving away assets. See [Medicaid and long-term care planning](/learn/elder-care/medicaid-planning).
+Use the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) before giving away assets. See [Medicaid and long-term care planning](/learn/elder-care/medicaid-planning).
 
 ## Retirement accounts and beneficiaries
 

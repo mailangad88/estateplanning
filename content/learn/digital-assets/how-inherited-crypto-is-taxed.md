@@ -68,7 +68,7 @@ Inherited property is also generally treated as held for more than one year, so 
 
 Priya's father paid $3,000 for his Bitcoin. On the date he died it was worth $48,000. Her basis is $48,000. If she sells at $50,000, her gain is $2,000, not $47,000. That one fact changes the decision about whether to keep or sell.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## How does the executor value crypto on the date of death?
 

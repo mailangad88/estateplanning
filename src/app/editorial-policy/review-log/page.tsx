@@ -50,7 +50,7 @@ export default function ReviewLog() {
 
       <h2>Attorney sign-offs</h2>
       {REVIEW_SIGNOFFS.length === 0 ? (
-        <p>No pages have been signed off by {firm.publishAttorneyName ? firm.attorneyName : "the reviewing attorney"} yet. Every page below shows &quot;Draft pending attorney review&quot; until it is.</p>
+        <p>No pages have been signed off by {firm.publishAttorneyName ? firm.attorneyName : "the reviewing attorney"} yet. Until then, every page below says only &quot;Written by our editorial team&quot;, with no review line.</p>
       ) : (
         <ul>
           {REVIEW_SIGNOFFS.map((s) => (
@@ -79,7 +79,7 @@ export default function ReviewLog() {
               <td>
                 <Link href={r.path}>{r.title}</Link>
               </td>
-              <td>{r.reviewed ? "Reviewed" : "Draft pending attorney review"}</td>
+              <td>{r.reviewed ? "Reviewed" : "Not yet reviewed"}</td>
               <td>{r.updated}</td>
             </tr>
           ))}

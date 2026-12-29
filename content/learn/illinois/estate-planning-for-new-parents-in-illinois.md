@@ -129,7 +129,7 @@ This is an invented example. Andre and Mei live in Evanston with a four-month-ol
 
 Andre's policy still names his brother from before the marriage, and Mei's names "my children" as contingent beneficiary. If both died, Lila's share would need a court guardian of the estate and would be hers outright at 18.
 
-They choose Mei's sister in Naperville as guardian and Andre's close friend as backup, and they ask both. They sign health care powers of attorney that weekend, naming each other first and Mei's sister second, and a short-term guardian paper naming the sister. Three weeks later each signs a will naming the same guardians and creating a trust for Lila, with Andre's cousin, an accountant, as trustee and distributions at 25 and 30. They then change both policies and the 401(k) contingent line to the trust. They used the [guardian fund calculator](/tools/guardian-fund-calculator) to check the insurance amount.
+They choose Mei's sister in Naperville as guardian and Andre's close friend as backup, and they ask both. They sign health care powers of attorney that weekend, naming each other first and Mei's sister second, and a short-term guardian paper naming the sister. Three weeks later each signs a will naming the same guardians and creating a trust for Lila, with Andre's cousin, an accountant, as trustee and distributions at 25 and 30. They then change both policies and the 401(k) contingent line to the trust. They used the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) to check the insurance amount.
 
 ## How we can help
 

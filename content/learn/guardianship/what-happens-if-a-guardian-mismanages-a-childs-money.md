@@ -107,7 +107,7 @@ Do not give a guardian control of the money by default. Three structures work we
 - **Use a trust inside your will or a living trust.** A [testamentary trust for minor children](/learn/guardianship/testamentary-trust-for-minor-children) puts the funds under a trustee's rules until the child reaches the ages you pick.
 - **Add safeguards.** Require annual statements to a second person, such as a relative or the guardian, allow payments only to providers for education and medical costs, and give the trustee a written way to pay the guardian a monthly housing amount for the child.
 
-If you cannot afford a trust, a UTMA account still has a custodian who answers for the money, but with fewer controls. See [UTMA versus a trust](/learn/guardianship/utma-account-vs-trust-for-a-minor-child). Use the [guardian fund calculator](/tools/guardian-fund-calculator) to estimate how much a child's care will cost.
+If you cannot afford a trust, a UTMA account still has a custodian who answers for the money, but with fewer controls. See [UTMA versus a trust](/learn/guardianship/utma-account-vs-trust-for-a-minor-child). Use the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) to estimate how much a child's care will cost.
 
 ## How we can help
 

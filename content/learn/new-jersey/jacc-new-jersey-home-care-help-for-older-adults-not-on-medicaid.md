@@ -96,7 +96,7 @@ Private options sit alongside these programs. [Long-term care insurance](/learn/
 JACC is a bridge, not a plan. Used well, it keeps you at home and slows the drain on savings while you decide what comes next. The mistakes our attorneys see are these:
 
 - **Treating JACC as the Medicaid plan.** JACC does not pay for nursing home care. If needs rise past what home care can cover, you will probably need MLTSS, and that brings the $2,000 resource test, the Qualified Income Trust question and the five-year look-back.
-- **Giving money away to get under $40,000.** The look-back applies to Medicaid, and gifts made now can still create a penalty period later. Our article on the [look-back period](/learn/elder-care/medicaid-look-back-period) explains it, and the [look-back date tool](/tools/medicaid-lookback-date) helps you count.
+- **Giving money away to get under $40,000.** The look-back applies to Medicaid, and gifts made now can still create a penalty period later. Our article on the [look-back period](/learn/elder-care/medicaid-look-back-period) explains it, and the [look-back date tool](/tools/medicaid-savings-runway#look-back) helps you count.
 - **Spending down without a plan.** Paying a daughter back "for all she has done" looks like a transfer to a caseworker unless there is a written agreement and a fair rate.
 - **Waiting for a crisis.** If the person is on JACC and then falls and needs a facility, the move to Medicaid happens fast, with little time to arrange anything.
 

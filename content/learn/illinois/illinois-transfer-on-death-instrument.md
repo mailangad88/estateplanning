@@ -93,6 +93,8 @@ Own a condo or co-op? Read [what happens to a Chicago condo or co-op when the ow
 
 Thinking of putting a child on the deed instead? Read [should I add my child to my deed in Illinois](/learn/illinois/should-i-add-my-child-to-my-deed-illinois) first.
 
+Farm owners face added questions about tenants, crops and how the land is titled. The page on [using a transfer on death instrument for farmland](/learn/illinois/can-you-use-a-transfer-on-death-instrument-for-farmland-in-illinois) walks through them.
+
 ## How we can help
 
 Our attorneys can help you decide between a TODI, a living trust, and a will, and prepare and record the documents. The [plan finder](/plan-finder) is a good place to start, or you can book a consultation. See our [Illinois estate planning page](/estate-planning/illinois) for more.

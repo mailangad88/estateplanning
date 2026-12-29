@@ -18,7 +18,7 @@ related:
   - guides/guardianship-for-minor-children
   - life-events/new-baby
   - learn/trusts/choosing-a-trustee
-  - tools/guardian-fund-calculator
+  - tools/life-insurance-needs
 diagram: MoneyForMinors
 answers:
   - "Do I need a trust if I have minor children?"
@@ -41,7 +41,7 @@ updated: "2026-10-06"
 
 ## Why a trust and not just a guardian
 
-A guardian cares for the child. A trustee manages the money. They can be the same person or two different people. Splitting the roles lets a loving relative focus on parenting while a careful money manager handles accounts. It also adds a check against waste. Use the [guardian fund calculator](/tools/guardian-fund-calculator) to estimate how much your family may need.
+A guardian cares for the child. A trustee manages the money. They can be the same person or two different people. Splitting the roles lets a loving relative focus on parenting while a careful money manager handles accounts. It also adds a check against waste. Use the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) to estimate how much your family may need.
 
 ## Decision 1: When should children receive money?
 

@@ -12,7 +12,7 @@ import { faqsFor } from "@/lib/page-faqs";
 import JsonLd from "@/components/JsonLd";
 import { PageHero } from "@/components/page-hero";
 import PageMeta from "@/components/PageMeta";
-import { fees as firmFees, firm, packages, servedStates } from "@/config/firm";
+import { fees as firmFees, firm, packages, servedStates, CONSULT_CTA } from "@/config/firm";
 import { countyForCity, getCities, getClusters, getPillar, getStateGuide, isClusterServed } from "@/lib/library";
 import { breadcrumbSchema, cityServiceSchema, graph } from "@/lib/schema";
 
@@ -112,7 +112,7 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
             {fees && (
               <tr><th scope="row">Clerk&apos;s fee to open an estate</th><td>${fees.estate} (schedule effective {fees.effective}; confirm with the clerk)</td></tr>
             )}
-            <tr><th scope="row">Talk to an attorney</th><td><Link href={`/book?from=city-${c.slug}`}>Book a consult</Link></td></tr>
+            <tr><th scope="row">Talk to an attorney</th><td><Link href={`/book?from=city-${c.slug}`}>{CONSULT_CTA}</Link></td></tr>
           </tbody>
         </table>
       </div>

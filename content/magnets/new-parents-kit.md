@@ -17,7 +17,7 @@ related:
   - guides/guardianship-for-minor-children
   - learn/guardianship/leaving-money-to-minors
   - life-events/new-baby
-  - tools/guardian-fund-calculator
+  - tools/life-insurance-needs
 answers:
   - "What are the five documents new parents should have?"
   - "Should new parents get a trust or just a will?"
@@ -99,7 +99,7 @@ Your split will look different. The point is that the roles are separate and the
 - **What the money should cover first (housing, health, school):** ______________________
 - **Rough amount a guardian might need per year:** ______________________
 
-The [guardian fund calculator](/tools/guardian-fund-calculator) gives a rough starting number.
+The [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) gives a rough starting number.
 
 ## Part 3: Emergency info sheet for babysitters
 
@@ -153,4 +153,4 @@ A letter of wishes is generally not legally binding, but it gives a guardian a v
 
 ## Next step
 
-Read [Guardianship for Minor Children](/guides/guardianship-for-minor-children) for how courts decide, then use the [guardian fund calculator](/tools/guardian-fund-calculator). If you are ready to talk through your options with an attorney, start at [/plan-finder](/plan-finder).
+Read [Guardianship for Minor Children](/guides/guardianship-for-minor-children) for how courts decide, then use the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund). If you are ready to talk through your options with an attorney, start at [/plan-finder](/plan-finder).

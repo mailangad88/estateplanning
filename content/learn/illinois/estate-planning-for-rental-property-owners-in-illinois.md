@@ -111,9 +111,9 @@ Heirs who sell soon after a death usually owe little tax on the gain because of 
 
 Yes. Illinois taxes estates over $4,000,000 of gross estate plus adjusted taxable gifts, and spouses cannot share an unused exclusion, according to our [Illinois estate tax](/learn/illinois/illinois-estate-tax) page. The federal exclusion is $15 million per person in 2026, so most landlords owe nothing federally. Buildings count at full date-of-death value whether you hold them directly, through an LLC or in a revocable trust, and a living trust alone does not lower the tax.
 
-The tax rises steeply just over the line. The Attorney General's own example, cited on that page, puts the Illinois tax on a $5,000,000 Illinois estate at $285,714. Married landlords often use a credit shelter trust at the first death so both $4 million exclusions count. The [estate tax estimator](/tools/estate-tax-estimator) gives a rough first number.
+The tax rises steeply just over the line. The Attorney General's own example, cited on that page, puts the Illinois tax on a $5,000,000 Illinois estate at $285,714. Married landlords often use a credit shelter trust at the first death so both $4 million exclusions count. The [estate tax estimator](/tools/state-death-tax-checker) gives a rough first number.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## Example: Henry's three kinds of rental
 

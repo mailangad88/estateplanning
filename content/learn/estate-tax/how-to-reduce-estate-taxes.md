@@ -52,7 +52,7 @@ Then compare the total with the right yardstick.
 
 Try the estate tax estimator below before you decide anything, or read how the tax is figured in [the federal estate tax exemption](/learn/estate-tax/federal-estate-tax-exemption).
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## Which deductions lower the taxable estate?
 

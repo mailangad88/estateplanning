@@ -15,7 +15,7 @@ tag: ltc_planning_primer
 sequence: B
 related:
   - learn/elder-care/medicaid-planning
-  - tools/medicaid-lookback-date
+  - tools/medicaid-savings-runway
   - life-events/caring-for-aging-parents
   - life-events/retirement
 answers:
@@ -56,7 +56,7 @@ Medicare is limited for long-term custodial care. It generally covers medical ca
 
 ### Medicaid
 
-Medicaid does pay for long-term care for people who qualify, but eligibility has strict asset and income rules, and they vary by state. Spouses living at home often have special protections. Most states look back at asset transfers for a period before an application. As of 2026, the federal look-back period is 60 months <!-- verify --> in most states, and California differs. Gifts or transfers made during the look-back period can cause a penalty period during which Medicaid will not pay. Use the [Medicaid look-back date tool](/tools/medicaid-lookback-date) for a general estimate.
+Medicaid does pay for long-term care for people who qualify, but eligibility has strict asset and income rules, and they vary by state. Spouses living at home often have special protections. Most states look back at asset transfers for a period before an application. As of 2026, the federal look-back period is 60 months <!-- verify --> in most states, and California differs. Gifts or transfers made during the look-back period can cause a penalty period during which Medicaid will not pay. Use the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) for a general estimate.
 
 Medicaid may also be able to recover costs from an estate after death in many states. Ask an elder law attorney about rules in your state.
 
@@ -156,4 +156,4 @@ Fill in a monthly figure for each line. Add rows as needed.
 
 ## Next step
 
-Read the [Medicaid and long-term care planning guide](/learn/elder-care/medicaid-planning) and try the [Medicaid look-back date tool](/tools/medicaid-lookback-date). To talk it through, book a consult at [/plan-finder](/plan-finder).
+Read the [Medicaid and long-term care planning guide](/learn/elder-care/medicaid-planning) and try the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back). To talk it through, book a consult at [/plan-finder](/plan-finder).

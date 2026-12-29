@@ -5,14 +5,14 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { track } from "@/components/capture";
 import { useTrackingNumber } from "@/components/TrackedPhone";
-import { firm } from "@/config/firm";
+import { CONSULT_CTA, firm } from "@/config/firm";
 import { bookHref, fromForPath, topicForPath } from "@/lib/book";
 import { useVariant } from "@/lib/experiments";
 import { offerForPath } from "@/config/booking-offers";
 
 /** Label for the booking button under the `book_cta_copy` test. */
 export function useBookLabel(): string {
-  return useVariant("book_cta_copy") === "see_times" ? "See open times" : "Book a consult";
+  return useVariant("book_cta_copy") === "see_times" ? "See open times" : CONSULT_CTA;
 }
 
 /** Fires `cta_view` once when the element is half on screen, so click-through can be read per placement. */
@@ -87,7 +87,8 @@ export default function BookCta({
     );
   }
 
-  const book = <Link key="book" className={order === "book_first" ? "button" : "button secondary"} href={href}>{label}</Link>;
+  // Without the plan finder the booking button is the only main action, so it always gets the solid style.
+  const book = <Link key="book" className={order === "book_first" || !showPlanFinder ? "button" : "button secondary"} href={href}>{label}</Link>;
   const finder = showPlanFinder ? (
     <Link key="finder" className={order === "book_first" ? "button secondary" : "button"} href="/plan-finder">
       {order === "book_first" ? "Not sure yet? 2-minute plan finder" : "Start the plan finder"}

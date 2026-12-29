@@ -67,7 +67,7 @@ This example is for illustration only and ignores prior taxable gifts, deduction
 | No clause, state follows apportionment | Same as the second row, by state statute |
 | No clause, state charges the residue | Residue pays; a specific gift to a friend arrives untaxed |
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 The tax can also change the size of a charitable gift. A residue split between children and a charity, with taxes charged to the residue, can cause a formula problem that shrinks the charity's share and increases the tax. That circular calculation is a reason for an attorney to draft the clause.
 

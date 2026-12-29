@@ -85,8 +85,8 @@ function loadMagnets(): MagnetMeta[] {
     }
   }
   const metas = files.map(({ slug, raw }) => {
-    const d = matter(raw).data as Record<string, string>;
-    return { slug, title: d.title, promise: d.promise, format: d.format, category: d.category, sequence: d.sequence } as MagnetMeta;
+    const d = matter(raw).data as Record<string, unknown>;
+    return { slug, title: d.title, promise: d.promise, format: d.format, category: d.category, sequence: d.sequence, benefits: d.benefits, pages: d.pages } as MagnetMeta;
   });
   // Hand-made covers always export, even if their file is missing.
   for (const m of magnets) if (!metas.some((x) => x.slug === m.slug)) metas.push({ slug: m.slug, title: m.title, format: "guide", category: "basics" });

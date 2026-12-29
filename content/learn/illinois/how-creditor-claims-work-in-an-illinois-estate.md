@@ -110,6 +110,8 @@ For a broader walk through the job, the [executor duties guide](/learn/after-a-d
 
 <!-- visual: tool slug=executor-workload -->
 
+A lawsuit against the person who died follows separate deadlines from an estate claim. The page on [suing someone who has died in Illinois](/learn/illinois/can-you-sue-someone-who-has-died-in-illinois) covers the special representative and the liability insurance limit.
+
 ## How we can help
 
 Claims are where a quiet estate turns into a disputed one. Our attorneys can read a disputed claim, draft a disallowance notice with the right deadline, and tell you when an estate is short enough that payment order matters. Use the [plan finder](/plan-finder) or book a consultation to talk it through.

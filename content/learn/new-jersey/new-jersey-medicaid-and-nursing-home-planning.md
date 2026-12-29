@@ -66,7 +66,7 @@ The state reviews your income and resources for five years before your first MLT
 
 The length of the penalty comes from a divisor. DMAHS announced that, effective April 1, 2026, the divisor is $420.67 (up from $402.74). The days of penalty equal the value of the transferred asset divided by the divisor, rounded down, and the clock starts when you would otherwise be eligible. So a $42,067 gift produces a 100-day penalty. A gift of $100,000 produces 237 days.
 
-Two points follow from that. First, a gift to a child does not become safe because it was small, because the penalty is a straight division. Second, the clock does not start on the date of the gift. It starts only once you are in care and otherwise qualified, which is why gifting while still healthy is a different conversation than gifting from a hospital bed. Our national article on the [look-back period](/learn/elder-care/medicaid-look-back-period) goes through exempt transfers, and the [look-back date tool](/tools/medicaid-lookback-date) helps you count back five years.
+Two points follow from that. First, a gift to a child does not become safe because it was small, because the penalty is a straight division. Second, the clock does not start on the date of the gift. It starts only once you are in care and otherwise qualified, which is why gifting while still healthy is a different conversation than gifting from a hospital bed. Our national article on the [look-back period](/learn/elder-care/medicaid-look-back-period) goes through exempt transfers, and the [look-back date tool](/tools/medicaid-savings-runway#look-back) helps you count back five years.
 
 ## How does New Jersey count a married couple?
 

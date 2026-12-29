@@ -78,9 +78,9 @@ Compare the tax at stake with the total cost of the plan, then ask whether there
 
 Here is an invented example. Dana, a widow in Illinois, has an estate of $17 million and no unused exclusion from her late husband. The federal exclusion is $15 million, so the exposed amount is $2 million, and the tax at 40 percent is $800,000 before any planning. Illinois adds its own estate tax, since its exclusion is $4 million. If planning cost $25,000 (a made-up figure) and reduced the exposed amount by half, the saving would dwarf the fee. If Dana's estate were $6 million, federal planning would save nothing, because no federal tax is due, and the question would be Illinois, where the answer turns on how much a trust and a marital deduction strategy can shelter.
 
-The mirror case is the family at $2 million that is sold a trust for tax reasons. Federal tax does not apply, and the Illinois estate tax does not either, since the estate is well under the $4 million threshold. These families can have good reasons to use a trust, but "estate tax" is not one of them. Our article on [planning near the exemption](/learn/estate-tax/estate-tax-planning-when-you-are-near-the-exemption) helps you judge where you fall, and the [estate tax estimator](/tools/estate-tax-estimator) shows rough exposure in a couple of minutes.
+The mirror case is the family at $2 million that is sold a trust for tax reasons. Federal tax does not apply, and the Illinois estate tax does not either, since the estate is well under the $4 million threshold. These families can have good reasons to use a trust, but "estate tax" is not one of them. Our article on [planning near the exemption](/learn/estate-tax/estate-tax-planning-when-you-are-near-the-exemption) helps you judge where you fall, and the [estate tax estimator](/tools/state-death-tax-checker) shows rough exposure in a couple of minutes.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What is the cost of not planning?
 

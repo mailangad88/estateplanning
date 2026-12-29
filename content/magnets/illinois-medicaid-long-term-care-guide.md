@@ -15,9 +15,8 @@ tag: il_medicaid_ltc_guide
 sequence: B
 related:
   - learn/elder-care/medicaid-planning
-  - tools/medicaid-lookback-date
-  - life-events/caring-for-aging-parents
   - tools/medicaid-savings-runway
+  - life-events/caring-for-aging-parents
   - learn/beneficiary-designations/payable-on-death-and-transfer-on-death-accounts
 diagram: MedicaidLookback
 answers:
@@ -64,7 +63,7 @@ HFS has also said certain farmland and homestead property can qualify as non-cou
 
 When you apply, Illinois reviews transfers for the previous 60 months. The rules were extended from three to five years in 2012. A gift or a sale below fair market value can create a penalty period, a stretch of time when Medicaid will not pay for nursing home care. In Illinois the penalty starts on the later of the transfer date or the date the person enters a nursing home and is otherwise eligible. To end a penalty, all assets transferred for less than fair market value must be returned.
 
-Use the [Medicaid look-back date tool](/tools/medicaid-lookback-date) to see which dates matter.
+Use the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) to see which dates matter.
 
 Common problems:
 

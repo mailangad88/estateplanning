@@ -44,13 +44,13 @@ It is not a will. The law treats it as a nontestamentary transfer, so it does no
 
 ## Who it fits
 
-The Act covers residential real estate, which it defines as:
+For an owner who dies on or after January 1, 2022, the Act covers Illinois real property generally, including farmland and commercial buildings (755 ILCS 27/10, as amended by P.A. 102-68). Before that date it covered only residential real estate:
 
 - A building with one to four residential units
 - A single condominium unit
 - An agricultural tract of 40 acres or less with a single-family home
 
-A larger farm, commercial building or land with several uses may not qualify. Ask before you assume.
+Land held in a trust, an LLC or another entity is not owned by an individual, so it does not fit. Ask before you assume. The page on [using a transfer on death instrument for farmland](/learn/illinois/can-you-use-a-transfer-on-death-instrument-for-farmland-in-illinois) covers farms in more detail.
 
 | Often a good fit | Often worth a second look |
 |---|---|
@@ -133,7 +133,7 @@ The beneficiary can record a notice of death affidavit with the county recorder.
 
 ## When to talk to an attorney
 
-- Property is not a one-to-four unit home, a condo or a small farm
+- Property is held in a trust, an LLC or with other owners, or is a farm with tenants and leases
 - You own the home jointly or with a spouse and the title wording is unclear
 - A beneficiary is a minor, has a disability or receives public benefits
 - Medicaid or long-term care planning may be in your future

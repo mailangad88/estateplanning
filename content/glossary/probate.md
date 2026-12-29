@@ -1,6 +1,8 @@
 ---
 term: "Probate"
 short: "Probate is the court-supervised process of proving a will valid, paying a deceased person's debts, and transferring their remaining property to the people entitled to it."
+seoTitle: "What is probate? How it works, step by step, with an example"
+seoDescription: "Probate is the court process that proves a will, pays the debts and hands out what is left. See how it works, why it takes months, and a short example."
 also: ["Estate administration (court)"]
 seeAlso: ["probate-estate", "executor", "ancillary-probate"]
 related: ["probate", "probate/what-is-probate", "probate/how-long-does-probate-take"]

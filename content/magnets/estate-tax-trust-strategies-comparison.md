@@ -18,7 +18,7 @@ related:
   - guides/estate-and-inheritance-taxes
   - guides/irrevocable-trusts-explained
   - compare/revocable-vs-irrevocable-trust
-  - tools/estate-tax-estimator
+  - tools/state-death-tax-checker
 reviewed: false
 updated: "2026-10-06"
 answers:
@@ -133,4 +133,4 @@ Family members own interests in an entity that holds assets. Gifts of minority i
 
 ## Next step
 
-Estimate your exposure with the [estate tax estimator](/tools/estate-tax-estimator) and the [estate tax exposure worksheet](/free/estate-tax-planning-worksheet). You can also start at [our plan finder](/plan-finder).
+Estimate your exposure with the [estate tax estimator](/tools/state-death-tax-checker) and the [estate tax exposure worksheet](/free/estate-tax-planning-worksheet). You can also start at [our plan finder](/plan-finder).

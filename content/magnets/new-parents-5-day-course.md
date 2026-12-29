@@ -17,7 +17,7 @@ related:
   - guides/guardianship-for-minor-children
   - life-events/new-baby
   - learn/guardianship/leaving-money-to-minors
-  - tools/guardian-fund-calculator
+  - tools/life-insurance-needs
 answers:
   - "How much life insurance do new parents need?"
   - "Should I buy term life insurance when I have a baby?"
@@ -65,7 +65,7 @@ To get a rough number, think about what your children would need if your income 
 - Education, such as college or training
 - A cushion for the guardian, who may need a bigger car or home
 
-The [guardian fund calculator](/tools/guardian-fund-calculator) turns these into an estimate. It is a starting point for discussion, not a prediction.
+The [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) turns these into an estimate. It is a starting point for discussion, not a prediction.
 
 Choose a trustee carefully. This person can be your guardian, but separating the roles is common. Name a backup here too.
 
@@ -147,4 +147,4 @@ Do not worry about making the sheet perfect. A rough version in a shared note be
 
 ## Next step
 
-Read the [guardianship guide](/guides/guardianship-for-minor-children) or use the [guardian fund calculator](/tools/guardian-fund-calculator).
+Read the [guardianship guide](/guides/guardianship-for-minor-children) or use the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund).

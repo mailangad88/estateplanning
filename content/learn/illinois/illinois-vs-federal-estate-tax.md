@@ -97,7 +97,7 @@ Federal law taxes large lifetime gifts through the gift tax system and counts th
 
 ## Which one should your plan worry about?
 
-For most Illinois families with estates under $15 million, the answer is Illinois. That changes the plan. Trusts built around a $15 million number can overfund a shelter trust and create state tax at the first death. A will that fits the federal rules may still be too simple for Illinois. Using the [estate tax estimator](/tools/estate-tax-estimator) helps you see where you stand.
+For most Illinois families with estates under $15 million, the answer is Illinois. That changes the plan. Trusts built around a $15 million number can overfund a shelter trust and create state tax at the first death. A will that fits the federal rules may still be too simple for Illinois. Using the [estate tax estimator](/tools/state-death-tax-checker) helps you see where you stand.
 
 Families above $15 million need to plan for both taxes, and the deduction for state tax paid makes the two interact. That calls for a calculation run on real numbers.
 

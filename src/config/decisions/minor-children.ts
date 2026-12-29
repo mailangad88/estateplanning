@@ -281,7 +281,7 @@ export const MONEY_FOR_MINORS: DecisionGuide = {
     { href: "/learn/trusts/trusts-for-children", label: "Trusts for children" },
     { href: "/learn/guardianship/guardian-vs-trustee", label: "Guardian vs trustee" },
     { href: "/learn/beneficiary-designations/life-insurance-beneficiaries", label: "Life insurance beneficiaries" },
-    { href: "/tools/guardian-fund-calculator", label: "Guardian fund calculator" },
+    { href: "/tools/life-insurance-needs", label: "Guardian funding calculator" },
     { href: "/decide/types-of-trusts", label: "Types of trusts, and which one fits you" },
   ],
 };

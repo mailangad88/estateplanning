@@ -82,7 +82,7 @@ See [powers of attorney](/guides/powers-of-attorney) and [healthcare directives]
 - [ ] Learn how a Medicaid look-back works before any large gift or transfer
 - [ ] Write down medical wishes and share them with your agent and doctor
 
-Use the [Medicaid look-back date tool](/tools/medicaid-lookback-date) and see [caring for aging parents](/life-events/caring-for-aging-parents).
+Use the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) and see [caring for aging parents](/life-events/caring-for-aging-parents).
 
 ## Gifting on purpose
 

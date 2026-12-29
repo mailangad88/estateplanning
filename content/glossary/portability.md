@@ -1,6 +1,8 @@
 ---
 term: "Portability"
 short: "Portability lets a surviving spouse add the deceased spouse's unused federal estate tax exclusion to their own, if the estate files a timely estate tax return."
+seoTitle: "Estate tax portability: how a spouse keeps the unused exemption"
+seoDescription: "Portability lets a surviving spouse add the deceased spouse's unused federal estate tax exemption to their own, but only with a timely return. Example inside."
 also: ["Deceased spousal unused exclusion", "DSUE"]
 seeAlso: ["marital-deduction", "estate-tax", "qtip-trust"]
 related: ["estate-tax/portability-for-married-couples", "estate-tax/federal-estate-tax-exemption", "life-stages/estate-planning-after-spouse-dies"]

@@ -113,7 +113,7 @@ The Supreme Court's 2024 decision in a case about a company-owned life insurance
 5. **Tell your executor who the appraiser is.** Choose a person with a business valuation credential and experience in your industry.
 6. **Revisit the buy-sell price** with each appraisal.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 These steps feed directly into your [succession plan](/learn/business-owners/business-succession-planning), because the same numbers answer the question of what the business is worth and how it will be paid for.
 

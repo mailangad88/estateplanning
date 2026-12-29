@@ -55,7 +55,7 @@ This was a change made by the Deficit Reduction Act of 2005, and it explains mos
 
 That has a practical consequence. Someone who gifts and then has no way to pay private rates during the penalty has created a gap that someone else, usually the child who received the money, has to fill. Anyone considering a gift should map this gap first.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## What is half-a-loaf gifting?
 

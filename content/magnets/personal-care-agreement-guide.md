@@ -16,7 +16,7 @@ sequence: B
 related:
   - learn/elder-care/medicaid-planning
   - life-events/caring-for-aging-parents
-  - tools/medicaid-lookback-date
+  - tools/medicaid-savings-runway
   - guides/powers-of-attorney
 diagram: MedicaidLookback
 answers:
@@ -44,7 +44,7 @@ There are three common reasons families put this in writing.
 2. **Fairness.** One child often does most of the caregiving. Payment for that work, set in advance, can reduce resentment and the feeling that the parent's savings are being drained.
 3. **Records.** If a parent later lacks capacity, or if siblings question the arrangement, a clear contract and payment history help everyone.
 
-The [Medicaid look-back date tool](/tools/medicaid-lookback-date) can help you see how timing works.
+The [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) can help you see how timing works.
 
 ## What usually goes wrong
 

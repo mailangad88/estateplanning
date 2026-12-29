@@ -16,7 +16,7 @@ sequence: B
 related:
   - learn/elder-care/medicaid-planning
   - life-events/caring-for-aging-parents
-  - tools/medicaid-lookback-date
+  - tools/medicaid-savings-runway
   - guides/powers-of-attorney
 answers:
   - "Who qualifies for VA Aid and Attendance?"
@@ -130,7 +130,7 @@ Aid and Attendance may help pay for care, but it often does not cover the whole 
 
 ## Next step
 
-Estimate your Medicaid timing with the [look-back date tool](/tools/medicaid-lookback-date) and [book a consult through the plan finder](/plan-finder). Ask whether the attorney is VA accredited.
+Estimate your Medicaid timing with the [look-back date tool](/tools/medicaid-savings-runway#look-back) and [book a consult through the plan finder](/plan-finder). Ask whether the attorney is VA accredited.
 
 ## Sources
 

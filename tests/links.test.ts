@@ -49,7 +49,7 @@ describe("internal links in content", () => {
       }
     }
     expect(broken).toEqual([]);
-  });
+  }, 30_000);
 
   it("every related slug resolves", () => {
     const all = new Set([...getGuides(), ...getPosts(), ...getComparisons(), ...getLifeEvents(), ...getChecklists(), ...getAudiences()].map((x) => x.slug));

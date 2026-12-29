@@ -69,11 +69,11 @@ The rate is only an example. The result will vary with each heir's income. Check
 6. Sign the will or trust amendment with the usual formalities, and update beneficiary forms with each institution.
 7. Tell your executor and keep a copy of the charity's letter confirming its name.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## Does a charitable gift lower tax?
 
-It can. A bequest to a qualified charity reduces the taxable estate, which matters because Illinois taxes estates over $4 million (see [the Illinois estate tax](/learn/illinois/illinois-estate-tax)). The federal exclusion is $15 million per person in 2026, so most estates owe no federal tax. Use the [estate tax estimator](/tools/estate-tax-estimator) to see where you fall. A charitable gift does not change income tax in the year of death, except for the IRA effect above. Ask your tax adviser about the Illinois computation, because it follows its own rules.
+It can. A bequest to a qualified charity reduces the taxable estate, which matters because Illinois taxes estates over $4 million (see [the Illinois estate tax](/learn/illinois/illinois-estate-tax)). The federal exclusion is $15 million per person in 2026, so most estates owe no federal tax. Use the [estate tax estimator](/tools/state-death-tax-checker) to see where you fall. A charitable gift does not change income tax in the year of death, except for the IRA effect above. Ask your tax adviser about the Illinois computation, because it follows its own rules.
 
 ## What if the charity changes before you die?
 

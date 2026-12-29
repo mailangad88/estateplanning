@@ -16,7 +16,7 @@ sequence: B
 related:
   - learn/elder-care/medicaid-planning
   - life-events/caring-for-aging-parents
-  - tools/medicaid-lookback-date
+  - tools/medicaid-savings-runway
   - guides/powers-of-attorney
   - checklists/important-contacts-list
 answers:
@@ -90,7 +90,7 @@ Decisions about the house can have legal and tax consequences. Take your time be
 
 Long-term care is costly, and many families eventually look at Medicaid. Planning early can reduce difficult surprises. Planning too late can limit options.
 
-- [ ] Learn the **look-back period**, generally 60 months for most states (California differs). Use the [Medicaid look-back date tool](/tools/medicaid-lookback-date).
+- [ ] Learn the **look-back period**, generally 60 months for most states (California differs). Use the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back).
 - [ ] Make a list of **transfers or gifts** your parent made in the past five years, including to charities and family.
 - [ ] Ask whether any **exempt transfers** exist for your situation, such as transfers to a spouse or certain disabled children.
 - [ ] Ask about the **asset and income limits** in your state, which vary.

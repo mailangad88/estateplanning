@@ -113,9 +113,9 @@ Prepare now, while the person can still talk about it.
 - Pair it with a financial power of attorney and a [HIPAA authorization](/learn/healthcare-directives/hipaa-authorization).
 - Talk about what kind of facility they would accept, how far from family, and what they cannot stand.
 - Keep a short file with insurance cards, a medication list, and the name of the primary doctor.
-- Know in advance how care will be paid for. The [Medicaid look-back date tool](/tools/medicaid-lookback-date) helps when the timeline matters.
+- Know in advance how care will be paid for. The [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) helps when the timeline matters.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## How we can help
 

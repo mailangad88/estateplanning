@@ -97,7 +97,7 @@ Most families need the first and the last, and some need all four. If your child
 
 ## What do these papers mean for the rest of your plan?
 
-A short-term or standby paper is one piece of a plan, not the plan. A parent who is hurt may also need someone to handle money, which is a different document: see [Illinois power of attorney for property](/learn/illinois/illinois-power-of-attorney-for-property). A parent who will be unable to sign for medical decisions needs a health care agent, covered in [Illinois health care power of attorney](/learn/illinois/illinois-healthcare-power-of-attorney). If you are unsure how large a fund your guardian would need if the worst happened, the [guardian fund calculator](/tools/guardian-fund-calculator) gives a starting figure.
+A short-term or standby paper is one piece of a plan, not the plan. A parent who is hurt may also need someone to handle money, which is a different document: see [Illinois power of attorney for property](/learn/illinois/illinois-power-of-attorney-for-property). A parent who will be unable to sign for medical decisions needs a health care agent, covered in [Illinois health care power of attorney](/learn/illinois/illinois-healthcare-power-of-attorney). If you are unsure how large a fund your guardian would need if the worst happened, the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) gives a starting figure.
 
 And if you hold a will with a guardian clause from years ago, check that it still names someone who is willing, healthy and nearby. Of the three tools here, the will is the one that most often goes stale.
 

@@ -91,9 +91,9 @@ A sale to yourself at full price is not a gift, but it is still a conflict of in
 
 A sale at fair value usually does not create a transfer penalty, because your parent receives the money. That money then counts as your parent's asset, so it can delay eligibility until it is spent on care. A gift of the house, or a sale for less than it is worth, is a transfer for less than fair market value. Illinois looks back 60 months at those transfers when someone applies for long-term care Medicaid, and the penalty period generally begins when your parent is in a nursing home and otherwise eligible, according to our page on [Illinois Medicaid nursing home eligibility and planning](/learn/illinois/illinois-medicaid-nursing-home-eligibility-and-planning).
 
-That same page lists some transfers of the home as allowable, including to a spouse, a child under 21, a blind or disabled child, and certain siblings or caregiving children. Those exceptions are technical, and an agent still needs gift authority to use them. Gifting also has a tax cost: a house given during life generally keeps the parent's original cost basis, while a house inherited at death usually gets a step-up in basis. The [Medicaid look-back date tool](/tools/medicaid-lookback-date) shows how far back the review reaches.
+That same page lists some transfers of the home as allowable, including to a spouse, a child under 21, a blind or disabled child, and certain siblings or caregiving children. Those exceptions are technical, and an agent still needs gift authority to use them. Gifting also has a tax cost: a house given during life generally keeps the parent's original cost basis, while a house inherited at death usually gets a step-up in basis. The [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) shows how far back the review reaches.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## What if the house is in a trust or your parent has died?
 

@@ -72,7 +72,7 @@ When a closely held business or farm is a large share of the estate, federal law
 
 There are conditions. The business must be an active one, not just a pile of investments. The size threshold is set by statute, and the election must be made on a timely filed return. If the family sells most of the business during the payment period, the remaining installments can come due early. Our article on [how a business is valued for estate tax](/learn/business-owners/how-a-business-is-valued-for-estate-tax) explains why the valuation fight comes first, and [farm succession planning](/learn/business-owners/farm-succession-planning) covers the family side.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## Can the executor be personally liable?
 

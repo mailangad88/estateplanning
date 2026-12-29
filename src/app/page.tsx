@@ -1,22 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-import ProbateVsTrustAnimation from "@/components/ProbateVsTrustAnimation";
-import { firm, packages } from "@/config/firm";
+import { CONSULT_CTA, CONSULT_WITH, consult, firm, packages } from "@/config/firm";
 import { TOOLS } from "@/config/tools";
-import { videos } from "@/components/visuals/video/videos";
-import { getChecklists, getFaqs, getGuides, getLifeEvents, getPosts } from "@/lib/content";
-import { getClusters, getPillar, isClusterServed } from "@/lib/library";
-import { CardGrid, FaqList } from "@/components/ui";
+import { getFaqs } from "@/lib/content";
+import { FaqList } from "@/components/ui";
 import { EmailCapture } from "@/components/capture";
-import { MAGNET_FORMATS, getMagnets } from "@/lib/magnets";
-import { getQuizzes } from "@/lib/quizzes";
-import { HeroFamilyHome, SpotVideoCall } from "@/components/visuals";
+import { PhotoSlot } from "@/components/photo-slot";
 import { fullLibrary, lifeBoard } from "@/config/life-game";
 import { LifeGame } from "@/components/life-game";
-import { Band, FeatureCard, IconBadge, LifeCycle, SectionHead, Steps, TrustRow } from "@/components/landing";
-
-const FEATURED_GUIDES = ["how-to-make-a-will", "funding-your-trust", "guardianship-for-minor-children", "powers-of-attorney", "how-probate-works", "beneficiary-designations"];
+import { Band, SectionHead } from "@/components/landing";
 
 export const metadata: Metadata = {
   title: { absolute: `Estate planning attorney | ${firm.brandName}` },
@@ -24,192 +16,158 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-const FEATURED_VIDEOS = ["how-a-revocable-living-trust-works", "what-happens-if-you-die-without-a-will", "will-vs-trust-a-decision-tree", "executor-vs-trustee-vs-power-of-attorney", "guardianship-for-minor-children-how-courts-decide", "first-30-days-after-a-loved-one-dies"];
-
 const SITUATIONS = [
-  { href: "/wills", title: "I have no will or plan at all", description: "What a will does, and what it cannot do.", image: "/media/illustrations/HeroWills.webp" },
-  { href: "/living-trusts", title: "I own a home and have kids", description: "Whether a living trust helps, and when it does not.", image: "/media/illustrations/HeroFamilyHome.webp" },
+  { href: "/wills", title: "I have no will or plan at all", description: "What a will does, and what it cannot do." },
+  { href: "/living-trusts", title: "I own a home and have kids", description: "Whether a living trust helps, and when it does not." },
   { href: "/estate-planning-for-parents", title: "My parent is aging and I am worried", description: "The documents that matter first, and how to start the talk." },
   { href: "/probate", title: "Someone I love just died and I am the executor or heir", description: "What to do first, and what has a deadline." },
   { href: "/learn/basics/when-to-update-your-estate-plan", title: "I have a plan but it is old", description: "When a plan is worth reviewing." },
   { href: "/pricing", title: "I just want to know what this costs", description: "Flat fees, shown before you sign." },
 ];
 
-const TOOL_ICONS: Record<string, string> = { "plan-readiness-assessment": "BadgeCheck", "will-or-trust": "Scale", "probate-cost-estimator": "Receipt" };
+const DOCUMENTS = [
+  { href: "/wills", title: "A will", description: "Who gets what, and who raises your kids." },
+  { href: "/living-trusts", title: "A living trust", description: "Keeps your home out of probate court." },
+  { href: "/power-of-attorney", title: "A power of attorney", description: "Someone you trust handles the money if you cannot." },
+  { href: "/healthcare-directives", title: "Healthcare directives", description: "Your medical wishes, in writing." },
+];
 
 export default function Home() {
-  const guides = getGuides();
-  const featured = FEATURED_GUIDES.map((s) => guides.find((g) => g.slug === s)).filter((g) => g !== undefined);
   const faqs = getFaqs().filter((f) => f.category === "Getting started" || f.category === "Cost and process").slice(0, 6);
   const heroTools = ["plan-readiness-assessment", "will-or-trust", "probate-cost-estimator"].map((s) => TOOLS.find((t) => t.slug === s)).filter((t) => t !== undefined);
+  const digits = firm.phone.replace(/\D/g, "");
   return (
-    <>
+    <div className="plain-page">
       <Band className="hero-band" label="Introduction">
         <div className="hero-x">
           <div>
-            <h1>
-              Protect the people you love, <em>in plain English.</em>
-            </h1>
+            <h1>Wills and trusts for Illinois families, at a flat fee.</h1>
             <p className="lead">
-              Wills, living trusts and powers of attorney at flat fees, explained plainly. We match Illinois families with an estate planning attorney in our network.
+              Start with a free {consult.minutes}-minute phone or video call {CONSULT_WITH}, an Illinois estate planning attorney. Tell
+              us about your family and what you own, and you will know which documents you need by the end of the call.
             </p>
             <p className="cta-row">
-              <Link className="button large" href="/plan-finder">Find my plan in 2 minutes</Link>
-              <Link className="button secondary large" href="/tools/plan-readiness-assessment">Get my readiness score</Link>
+              <Link className="button large" href="/book?from=home-hero">{CONSULT_CTA}</Link>
+              <a className="plain-link" href={`tel:${digits}`}>or call {firm.phone}</a>
             </p>
-            <TrustRow
-              items={[
-                { icon: "Receipt", text: "Flat fee, quoted before you sign" },
-                { icon: "BadgeCheck", text: "Prepared by an estate planning attorney" },
-                { icon: "Lock", text: "Your answers stay confidential" },
-              ]}
-            />
+            <ul className="plain-facts">
+              <li>One flat fee, quoted in writing before you pay anything</li>
+              <li>Open {firm.officeHours.replace("Monday to Sunday", "every day")}</li>
+              <li>Office in St. Charles, Illinois</li>
+            </ul>
           </div>
-          <div className="art-wrap">
-            <div className="art-frame">
-              <HeroFamilyHome bare />
-            </div>
-            <p className="float-note float-note--a" aria-hidden="true">
-              <IconBadge name="Baby" tone="gold" size={18} /> Guardian named for the kids
-            </p>
-            <p className="float-note float-note--b" aria-hidden="true">
-              <IconBadge name="ShieldCheck" tone="sage" size={18} /> Home kept out of probate court
-            </p>
-          </div>
+          {/* PHOTO SLOT: the attorney's photo goes here once it exists (src/config/photos.ts). */}
+          <PhotoSlot
+            name="attorney"
+            className="hero-photo"
+            caption={consult.withName ? `${consult.withName}, who takes the free call` : undefined}
+            fallback={
+              <div className="call-card">
+                <p className="call-card__label">On the free call</p>
+                <ol>
+                  <li>You describe your family, your home and accounts, and what worries you.</li>
+                  <li>You hear which documents fit, and when a simple will is enough.</li>
+                  <li>If you want help, you get a flat-fee quote in writing. Nothing to sign on the call.</li>
+                </ol>
+                <p className="call-card__foot">{consult.minutes} minutes · phone or video · no cost</p>
+              </div>
+            }
+          />
         </div>
       </Band>
 
-      <Band label="Plans by life stage">
-        <SectionHead
-          kicker="Start where you are"
-          title="Your plan changes as your life does"
-          lead="Pick the stage closest to yours."
-          center
-        />
-        <LifeCycle />
-        <p className="cycle-more">
-          <Link href="/estate-planning-for" className="arrow-link">
-            Other situations: business owners, special needs, military, after a death <ArrowRight size={16} aria-hidden="true" />
-          </Link>
-        </p>
-      </Band>
-
-      <Band tone="sand" label="The life game" className="lgame-band">
-        <SectionHead
-          kicker="The life game"
-          title="What could go wrong if your plan waits?"
-          lead="Seven stages of life, one what-if at each. Plan for it or put it off, and watch your family's plan fill in."
-          center
-        />
-        <LifeGame squares={lifeBoard()} bookHref="/book?from=life-game" phone={firm.phone} next={{ label: "Find the right plan in two minutes", href: "/plan-finder" }} library={fullLibrary()} id="game-life" />
-        <p className="lgame-band__more">
-          <Link href="/my-plan" className="arrow-link">Ready for the real thing? Organize your family plan in one place <ArrowRight size={16} aria-hidden="true" /></Link>
-        </p>
-      </Band>
-
-      <Band label="What a plan includes">
-        <SectionHead kicker="What you get" title="Four documents do most of the work" center />
-        <CardGrid
-          media="art"
-          items={[
-            { href: "/wills", title: "A will", description: "Who gets what, and who raises your kids.", image: "/media/illustrations/HeroWills.webp" },
-            { href: "/living-trusts", title: "A living trust", description: "Keeps your home out of probate court.", image: "/media/illustrations/HeroTrusts.webp" },
-            { href: "/power-of-attorney", title: "A power of attorney", description: "Someone you trust handles the money.", image: "/media/illustrations/HeroPowersOfAttorney.webp" },
-            { href: "/healthcare-directives", title: "Healthcare directives", description: "Your medical wishes, in writing.", image: "/media/illustrations/SpotDocumentsSigned.webp" },
-          ]}
-        />
+      <Band label="Where people start">
+        <SectionHead title="What brings you here?" />
+        <ul className="plain-rows">
+          {SITUATIONS.map((s) => (
+            <li key={s.href}>
+              <Link href={s.href}><strong>{s.title}</strong><span>{s.description}</span></Link>
+            </li>
+          ))}
+        </ul>
         <p className="band-foot">
-          Helping after a death instead? See <Link href="/probate">probate</Link> and <Link href="/trust-administration">trust administration</Link>.
+          Other situations: <Link href="/estate-planning-for">young families, retirees, business owners, special needs</Link>.
         </p>
       </Band>
 
       <Band tone="sand" label="How it works">
         <div className="split">
           <div>
-            <SectionHead kicker="How it works" title="From first question to signed plan, in four steps" />
-            <Steps
-              vertical
-              steps={[
-                { title: "Answer a few questions", text: "About two minutes, online." },
-                { title: "Talk to our team", text: `We call you ${firm.responseTime} to book your consult.` },
-                { title: "Meet your attorney", text: "Get a recommendation and a flat-fee quote." },
-                { title: "Sign and you're done", text: "We guide the signing and the follow-through." },
-              ]}
-            />
-            <p className="cta-row" style={{ marginTop: 32 }}>
-              <Link href="/how-it-works" className="arrow-link">See what happens on the call <ArrowRight size={16} aria-hidden="true" /></Link>
-              <Link href="/about-the-attorney" className="arrow-link">About our attorney network <ArrowRight size={16} aria-hidden="true" /></Link>
-            </p>
+            <SectionHead title="How it works" />
+            <ol className="plain-steps">
+              <li><strong>Book the free call.</strong> Pick a time and answer a few short questions, or just phone us.</li>
+              <li><strong>Talk it through {CONSULT_WITH}.</strong> {consult.minutes} minutes on your family and what you own.</li>
+              <li><strong>Get a written quote.</strong> One flat fee for the plan that fits. You decide later, not on the call.</li>
+              <li><strong>Sign your documents.</strong> We walk you through signing and what to do with the originals.</li>
+            </ol>
+            <p><Link href="/how-it-works">More on what happens on the call</Link></p>
           </div>
-          <div className="art-frame">
-            <SpotVideoCall bare />
-          </div>
+          {/* PHOTO SLOT: the office or St. Charles (src/config/photos.ts). */}
+          <PhotoSlot
+            name="office"
+            fallback={
+              <div className="plain-aside">
+                <h3>Where we are</h3>
+                <p>{firm.officeAddress.replace("St Charles", "St. Charles")}</p>
+                <p>Most first calls happen by phone or video, so you do not need to come in.</p>
+                <p><a href={`tel:${digits}`}>{firm.phone}</a><br />{firm.officeHours}</p>
+              </div>
+            }
+          />
         </div>
       </Band>
 
-      <Band tone="brand" label="Free tools">
-        <SectionHead kicker="Free tools" title="Honest answers before you talk to anyone" lead="They tell you plainly when you do not need us." />
-        <div className="feature-grid">
-          {heroTools.map((t) => (
-            <FeatureCard key={t.slug} icon={TOOL_ICONS[t.slug] ?? "Check"} title={t.title} href={`/tools/${t.slug}`} cta="Try it">
-              {t.description}
-            </FeatureCard>
+      <Band label="What a plan includes">
+        <SectionHead title="Four documents do most of the work" />
+        <ul className="plain-cols">
+          {DOCUMENTS.map((d) => (
+            <li key={d.href}><Link href={d.href}>{d.title}</Link><p>{d.description}</p></li>
           ))}
-        </div>
-        <p style={{ marginTop: 28 }}>
-          <Link href="/tools">All {TOOLS.length} free tools</Link> · <Link href="/quizzes">{getQuizzes().length} two-minute quizzes</Link> · <Link href="/checklists">Printable checklists</Link> · <Link href="/my-plan">My family plan</Link>
+        </ul>
+        <p className="band-foot">
+          Helping after a death instead? See <Link href="/probate">probate</Link> and <Link href="/trust-administration">trust administration</Link>.
         </p>
       </Band>
 
-      <Band tone="sand" label="Pricing">
+      <Band tone="sand" label="The life game" className="lgame-band">
         <SectionHead
-          kicker="Flat fees"
-          title="Know the price before you start"
-          lead={<>Fees depend on your situation, and the final fee is in your engagement agreement before you pay anything. <Link href="/pricing">See our flat fees</Link>.</>}
+          title="What could go wrong if your plan waits?"
+          lead="Seven stages of life, one what-if at each. Choose to plan for it or put it off, and see what usually happens."
+        />
+        <LifeGame squares={lifeBoard()} bookHref="/book?from=life-game" phone={firm.phone} next={{ label: "Find the right plan in two minutes", href: "/plan-finder" }} library={fullLibrary()} id="game-life" />
+      </Band>
+
+      <Band label="Pricing">
+        <SectionHead
+          title="Flat fees, in writing before you pay"
+          lead={<>Most families fit one of these packages. The free call {CONSULT_WITH} tells you which one, or whether you need something simpler. <Link href="/pricing">Full pricing</Link>.</>}
         />
         <div className="tier-grid">
           {packages.map((p) => (
-            <div key={p.name} className={`tier${p.name === "Complete" ? " is-featured" : ""}`}>
+            <div key={p.name} className="tier">
               <h3>{p.name}</h3>
               <p>{p.for}</p>
               <ul>
                 {p.includes.slice(0, 4).map((i) => <li key={i}>{i}</li>)}
               </ul>
-              <Link className={`button${p.name === "Complete" ? "" : " secondary"}`} href="/pricing">See what is included</Link>
             </div>
           ))}
         </div>
+        <p className="cta-row" style={{ marginTop: 28 }}>
+          <Link className="button" href="/book?from=home-plans">{CONSULT_CTA}</Link>
+        </p>
       </Band>
 
-      <Band label="Probate or a trust">
-        <div className="split">
-          <div>
-            <SectionHead kicker="In ten seconds" title="Probate or a trust?" lead="A will usually goes through a court process called probate. A funded living trust usually does not." />
-            <div className="honest">
-              <IconBadge name="HandHeart" tone="sage" />
-              <div>
-                <h3>When you may not need an attorney</h3>
-                <p>
-                  People who are single, own very little, have no dependents, and have named beneficiaries on every account often
-                  manage with a simple will or beneficiary forms. If you are not sure, the plan finder will say so plainly.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div className="feature-card">
-            <ProbateVsTrustAnimation />
-          </div>
-        </div>
-      </Band>
-
-      <Band tone="clay" label="Free downloads">
-        <SectionHead kicker="Free downloads" title="Worksheets, kits and email courses" lead={<Link href="/free">See all {getMagnets().length} free resources</Link>} />
-        <CardGrid
-          items={["guardian-for-your-kids-worksheet", "estate-planning-checklist", "estate-plan-document-locator", "consult-prep-workbook", "new-parents-5-day-course", "executor-first-30-days-guide"]
-            .map((slug) => getMagnets().find((m) => m.slug === slug))
-            .filter((m) => m !== undefined)
-            .map((m) => ({ href: `/free/${m.slug}`, title: m.title, tag: `Free ${MAGNET_FORMATS[m.format].toLowerCase()}` }))}
-        />
+      <Band tone="sand" label="Free tools">
+        <SectionHead title="Not ready to talk yet?" lead="These free tools will tell you plainly when you do not need a lawyer." />
+        <ul className="plain-cols plain-cols--3">
+          {heroTools.map((t) => (
+            <li key={t.slug}><Link href={`/tools/${t.slug}`}>{t.title}</Link><p>{t.description}</p></li>
+          ))}
+        </ul>
+        <p className="band-foot">
+          <Link href="/tools">All free tools</Link> · <Link href="/free">Worksheets and kits</Link> · <Link href="/guides">Guides</Link> · <Link href="/videos">Videos</Link> · <Link href="/learn">The full library</Link>
+        </p>
         <EmailCapture
           kind="course"
           interest="7-day-course"
@@ -220,48 +178,10 @@ export default function Home() {
         />
       </Band>
 
-      <Band label="Watch">
-        <SectionHead kicker="Watch" title="Short videos, plain answers" lead={<Link href="/videos">All {videos.length} videos</Link>} />
-        <CardGrid items={FEATURED_VIDEOS.map((slug) => videos.find((v) => v.slug === slug)).filter((v) => v !== undefined).map((v) => ({ href: `/videos/${v.slug}`, title: v.title, tag: "Video" }))} />
-      </Band>
-
-      <Band tone="sky" label="Where people start">
-        <SectionHead kicker="Common starting points" title="Where most people start" />
-        <CardGrid media="art" items={SITUATIONS} />
-        <h3 className="band-subhead">Or start with a life event</h3>
-        <ul className="pill-row">
-          {getLifeEvents().map((l) => <li key={l.slug}><Link href={`/life-events/${l.slug}`}>{l.event}</Link></li>)}
-        </ul>
-      </Band>
-
-      <Band label="Learn">
-        <SectionHead
-          kicker="Learn at your own pace"
-          title="Most-read guides"
-          lead={<><Link href="/guides">All {guides.length} guides</Link> · <Link href="/blog">{getPosts().length} questions answered</Link> · <Link href="/compare">Comparisons</Link> · <Link href="/estate-planning">Rules by state</Link></>}
-        />
-        <CardGrid items={featured.map((g) => ({ href: `/guides/${g.slug}`, title: g.title, tag: `${g.readingMinutes} min read` }))} />
-        <h3 className="band-subhead">Browse by topic</h3>
-        <ul className="pill-row">
-          {getClusters()
-            .filter((c) => getPillar(c.slug) && isClusterServed(c.slug))
-            .map((c) => (
-              <li key={c.slug}><Link href={c.url}>{c.name}</Link></li>
-            ))}
-          <li><Link href="/learn">Everything in the library</Link></li>
-        </ul>
-        <h3 className="band-subhead">Quizzes and checklists</h3>
-        <ul className="pill-row">
-          {getQuizzes().slice(0, 4).map((q) => <li key={q.slug}><Link href={`/quizzes/${q.slug}`}>{q.title}</Link></li>)}
-          {getChecklists().slice(0, 4).map((c) => <li key={c.slug}><Link href={`/checklists/${c.slug}`}>{c.title}</Link></li>)}
-          <li><Link href="/explainers">Animated explainers</Link></li>
-        </ul>
-      </Band>
-
-      <Band tone="sand" label="Common questions" className="home-faq">
+      <Band label="Common questions" className="home-faq">
         <FaqList faqs={faqs} />
       </Band>
       {/* Client reviews go here once real clients leave them. Never use invented testimonials. */}
-    </>
+    </div>
   );
 }

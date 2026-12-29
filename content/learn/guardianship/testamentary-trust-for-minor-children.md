@@ -81,7 +81,7 @@ The last point is a common trap. Say Helena names her husband as beneficiary of 
 
 Name the trust, not the child. For life insurance, many attorneys suggest naming your spouse first and "the trustee of the testamentary trust established under my will" as contingent. Some insurers handle this poorly, so check their forms. For retirement accounts, a trust as beneficiary needs to be written so it qualifies for favorable payout rules, because most non-spouse beneficiaries must empty an inherited IRA within 10 years. Our article on [leaving money to minors](/learn/guardianship/leaving-money-to-minors) walks through the options, and our [life insurance needs tool](/tools/life-insurance-needs) can estimate how much coverage your children would need.
 
-<!-- visual: tool slug=guardian-fund-calculator -->
+<!-- visual: tool slug=life-insurance-needs -->
 
 ## What does a realistic plan look like?
 

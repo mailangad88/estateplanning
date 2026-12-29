@@ -32,7 +32,7 @@ related:
   - learn/guardianship/leaving-money-to-minors
   - guides/guardianship-for-minor-children
   - learn/trusts/revocable-living-trust
-  - tools/guardian-fund-calculator
+  - tools/life-insurance-needs
 reviewed: false
 updated: "2026-10-06"
 ---
@@ -151,4 +151,4 @@ Money handled by a court guardian is watched through reports. A guardian who mis
 
 ## Next step
 
-Read [leaving money to minors](/learn/guardianship/leaving-money-to-minors), or try the [guardian fund calculator](/tools/guardian-fund-calculator). To plan with an attorney, start at [plan finder](/plan-finder).
+Read [leaving money to minors](/learn/guardianship/leaving-money-to-minors), or try the [guardian fund calculator](/tools/life-insurance-needs#guardian-fund). To plan with an attorney, start at [plan finder](/plan-finder).

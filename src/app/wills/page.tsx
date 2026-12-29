@@ -17,5 +17,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <MoneyPage page={page} />;
+  return <MoneyPage page={page} plain />;
 }

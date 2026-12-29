@@ -1,6 +1,8 @@
 ---
 term: "Trustee"
 short: "A trustee is the person or institution that legally holds a trust's property and manages and distributes it according to the trust's terms, for the beneficiaries' benefit."
+seoTitle: "What is a trustee? Duties, who can serve, and an example"
+seoDescription: "A trustee holds and manages a trust's property for the beneficiaries, following the trust's rules. See what the job involves and a short real-life example."
 also: ["Co-trustee", "Corporate trustee"]
 seeAlso: ["successor-trustee", "fiduciary-duty", "trust"]
 related: ["trusts/choosing-a-trustee", "after-a-death/trust-administration", "after-a-death/can-an-executor-be-removed"]

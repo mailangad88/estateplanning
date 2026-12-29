@@ -76,7 +76,7 @@ Because you and the trust are treated as one person for income tax, the IRS has 
 
 Take Marcus, 66, who owns a distribution company worth $12 million that has doubled in value every eight years. He sells a minority stake to an IDGT for a note. If the company reaches $24 million, the growth on that stake belongs to his children's trust, not to his estate, and he never paid a tax on the sale itself. If the company flops, the note still needs to be paid by the trust, which is a risk for the trust and the children, not an extra tax for Marcus.
 
-<!-- visual: tool slug=estate-tax-estimator -->
+<!-- visual: tool slug=state-death-tax-checker -->
 
 ## What are the risks and trade-offs?
 

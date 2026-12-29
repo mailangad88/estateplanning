@@ -96,9 +96,9 @@ Consider Gail and Raymond in Naperville. They have three grandchildren, ages 4, 
 
 ## What about my own long-term care planning?
 
-Gifts leave your name. Illinois Medicaid reviews transfers in the 60 months before an application for long-term care coverage, and a gift to a grandchild or to a 529 account can be counted as a transfer. If you are healthy and the amounts are small, that is rarely a problem. If nursing home care is a real possibility within five years, talk to an attorney first. Our page on [Illinois Medicaid nursing home eligibility and planning](/learn/illinois/illinois-medicaid-nursing-home-eligibility-and-planning) explains the rule, and the [Medicaid look-back date tool](/tools/medicaid-lookback-date) shows your window.
+Gifts leave your name. Illinois Medicaid reviews transfers in the 60 months before an application for long-term care coverage, and a gift to a grandchild or to a 529 account can be counted as a transfer. If you are healthy and the amounts are small, that is rarely a problem. If nursing home care is a real possibility within five years, talk to an attorney first. Our page on [Illinois Medicaid nursing home eligibility and planning](/learn/illinois/illinois-medicaid-nursing-home-eligibility-and-planning) explains the rule, and the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) shows your window.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## What should grandparents do first?
 

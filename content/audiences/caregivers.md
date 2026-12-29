@@ -55,7 +55,7 @@ updated: "2026-11-26"
 - **The hospital wants a decision.** If your father cannot decide and no healthcare agent is named, state law sets a default order of who may decide, often spouse, then adult children. In Illinois the list is a guardian, spouse, adult children, parents, then adult siblings (755 ILCS 40/25). With three siblings who disagree, that default is where fights start.
 - **The house has to be sold to pay for care.** Without authority to sign, a sale waits for a court.
 - **You are paying bills from your own account.** Many caregivers do. Without a written agreement it can look like a gift to a Medicaid reviewer, and it can make siblings suspicious.
-- **A Medicaid look-back is coming.** Federal law sets a 60-month look-back at transfers when someone applies for nursing-home Medicaid (42 U.S.C. 1396p(c)), and Illinois uses it. Moving a house or an account to a child in a hurry can cause a penalty period. See [Medicaid and long-term care planning](/learn/elder-care/medicaid-planning) and the [look-back date calculator](/tools/medicaid-lookback-date).
+- **A Medicaid look-back is coming.** Federal law sets a 60-month look-back at transfers when someone applies for nursing-home Medicaid (42 U.S.C. 1396p(c)), and Illinois uses it. Moving a house or an account to a child in a hurry can cause a penalty period. See [Medicaid and long-term care planning](/learn/elder-care/medicaid-planning) and the [look-back date calculator](/tools/medicaid-savings-runway#look-back).
 
 If this is you, you are not behind. You are doing a hard job with partial paperwork.
 

@@ -1,6 +1,8 @@
 ---
 term: "Estate tax"
 short: "The estate tax is a federal tax on the value of a person's property at death above $15,000,000 in 2026, charged at up to 40 percent on the excess."
+seoTitle: "What is the estate tax? 2026 exemption, rate and an example"
+seoDescription: "The federal estate tax applies only above $15 million per person in 2026, at up to 40 percent on the excess. See who pays it, with a short example."
 also: ["Death tax", "Federal estate tax"]
 seeAlso: ["inheritance-tax", "portability", "annual-exclusion"]
 related: ["estate-tax/federal-estate-tax-exemption", "estate-tax/state-estate-and-inheritance-taxes", "estate-tax/portability-for-married-couples"]

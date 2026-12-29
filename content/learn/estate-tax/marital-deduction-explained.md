@@ -89,7 +89,7 @@ A couple with an estate comfortably under $15 million each can use the marital d
 
 One practical approach is a disclaimer plan. The survivor receives everything, but has nine months to disclaim, or refuse, part of it. The disclaimed share passes to a trust for the children or the family, using up the first spouse's exclusion. If the numbers look tight, the survivor disclaims. If not, the survivor keeps all. The article on [how to disclaim an inheritance](/learn/after-a-death/how-to-disclaim-an-inheritance) explains the rules for refusing property without it counting as a gift.
 
-If your estate is near the exemption, read our article on [planning when you are near the exemption](/learn/estate-tax/estate-tax-planning-when-you-are-near-the-exemption). You can also run your own numbers with the [estate tax estimator](/tools/estate-tax-estimator).
+If your estate is near the exemption, read our article on [planning when you are near the exemption](/learn/estate-tax/estate-tax-planning-when-you-are-near-the-exemption). You can also run your own numbers with the [estate tax estimator](/tools/state-death-tax-checker).
 
 ## What should you check this year?
 

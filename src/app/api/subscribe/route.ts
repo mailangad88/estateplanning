@@ -7,6 +7,9 @@ import { contactLeadRecord } from "@/server/contactLead";
 import { sendLeadAlert } from "@/server/leadAlert";
 import { getDb } from "@/server/runtime";
 import { ingestLead } from "@/server/services/leads";
+import { getMagnet } from "@/lib/magnets";
+import { sendMagnetDelivery } from "@/server/magnetDelivery";
+import { unsubscribeUrl } from "@/server/nurture/sender";
 
 export async function POST(request: Request) {
   let json: unknown;
@@ -49,10 +52,11 @@ export async function POST(request: Request) {
   // Every sign-up goes to the intake queue and the firm's alert inbox: call-backs and questions as contact
   // requests, guides, courses and reports as resource leads. Without a CRM webhook this is the only copy.
   let stored = false;
+  let personId: string | undefined;
   const lead = contactLeadRecord(input, record.id, now, consent, pageUrl);
   if (process.env.PORTAL_INGEST_LEADS === "true") {
     try {
-      await ingestLead(await getDb(), lead, now);
+      personId = (await ingestLead(await getDb(), lead, now)).personId;
       stored = true;
     } catch (err) {
       console.error("portal ingest failed", { id: record.id, error: err instanceof Error ? err.message : String(err) });
@@ -69,6 +73,19 @@ export async function POST(request: Request) {
 
   // Tell the firm right away (generic alert, no personal details). Never fails the request.
   await sendLeadAlert(lead);
+
+  // The opt-in promises "we will also email you a link": send it (only when MAGNET_DELIVERY_EMAIL=on).
+  const magnet = input.kind === "magnet" || input.kind === "course" ? getMagnet(input.interest.replace(/^magnet:/, "")) : undefined;
+  if (magnet) {
+    const base = process.env.APP_URL ?? process.env.NEXT_PUBLIC_SITE_URL ?? "https://familyfutureplanning.com";
+    let unsub: string | undefined;
+    try {
+      unsub = personId ? unsubscribeUrl(base, personId) : undefined;
+    } catch {
+      unsub = undefined;
+    }
+    await sendMagnetDelivery(magnet, input.email, { firstName: input.firstName, unsubscribeUrl: unsub });
+  }
 
   return NextResponse.json({ ok: true });
 }

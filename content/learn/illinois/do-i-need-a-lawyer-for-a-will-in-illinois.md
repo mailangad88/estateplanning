@@ -72,7 +72,7 @@ Most forms leave property "to my children in equal shares." If a child is under 
 
 ### 5. The $4 million Illinois estate tax
 
-Online forms are usually written with the federal estate tax in mind, and the federal exclusion is $15 million per person in 2026. Illinois has its own estate tax for estates over $4 million, counting certain lifetime gifts, and it does not allow portability between spouses. A couple with a house, retirement accounts and life insurance can cross $4 million without feeling wealthy. A simple "all to my spouse" will can waste the first spouse's $4 million. The [Illinois estate tax guide](/learn/illinois/illinois-estate-tax) explains the threshold, and the [estate tax estimator](/tools/estate-tax-estimator) gives a rough figure.
+Online forms are usually written with the federal estate tax in mind, and the federal exclusion is $15 million per person in 2026. Illinois has its own estate tax for estates over $4 million, counting certain lifetime gifts, and it does not allow portability between spouses. A couple with a house, retirement accounts and life insurance can cross $4 million without feeling wealthy. A simple "all to my spouse" will can waste the first spouse's $4 million. The [Illinois estate tax guide](/learn/illinois/illinois-estate-tax) explains the threshold, and the [estate tax estimator](/tools/state-death-tax-checker) gives a rough figure.
 
 ### 6. Property in another state
 

@@ -124,4 +124,4 @@ Being clear about the trade-offs prevents regret.
 
 ## Next step
 
-If estate tax is your concern, try the [estate tax estimator](/tools/estate-tax-estimator). If long-term care is the worry, the [Medicaid look-back date tool](/tools/medicaid-lookback-date) shows how timing works. To talk through your situation, [book a consult through the plan finder](/plan-finder).
+If estate tax is your concern, try the [estate tax estimator](/tools/state-death-tax-checker). If long-term care is the worry, the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) shows how timing works. To talk through your situation, [book a consult through the plan finder](/plan-finder).

@@ -3,12 +3,26 @@ import type { CaptureTool } from "@/lib/lead";
 /** The launch state. State-based tools preselect it unless the link carries ?state=XX. */
 export const DEFAULT_TOOL_STATE = (process.env.NEXT_PUBLIC_DEFAULT_STATE ?? "IL").toUpperCase();
 
+/** The job a visitor came to do. The /tools hub groups by it and each tool page suggests tools from the same group. */
+export type ToolGroup = "start" | "family" | "after-death" | "parents" | "money";
+
 export interface ToolInfo {
   slug: string;
   title: string;
   description: string;
   answer: string;
+  group: ToolGroup;
 }
+
+export const TOOL_GROUPS: { id: ToolGroup; title: string; lead: string }[] = [
+  { id: "start", title: "Not sure where to start?", lead: "Two minutes each. You see your answer right away, with no sign-up needed to start." },
+  { id: "family", title: "Protecting your children and family", lead: "Who raises the children, who gets what, and whether the paperwork says what you mean." },
+  { id: "money", title: "Your home, probate and taxes", lead: "What would go through probate, what it could cost, and whether Illinois estate tax applies." },
+  { id: "after-death", title: "After someone has died", lead: "For executors and families settling an estate in Illinois." },
+  { id: "parents", title: "Caring for an aging parent", lead: "Nursing home costs, Medicaid and planning while a parent can still sign." },
+];
+
+export { RETIRED_QUIZZES, RETIRED_TOOLS } from "@/config/retired-tools";
 
 export const TOOLS: ToolInfo[] = [
   {
@@ -16,102 +30,105 @@ export const TOOLS: ToolInfo[] = [
     title: "Estate plan readiness score",
     description: "Ten quick questions that show how protected your family is today and where the gaps are.",
     answer: "Answer 10 quick questions to get a score out of 100 and a plain-language list of the gaps in your plan.",
+    group: "start",
   },
   {
     slug: "will-or-trust",
     title: "Will or trust? A quick comparison",
     description: "Answer a few yes-or-no questions about your home, family and privacy to see whether a will or a living trust fits better.",
     answer: "A will is often enough for simpler estates; a living trust usually helps if you own a home, have property in more than one state, or want to avoid probate and keep things private.",
+    group: "start",
   },
   {
-    slug: "estate-tax-estimator",
-    title: "Federal estate tax estimator",
-    description: "See whether your estate is near the federal estate tax exemption and roughly what tax could be owed.",
-    answer: `Most estates owe no federal estate tax because the ${FIGURES.year} exemption is ${usdMillions(FIGURES.federalExemption)} per person. This estimator shows how close yours is.`,
+    slug: "illinois-todi-checker",
+    title: "Can a transfer on death instrument keep my Illinois home out of probate?",
+    description: "Answer five questions about your Illinois home or land to see whether a TODI could pass it without probate, whether you are already covered, and what to watch for.",
+    answer: "Often, yes. An Illinois transfer on death instrument (TODI) passes real estate to the people you name without probate, and you keep full control while you are alive. It must be signed with two witnesses and a notary and recorded with the county before death, and it covers only the real estate, not your accounts.",
+    group: "money",
   },
   {
     slug: "probate-cost-estimator",
     title: "Probate cost estimator",
-    description: "Estimate what probate could cost your family, using fee assumptions you can adjust for your state.",
+    description: "Estimate what probate could cost your family in Illinois, with court costs and fee assumptions you can adjust.",
     answer: "Probate costs come from court fees, attorney and executor fees, appraisals and time. Adjust the assumptions to match your state.",
+    group: "money",
   },
   {
     slug: "life-insurance-needs",
-    title: "Life insurance needs calculator",
-    description: "Estimate how much life insurance would replace your income, pay off debts and cover your children's costs.",
+    title: "Life insurance and guardian funding calculator",
+    description: "Estimate how much life insurance would replace your income and pay off debts, and how much a guardian would need to raise your children.",
     answer: "A common way to size coverage adds debts, years of income, the mortgage and education costs, then subtracts savings and existing coverage.",
-  },
-  {
-    slug: "guardian-fund-calculator",
-    title: "Guardian funding calculator",
-    description: "Estimate how much a guardian would need to raise your children to adulthood.",
-    answer: "Multiply each child's yearly cost by the years until they are independent, then add education. That is the gap your plan funds.",
-  },
-  {
-    slug: "medicaid-lookback-date",
-    title: "Medicaid look-back date finder",
-    description: "Find the start of the 60-month Medicaid look-back window for a given application date.",
-    answer: "For nursing home Medicaid, most states review gifts and transfers made in the 60 months before the application date.",
+    group: "family",
   },
   {
     slug: "executor-workload",
     title: "Executor task planner",
     description: "Build a personal task list for settling an estate, based on what the person owned.",
     answer: "An executor's work depends on what the person owned. This planner builds the task list for your situation.",
+    group: "after-death",
   },
   {
     slug: "plan-review-reminder",
     title: "Is it time to update my plan?",
     description: "Check whether your existing will or trust is due for a review, and set a free yearly reminder.",
     answer: "Plans are commonly reviewed every 3 to 5 years and after any major life change such as a birth, marriage, divorce, move or death.",
+    group: "family",
   },
   {
     slug: "state-death-tax-checker",
-    title: "Illinois estate tax checker (and every other state)",
-    description: "Check whether an estate owes Illinois estate tax above the $4 million exclusion, plus federal estate tax and any other state's estate or inheritance tax.",
+    title: "Illinois estate tax calculator (with federal tax)",
+    description: "Check Illinois estate tax above the $4 million exclusion and federal estate tax in one place, including the trap for married couples. Other states are covered too.",
     answer: "Illinois taxes estates above $4 million, and unlike the federal exemption that amount is not portable between spouses, so a married couple can owe Illinois tax even when no federal tax is due. Illinois has no inheritance tax. About a dozen states plus DC have an estate tax, and five have an inheritance tax.",
+    group: "money",
   },
   {
     slug: "small-estate-checker",
     title: "Small estate checker: can the family skip probate in Illinois?",
     description: "See whether a loved one's estate may qualify for the Illinois small estate affidavit or a simplified process in another state.",
     answer: "In Illinois, a family can usually collect personal property without probate using a small estate affidavit when it totals $150,000 or less for deaths on or after August 15, 2025, not counting vehicles. The affidavit cannot transfer Illinois real estate. Other states set different limits and waiting periods.",
+    group: "after-death",
   },
   {
     slug: "medicaid-savings-runway",
     title: "How long will our savings last in a nursing home?",
-    description: "Estimate how many months savings could cover care before reaching your state's Medicaid asset limit, with the spouse-at-home protection for married couples.",
+    description: "Estimate how many months savings could cover nursing home care before the Medicaid asset limit, with the spouse-at-home protection, and find the start of the 5-year look-back.",
     answer: "Divide what you can spend down by the monthly gap between care costs and income. A shortfall of $6,500 a month uses up $150,000 in roughly two years. What can be protected legally is a question for an elder law attorney, because gifts in the five-year look-back can cause penalties.",
+    group: "parents",
   },
   {
     slug: "beneficiary-audit",
     title: "Beneficiary audit",
     description: "List your accounts and who is named on each, as categories only, and get a flagged list of gaps to fix.",
     answer: "A beneficiary form usually overrides your will, so an ex-spouse, a minor child or a blank form can send money where you don't intend. Check each form after any life change.",
+    group: "family",
   },
   {
     slug: "guardian-picker",
     title: "Guardian picker: compare who could raise your children",
     description: "Compare up to three possible guardians on the priorities you choose, with notes on backups, money and the conversation to have.",
     answer: "Rate each person against what matters most to you. The best fit is a starting point for a conversation, not a verdict. Many parents also name a backup, and a court makes the final decision, so put your choice in a signed will.",
+    group: "family",
   },
   {
     slug: "who-inherits",
     title: "Who inherits if there is no will?",
     description: "Pick your family and see a family tree with each heir's share under Illinois intestacy rules.",
     answer: "In Illinois with no will, a spouse and descendants split the estate half and half; a spouse alone or descendants alone take everything; with neither, parents, siblings and the children of deceased siblings share equally, with a double portion to a surviving parent if the other parent has died.",
+    group: "start",
   },
   {
     slug: "probate-asset-sorter",
     title: "Which of my assets go through probate?",
     description: "Add your assets and how each is held to see which would go through probate, which pass outside it, and why.",
     answer: "Assets in your name alone with no beneficiary or surviving co-owner usually go through probate. Joint assets with survivorship, assets in a funded living trust, and accounts or property with a living named beneficiary or transfer on death designation usually pass outside it.",
+    group: "money",
   },
   {
     slug: "inheritance-timeline",
     title: "When will I get my inheritance? A timeline",
     description: "Pick how the asset passes and see a visual timeline of the usual steps, with Illinois legal deadlines where confirmed.",
     answer: "It depends on how the asset passes. Beneficiary and joint assets often transfer within weeks, a living trust often takes months, and probate often takes about a year or more. A dispute or estate tax can add months or years.",
+    group: "after-death",
   },
 ];
 /**
@@ -192,6 +209,7 @@ export const CA_STATUTORY_TIERS: { upTo: number; rate: number }[] = [
 const TOOL_BY_PATH: [RegExp, string][] = [
   [/without-a-will|intestate|intestacy|who-inherits|no-will/, "who-inherits"],
   [/how-long-does-probate|inheritance-take|when-will-i-get|how-long.*inherit/, "inheritance-timeline"],
+  [/transfer-on-death-instrument|transfer-on-death-deed|(^|[/-])todi([/-]|$)|house-to-(your-)?(one-)?child|leave-the-house|after-buying-a-house/, "illinois-todi-checker"],
   [/probate-vs-non-probate|non-probate|go-through-probate|avoid-probate/, "probate-asset-sorter"],
   [/small-estate|skip-probate|bank-account-after-death/, "small-estate-checker"],
   [/inheritance-tax|estate-tax|death-tax/, "state-death-tax-checker"],
@@ -207,3 +225,25 @@ export function toolFor(path: string): ToolInfo | undefined {
   const hit = TOOL_BY_PATH.find(([re]) => re.test(path));
   return hit ? TOOLS.find((t) => t.slug === hit[1]) : undefined;
 }
+
+/** Tools for the "next" list on a tool page: the same job first, then the start-here tools. */
+export function relatedTools(slug: string, n = 3): ToolInfo[] {
+  const self = TOOLS.find((t) => t.slug === slug);
+  const others = TOOLS.filter((t) => t.slug !== slug);
+  const same = others.filter((t) => t.group === self?.group);
+  const start = others.filter((t) => t.group === "start" && t.group !== self?.group);
+  return [...same, ...start, ...others].filter((t, i, all) => all.indexOf(t) === i).slice(0, n);
+}
+
+/** Which job each quiz serves, so the /tools hub can show quizzes next to the calculators for the same job. */
+export const QUIZ_GROUP: Record<string, ToolGroup> = {
+  "estate-planning-iq": "family",
+  "parent-protection-check": "family",
+  "blended-family-check": "family",
+  "digital-legacy-check": "family",
+  "illinois-probate-check": "money",
+  "add-child-to-deed-check": "money",
+  "heirs-probate-check": "after-death",
+  "executor-readiness-quiz": "after-death",
+  "incapacity-readiness-quiz": "parents",
+};

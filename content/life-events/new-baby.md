@@ -82,6 +82,6 @@ This is one family's set of choices. Yours may look different.
 
 ## Next step
 
-Start with the [choosing a guardian worksheet](/checklists/choosing-a-guardian-worksheet). It helps you compare candidates before you talk with anyone. The [guardian fund calculator](/tools/guardian-fund-calculator) can help you think about how much money a guardian might need.
+Start with the [choosing a guardian worksheet](/checklists/choosing-a-guardian-worksheet). It helps you compare candidates before you talk with anyone. The [guardian fund calculator](/tools/life-insurance-needs#guardian-fund) can help you think about how much money a guardian might need.
 
 When you are ready, [book a consult through the plan finder](/plan-finder).

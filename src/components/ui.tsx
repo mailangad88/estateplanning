@@ -16,7 +16,7 @@ export function ReviewNote({ reviewed, updated }: { reviewed: boolean; updated: 
           Reviewed by an estate planning attorney in our network
         </>
       ) : (
-        "Written by our editorial team · Attorney review in progress"
+        "Written by our editorial team"
       )}
       {updated ? ` · Updated ${updated}` : ""} · <Link href="/editorial-policy">How we review</Link>
     </p>

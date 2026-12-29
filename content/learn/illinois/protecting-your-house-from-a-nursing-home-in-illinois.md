@@ -62,9 +62,9 @@ That protection ends with the second spouse. If the house is in the healthy spou
 
 This is the move that hurts most families. A gift of the house to an adult child is a transfer for less than fair market value, so it falls inside the look-back if an application comes within 60 months. HFS describes the penalty as starting on the later of the transfer date or the date the person is in a nursing home and found otherwise eligible. The clock does not run quietly in the background while the parent is healthy.
 
-Undoing it is also hard. HFS states that partial returns no longer reduce a penalty, so the whole transfer has to come back. The child's creditors and divorce can also reach the house, and the step-up in basis is generally lost. The page on [adding a child to your deed in Illinois](/learn/illinois/should-i-add-my-child-to-my-deed-illinois) lays those out, and the [Medicaid look-back date tool](/tools/medicaid-lookback-date) shows where the 60-month window falls.
+Undoing it is also hard. HFS states that partial returns no longer reduce a penalty, so the whole transfer has to come back. The child's creditors and divorce can also reach the house, and the step-up in basis is generally lost. The page on [adding a child to your deed in Illinois](/learn/illinois/should-i-add-my-child-to-my-deed-illinois) lays those out, and the [Medicaid look-back date tool](/tools/medicaid-savings-runway#look-back) shows where the 60-month window falls.
 
-<!-- visual: tool slug=medicaid-lookback-date -->
+<!-- visual: tool slug=medicaid-savings-runway -->
 
 ## Which transfers of the house are allowed?
 
@@ -129,6 +129,8 @@ Nina suggests Dorothy deed the house to both children now. Inside two years, tha
 5. If the house will be left to one child, read [how to leave the house to one child in Illinois](/learn/illinois/how-to-leave-the-house-to-one-child-in-illinois).
 
 The free [Illinois Medicaid nursing home guide](/free/illinois-medicaid-long-term-care-guide) has a documents checklist for the application.
+
+Property tax breaks can change when a parent moves into care. The page on [keeping the senior exemption in a nursing home in Illinois](/learn/illinois/can-you-keep-the-senior-exemption-in-a-nursing-home-in-illinois) explains which exemptions continue and what to tell the assessor.
 
 ## How we can help
 
