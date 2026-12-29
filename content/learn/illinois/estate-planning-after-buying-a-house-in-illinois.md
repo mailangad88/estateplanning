@@ -130,6 +130,8 @@ Six weeks later Alana reads the deed. They are tenants in common. If Kevin died 
 
 They keep the tenancy in common, because Kevin paid more. Each signs a will and a TODI naming the other as beneficiary of their share, with a sibling as backup. They sign a co-ownership agreement stating the down payment split and who pays what each month. Each buys a term policy roughly equal to the loan balance, naming the other. Both sign property and health care powers of attorney, and they will revisit the deed if they marry.
 
+Leased solar panels add a contract that outlives the owner. The page on [what happens to leased solar panels when you die in Illinois](/learn/illinois/what-happens-to-leased-solar-panels-when-you-die-in-illinois) explains transfers, buy-outs and what to leave for heirs.
+
 ## How we can help
 
 An Illinois estate planning attorney can read your recorded deed and loan papers, explain what happens to the house and the mortgage at each owner's death, and prepare the TODI, trust, wills and powers of attorney that fit. If you are not sure which tool fits, start with the [plan finder](/plan-finder), or [book a consultation](/book?from=learn-estate-planning-after-buying-a-house-in-illinois&topic=will-or-trust) with your closing folder in hand.

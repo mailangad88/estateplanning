@@ -138,6 +138,8 @@ In a supervised estate, the inventory is filed with the court, generally within 
 
 <!-- visual: tool slug=executor-workload -->
 
+If the taxes were already sold, heirs may still be able to redeem. The page on [stopping a tax sale on an inherited house in Illinois](/learn/illinois/can-you-stop-a-tax-sale-on-an-inherited-house-in-illinois) covers who can pay, the deadlines and the notices.
+
 ## How we can help
 
 An Illinois estate planning attorney can read the deed or trust, tell you who has authority over the house today, and help the executor get letters, set up the estate account and put an occupancy agreement in writing. You can start with the [plan finder](/plan-finder) or [book a consultation](/book?from=learn-taking-care-of-a-deceased-parents-house-in-illinois&topic=probate).

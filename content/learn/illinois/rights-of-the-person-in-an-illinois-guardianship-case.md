@@ -111,6 +111,8 @@ If the person is able, a power of attorney can end the case. See the [Illinois p
 
 Some people cannot read or follow the summons because of illness. In that case the guardian ad litem and the person's lawyer become more important, and the judge may hold the hearing where the person is. The goal is a fair look at the person's real abilities, not a quick result. If you think the papers were not delivered properly, tell the court right away.
 
+Voting is one right families often ask about. The page on [whether a person under guardianship can vote in Illinois](/learn/illinois/can-a-person-under-guardianship-vote-in-illinois) covers court orders, help at the polls and voting in a care facility.
+
 ## How we can help
 
 Our attorneys can explain the notice you received, represent you or a family member at the hearing and look at whether a power of attorney would be enough. The [plan finder](/plan-finder) is a gentle first step, and you can [book a consultation](/book?from=learn) when you are ready.

@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+If a notice says the taxes on a parent's house were sold, read [whether you can stop a tax sale on an inherited house](/learn/illinois/can-you-stop-a-tax-sale-on-an-inherited-house-in-illinois) before the redemption period runs out.
+
+If your roof carries a solar lease or power purchase agreement, see [what happens to leased solar panels when you die in Illinois](/learn/illinois/what-happens-to-leased-solar-panels-when-you-die-in-illinois).
+
+Families can check what a guardianship order means for the ballot in [can a person under guardianship vote in Illinois](/learn/illinois/can-a-person-under-guardianship-vote-in-illinois).
+
 [Can an absent parent inherit from a child in Illinois?](/learn/illinois/can-an-absent-parent-inherit-from-a-child-in-illinois): How 755 ILCS 5/2-6.5 can bar a parent who deserted or failed to support a minor or dependent child, and the 6-month petition deadline.
 
 If you have stored sperm, eggs or embryos, see [whether a child conceived after your death can inherit in Illinois](/learn/illinois/can-a-child-conceived-after-your-death-inherit-in-illinois).
