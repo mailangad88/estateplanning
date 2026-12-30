@@ -41,7 +41,7 @@ This page explains what the Probate Act says about creditors, how the notice and
 
 The estate pays first. A credit card balance is an unsecured debt, which means no property was pledged to back it. After death, the card company's only route is a claim against the estate, which is the property the person owned in their own name. If the estate has enough, the claim is paid. If it does not, the claim goes unpaid.
 
-The family's own savings are not on the hook just because of the relationship. A spouse, a child or a sibling is not liable for a debt they did not sign for. The exceptions are the ones that show up in a living person's life too:
+The family's own savings are not on the hook just because of the relationship. A child or a sibling is not liable for a debt they did not sign for, and neither is a spouse for a credit card in the other spouse's name alone. Medical bills and other family expenses can reach a surviving spouse (750 ILCS 65/15). The exceptions are the ones that show up in a living person's life too:
 
 - A joint account holder or co-signer owes the full balance, because they signed for it.
 - An authorized user does not usually owe, but a person who used a card without being added can be treated differently.

@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+Widows and widowers can read [whether you have to pay a late spouse's medical bills](/learn/illinois/do-you-have-to-pay-your-late-spouses-medical-bills-in-illinois), since the Illinois family expense law can reach a spouse who never signed for the care.
+
+If you run a tavern, store or restaurant that sells alcohol, see [whether you can leave an Illinois liquor license to your family](/learn/illinois/can-you-leave-a-liquor-license-to-your-family-in-illinois).
+
+If a parent is leaving an apartment for long-term care with months left on the lease, see [whether you can break a lease when a parent moves to a nursing home](/learn/illinois/can-you-break-a-lease-when-a-parent-moves-to-a-nursing-home-in-illinois).
+
 If a notice says the taxes on a parent's house were sold, read [whether you can stop a tax sale on an inherited house](/learn/illinois/can-you-stop-a-tax-sale-on-an-inherited-house-in-illinois) before the redemption period runs out.
 
 If your roof carries a solar lease or power purchase agreement, see [what happens to leased solar panels when you die in Illinois](/learn/illinois/what-happens-to-leased-solar-panels-when-you-die-in-illinois).

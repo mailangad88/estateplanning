@@ -18,7 +18,7 @@ faqs:
   - q: "Do I have to open probate if my spouse died?"
     a: "Not always. If everything was joint or had a beneficiary, there may be nothing to probate. If assets sit in your spouse's name alone, you either use the small estate affidavit (personal property up to $150,000, not counting registered vehicles) or open a probate case. The deed to a house held in sole name needs a court route."
   - q: "Will I owe my spouse's credit card and medical bills?"
-    a: "Generally no. Those are claims against the estate. You can owe if you co-signed, shared the account, or live in a situation where a lender holds a secured claim against property you want to keep. See the page on credit card debt after death in Illinois."
+    a: "Credit card debts in your spouse's name alone are generally claims against the estate. Medical bills are different: Illinois treats them as family expenses that can reach a surviving spouse (750 ILCS 65/15). You can owe if you co-signed, shared the account, or live in a situation where a lender holds a secured claim against property you want to keep. See the page on credit card debt after death in Illinois."
   - q: "How long should I wait before making big decisions?"
     a: "Most families do well waiting several months before selling the house, paying off the mortgage with savings or moving money around. The exceptions are deadlines that run on their own, such as a 7-month window to renounce a will after it is admitted."
 related:
@@ -65,7 +65,7 @@ Call Social Security if the funeral home has not, and ask about survivor benefit
 
 ## Who pays the bills?
 
-The estate pays them, not you. A creditor files a claim, and the executor pays valid claims in the order the Probate Act sets: funeral and administration costs first, then the spouse's award, and later the general unsecured debts such as credit cards (755 ILCS 5/18-10). If the estate runs short, most unsecured debt simply goes unpaid. The page on [credit card debt after a death in Illinois](/learn/illinois/credit-card-debt-after-death-in-illinois) explains the order, and [how creditor claims work](/learn/illinois/how-creditor-claims-work-in-an-illinois-estate) covers the calendar.
+The estate pays most of them. Medical bills and other family expenses are the exception: Illinois law can reach a surviving spouse for those (750 ILCS 65/15), as the page on whether you have to pay your [late spouse's medical bills in Illinois](/learn/illinois/do-you-have-to-pay-your-late-spouses-medical-bills-in-illinois) explains. For the rest, a creditor files a claim, and the executor pays valid claims in the order the Probate Act sets: funeral and administration costs first, then the spouse's award, and later the general unsecured debts such as credit cards (755 ILCS 5/18-10). If the estate runs short, most unsecured debt simply goes unpaid. The page on [credit card debt after a death in Illinois](/learn/illinois/credit-card-debt-after-death-in-illinois) explains the order, and [how creditor claims work](/learn/illinois/how-creditor-claims-work-in-an-illinois-estate) covers the calendar.
 
 There are exceptions to know about:
 

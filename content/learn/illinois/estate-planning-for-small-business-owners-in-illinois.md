@@ -146,6 +146,8 @@ Here is what Marisol and Kenji do instead:
 
 If Marisol dies now, Kenji buys her share with the insurance, Arturo receives cash instead of a stake, and payroll never freezes.
 
+Bars, restaurants and stores that sell alcohol face one more problem: the license itself. The page on [leaving a liquor license to your family in Illinois](/learn/illinois/can-you-leave-a-liquor-license-to-your-family-in-illinois) explains why it ends at death and how to plan around that.
+
 ## How we can help
 
 Your entity documents, trust and power of attorney have to agree, and in many small businesses they were drafted years apart. An Illinois estate planning attorney can read them side by side, show you where they conflict, and prepare the documents that close the gaps for your form of business. Start with the [plan finder](/plan-finder), or [book a consultation](/book?from=learn-estate-planning-for-small-business-owners-in-illinois&topic=other) with an Illinois estate planning attorney.
