@@ -115,6 +115,8 @@ Children are not required to pay from their own money. Federal rules generally b
 
 After death, HFS may make a claim against the probate estate for long-term care benefits. Recovery is deferred while a spouse, a child under 21 or a blind or disabled child survives, and for deaths on or after July 1, 2022, the first $25,000 of estate value is protected. Heirs are not personally liable. The page on [Illinois Medicaid estate recovery](/learn/illinois/illinois-medicaid-estate-recovery) has the rest.
 
+An apartment lease can keep charging rent after the move. The page on [breaking a lease when a parent moves to a nursing home in Illinois](/learn/illinois/can-you-break-a-lease-when-a-parent-moves-to-a-nursing-home-in-illinois) covers notice, the landlord's duty to re-rent and the disability route.
+
 ## How we can help
 
 An Illinois estate planning attorney can map which money pays first, check a spend-down or caregiver agreement against the look-back, and time the application so the gap stays small. You can [book a consultation about a parent's care costs](/book?from=learn-paying-for-a-nursing-home-before-medicaid-in-illinois&topic=parent), or start with the [plan finder](/plan-finder). For the wider picture, see [helping aging parents with estate planning in Illinois](/learn/illinois/helping-aging-parents-with-estate-planning-in-illinois).
