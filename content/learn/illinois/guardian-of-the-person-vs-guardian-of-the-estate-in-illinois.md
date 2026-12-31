@@ -105,6 +105,8 @@ A valid power of attorney can limit the need for a court estate guardian, becaus
 
 A guardian's powers can reach a ward's marriage, but only with court approval. The page on [whether a guardian can file for divorce in Illinois](/learn/illinois/can-a-guardian-file-for-divorce-in-illinois) explains the standard a judge applies.
 
+Choosing where the person lives has one firm limit: a move into a nursing home or other residential facility needs court authority. The page on whether [a guardian can move an adult into a nursing home in Illinois](/learn/illinois/can-a-guardian-move-an-adult-into-a-nursing-home-in-illinois) explains the order, the petition and the standard the guardian must follow.
+
 ## How we can help
 
 Our attorneys can help you decide which role to ask for, explain what each guardian must file and talk through bonds and fees. You can use the [plan finder](/plan-finder) first or [book a consultation](/book?from=learn). We will keep the plan as narrow as the person's needs allow. For the wider picture, start with our [Illinois estate planning guide](/learn/illinois).
