@@ -113,6 +113,8 @@ If you are thinking of paying for your own funeral ahead of time, [prepaying you
 
 Moving a loved one after burial follows its own permit and notice steps. The page on [moving a body to another cemetery in Illinois](/learn/illinois/can-you-move-a-body-to-another-cemetery-in-illinois) explains who signs and when a court order is needed.
 
+Some families want a burial on land they own. The page on whether [you can be buried on your own property in Illinois](/learn/illinois/can-you-be-buried-on-your-own-property-in-illinois) covers the burial permit, local zoning and what happens to the grave when the land is sold.
+
 ## How we can help
 
 If you want a partner, a friend or one particular child to make these calls, our attorneys can prepare the notarized agent form and make sure your will and health care power of attorney say the same thing. Use the [plan finder](/plan-finder) to see where your documents stand, or book a consultation.

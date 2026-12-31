@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+If the other parent has died or you pay support yourself, see [whether child support ends when a parent dies](/learn/illinois/does-child-support-end-when-a-parent-dies-in-illinois).
+
+If you want to rest on your own land, see [whether you can be buried on your own property in Illinois](/learn/illinois/can-you-be-buried-on-your-own-property-in-illinois), including zoning, the permit and access after a sale.
+
+Guardians planning a move can check [whether a guardian may place an adult in a nursing home](/learn/illinois/can-a-guardian-move-an-adult-into-a-nursing-home-in-illinois) before signing an admission.
+
 Widows and widowers can read [whether you have to pay a late spouse's medical bills](/learn/illinois/do-you-have-to-pay-your-late-spouses-medical-bills-in-illinois), since the Illinois family expense law can reach a spouse who never signed for the care.
 
 If you run a tavern, store or restaurant that sells alcohol, see [whether you can leave an Illinois liquor license to your family](/learn/illinois/can-you-leave-a-liquor-license-to-your-family-in-illinois).

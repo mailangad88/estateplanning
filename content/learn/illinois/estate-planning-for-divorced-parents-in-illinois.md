@@ -121,6 +121,8 @@ Leah signs a new will that names her brother Joel as guardian if Mark cannot ser
 
 If Leah dies now, Mark raises Sam and Ava, Nina manages the money, and no court guardianship of the estate is needed.
 
+A support order does not simply stop when a paying parent dies. The page on whether [child support ends when a parent dies in Illinois](/learn/illinois/does-child-support-end-when-a-parent-dies-in-illinois) explains how the duty can pass to the estate and why life insurance often backs it.
+
 ## How we can help
 
 Divorced parents often need the plan rebuilt around two facts at once: who will raise the children and who will hold the money. An Illinois estate planning attorney can read your judgment, draft a will with a guardian clause and a children's trust, and help you line up each beneficiary form with what the judgment requires. Start with the [plan finder](/plan-finder) to see which documents fit your family, or [book a consultation about your children's plan](/book?from=learn-estate-planning-for-divorced-parents-in-illinois&topic=kids).
