@@ -112,6 +112,8 @@ If your parent can no longer decide, the person named in a power of attorney or 
 
 Federal law sets the core resident rights. States license facilities, run the ombudsman and survey programs, and add their own rules on notice, staffing and arbitration. See your [state guide](/estate-planning/california) for a starting point.
 
+A hospital stay raises a separate question: whether the home must hold the bed and take the resident back. The page on whether [a nursing home can refuse to take someone back in Illinois](/learn/illinois/can-a-nursing-home-refuse-to-take-someone-back-in-illinois) covers readmission, bed-hold notices and the hearing route.
+
 ## How we can help
 
 A nursing home admission raises legal questions about who signs, who pays and what happens when the money ends. Our attorneys can review an admission agreement, put a power of attorney in place while your parent can still sign one, and explain the Medicaid timeline. You can start with the [plan finder](/plan-finder) or book a consultation.

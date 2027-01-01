@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+If a relative has disappeared, [how long before a missing person is declared dead in Illinois](/learn/illinois/how-long-before-a-missing-person-is-declared-dead-in-illinois) covers the seven-year presumption and the court appointment that can protect property sooner.
+
+If you are still paying a seller for your home, read [whether you can leave a contract-for-deed house to your family](/learn/illinois/can-you-leave-a-contract-for-deed-house-to-family-in-illinois) and what your will or trust should say.
+
+If a hospital stay ends and the nursing home says no, see [whether a nursing home can refuse to take your parent back](/learn/illinois/can-a-nursing-home-refuse-to-take-someone-back-in-illinois) and what to file.
+
 If the other parent has died or you pay support yourself, see [whether child support ends when a parent dies](/learn/illinois/does-child-support-end-when-a-parent-dies-in-illinois).
 
 If you want to rest on your own land, see [whether you can be buried on your own property in Illinois](/learn/illinois/can-you-be-buried-on-your-own-property-in-illinois), including zoning, the permit and access after a sale.
