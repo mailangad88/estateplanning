@@ -102,6 +102,8 @@ Three come up again and again. First, filing in the wrong county, which forces a
 
 The law allows an executor to file the papers, and some families do. The risk is in the details: the heir list, the notice deadlines and the choice between independent and supervised administration. Many executors hire an attorney for the opening and handle the later bookkeeping themselves, which keeps cost down while protecting the early steps that are hardest to repair. Our page on [handling an Illinois estate without a lawyer](/learn/illinois/handling-an-illinois-probate-estate-without-a-lawyer) lists what a do-it-yourself executor takes on.
 
+When the person is missing rather than known to have died, the court process is different. The page on [how long before a missing person is declared dead in Illinois](/learn/illinois/how-long-before-a-missing-person-is-declared-dead-in-illinois) covers the seven-year rule and the administrator who can manage property in the meantime.
+
 ## How we can help
 
 Opening an estate is a short list of filings, but a missed notice or a wrong county can cost weeks. Our attorneys can prepare the petition, appear at the hearing and explain what comes next. The [plan finder](/plan-finder) can help you plan your own documents, and you can [book a consultation](/book?from=learn) when you are ready.
