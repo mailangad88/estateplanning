@@ -106,6 +106,8 @@ Then repayment depends on what exists. Most Illinois families have one of three 
 
 The single most useful habit is to write down the plan before the family splits up. Planning your own funeral takes the guesswork away. See [planning your own funeral in advance](/learn/basics/plan-your-own-funeral-in-advance).
 
+When there is almost nothing in the estate, the state may cover part of the cost for someone who had certain public benefits. The page on whether [Illinois helps pay for a funeral if there is no money](/learn/illinois/does-illinois-help-pay-for-a-funeral-if-there-is-no-money) explains who qualifies and how the claim works.
+
 ## How we can help
 
 If you paid for a funeral and are not sure whether the estate will repay you, or you are the executor trying to put claims in the right order, our attorneys can walk through the numbers with you. The [plan finder](/plan-finder) is a good starting point if you are also planning your own arrangements.

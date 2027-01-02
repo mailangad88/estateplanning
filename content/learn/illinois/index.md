@@ -201,6 +201,12 @@ If a death has just happened, file the will with the clerk right away, and mark 
 
 ## More questions people ask
 
+If a family cannot cover the bill, read [whether Illinois helps pay for a funeral, burial or cremation](/learn/illinois/does-illinois-help-pay-for-a-funeral-if-there-is-no-money).
+
+Anyone holding a prize paid over time can read [what happens to Illinois lottery winnings if the winner dies](/learn/illinois/what-happens-to-illinois-lottery-winnings-if-the-winner-dies), including why a trust has to be filed with the Lottery ahead of time.
+
+If a husband or wife of a veteran needs long-term care, [whether a spouse can live in an Illinois Veterans' Home](/learn/illinois/can-a-veterans-spouse-live-in-an-illinois-veterans-home) explains who qualifies, how charges are set and who may sign.
+
 If a relative has disappeared, [how long before a missing person is declared dead in Illinois](/learn/illinois/how-long-before-a-missing-person-is-declared-dead-in-illinois) covers the seven-year presumption and the court appointment that can protect property sooner.
 
 If you are still paying a seller for your home, read [whether you can leave a contract-for-deed house to your family](/learn/illinois/can-you-leave-a-contract-for-deed-house-to-family-in-illinois) and what your will or trust should say.
