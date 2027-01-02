@@ -106,6 +106,8 @@ You can see your own gaps with the [probate asset sorter](/tools/probate-asset-s
 
 <!-- visual: tool slug=probate-asset-sorter -->
 
+Lottery prizes paid over time follow their own rule: the Lottery pays a trustee only if the trust papers are on file before death. The page on [what happens to Illinois lottery winnings if the winner dies](/learn/illinois/what-happens-to-illinois-lottery-winnings-if-the-winner-dies) covers the letter of direction and the six-month choice to take a lump sum.
+
 ## How we can help
 
 Our attorneys can prepare the deed, the certification of trust and the assignment, and check each account against your plan. If you are not sure what your trust owns today, start with the [plan finder](/plan-finder) or [book a consultation](/book?from=learn). For the wider picture, start with our [Illinois estate planning guide](/learn/illinois).

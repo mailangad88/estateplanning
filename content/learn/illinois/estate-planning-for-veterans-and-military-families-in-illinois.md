@@ -147,6 +147,8 @@ He updates SGLI in SOES, naming Keisha as primary and a trust for the children a
 
 Last, Keisha puts copies of Darnell's DD-214 and his father's in one folder and writes down the IDVA service office number for burial and survivor benefits later.
 
+Long-term care planning for a couple often raises the state veterans' homes. The page on whether [a veteran's spouse can live in an Illinois Veterans' Home](/learn/illinois/can-a-veterans-spouse-live-in-an-illinois-veterans-home) covers which homes take spouses, how charges are set and the papers to bring.
+
 ## How we can help
 
 Bring your SGLI or VGLI confirmation, your TSP statement, any will from a legal assistance office and your DD-214, and an Illinois estate planning attorney can check that each form matches the plan you want and prepare the will, trust, guardian papers and powers of attorney around them. You can start with the [plan finder](/plan-finder), or [book a consultation](/book?from=learn-estate-planning-for-veterans-and-military-families-in-illinois&topic=will) when you are ready.
